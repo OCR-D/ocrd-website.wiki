@@ -25,7 +25,7 @@ so to inform your fellow OCR-D users.
 
 ## Articles and tutorials
 
-* [[Running OCR-D in Windows 10 with Windows Subsytem for Linux|windows10]]
+* [[Running OCR-D in Windows 10 with Windows Subsytem for Linux|OCR-D on Windows]]
 * [Mapping PAGE to ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
 * [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
 
