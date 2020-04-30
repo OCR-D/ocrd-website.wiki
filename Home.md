@@ -1,13 +1,36 @@
-# ocrd-website wiki
+# OCR-D wiki
 
-## TODO Document OCR-D Documentation
+Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
 
-## TODO User Contributed documentation
+Here, we want to collect documentation, scripts, projects, tutorials, reviews
+etc. from OCR-D users.
 
-* Setup in windows with WLS
-* custom (layout / recognition) model training
-* ...
+Feel free to add links to the [[Wiki homepage|Home]] or create a new wiki page.
+Drop a line in the [OCR-D gitter chat](https://gitter.im/OCR-D/Lobby) if you do
+so to inform your fellow OCR-D users.
 
-## TODO Links
+## Official OCR-D links
 
-Collect links to pertinent information sources such as the Tesseract GitHub wiki, ocr-gt, relevant mailing lists etc.
+* [OCR-D Website](https://ocr-d.de)
+* [OCR-D Ground Truth Guidelines](https://ocr-d.de/gt)
+* [OCR-D gitter chat](https://gitter.im/OCR-D/Lobby)
+* [OCR-D GitHub organization](https://github.com/OCR-D)
+
+## GitHub projects and wikis
+
+* [tesseract-ocr/tesstrain](https://github.com/tesseract-ocr/tesstrain) - Makefile-based approach to training Tesseract 4+
+* [tesseract-ocr/tesstrain wiki](https://github.com/tesseract-ocr/tesstrain/wiki) - Contains tutorials how to train tesseract with various datasets
+* [cneud/ocr-gt](https://github.com/cneud/ocr-gt) - Collection of Ground Truth datasets usable for OCR training and evaluation
+* [kba/awesome-ocr](https://github.com/kba/awesome-ocr) - Collection of various OCR and OCR-related projects
+
+## Articles and tutorials
+
+* [[Running OCR-D in Windows 10 with Windows Subsytem for Linux|windows10]]
+* [Mapping PAGE to ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
+* [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
+
+## Videos
+
+* [How to recognize text from images (Tesseract training with OCR-D)](https://www.youtube.com/watch?v=l-rCdHjCq1A)
+* [How to recognize text from images (Tesseract training with OCR-D) - Part 2](https://www.youtube.com/watch?v=RPflvqqhdXs)
+* [How to recognize text from images (Tesseract training with OCR-D) - Part 3](https://www.youtube.com/watch?v=l-rCdHjCq1A)
