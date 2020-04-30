@@ -29,6 +29,7 @@ so to inform your fellow OCR-D users.
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
 * [Mapping PAGE to ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
 * [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
+* [[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]
 
 ## Videos
 
