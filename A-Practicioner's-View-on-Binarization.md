@@ -23,6 +23,9 @@ Moreover, some algorithms produce quite noisy results. This _can_ be favourable 
 ![ocrd-olena-binarize+sauvola-ms-split+default-k](https://user-images.githubusercontent.com/38561704/78818288-b8486000-79d4-11ea-9b3a-9664fa2d4564.png)
 ![ocrd-olena-binarize+sauvola-ms-split+k-0.05](https://user-images.githubusercontent.com/38561704/78818168-8b944880-79d4-11ea-8228-9b9e1bfa3a91.png)
 
+1. This image has been provided by Kay-Michael Würzner (SLUB):
+![low-contrast+ink-setoff](https://files.gitter.im/wrznr/cXOP/FILE_0037_ORIGINAL.jpg)
+
 ... processor/parameter options, preprocessing options, discussion, more examples
 
 
