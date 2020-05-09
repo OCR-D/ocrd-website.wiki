@@ -25,6 +25,7 @@ so to inform your fellow OCR-D users.
 
 ## Articles and tutorials
 
+* [[Running OCR-D on macOS|OCR-D on macOS]]
 * [[Running OCR-D in Windows 10 with Windows Subsystem for Linux|OCR-D on Windows]]
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
 * [Mapping PAGE to ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
