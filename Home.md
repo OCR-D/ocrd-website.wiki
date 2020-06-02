@@ -33,9 +33,13 @@ so to inform your fellow OCR-D users.
 * [[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]
 
 ## Expert section on OCR-D-workflows
+### Particular workflow steps
 * [[Image Preprocessing|Image Preprocessing]]
 * [[Layout Analysis|Layout Analysis]]
 * [[Text Recognition and Optimization|Text Recognition and Optimization]]
+
+### Recommended workflows
+* [[Successful Workflows for Particular Material (Template)|Successful Workflows for Particular Material (Template)]]
 
 ## Videos
 
