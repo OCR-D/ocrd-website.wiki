@@ -32,6 +32,11 @@ so to inform your fellow OCR-D users.
 * [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
 * [[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]
 
+## Expert section on OCR-D-workflows
+* [[Image Preprocessing|Image Preprocessing]]
+* [[Layout Analysis|Layout Analysis]]
+* [[Text Recognition and Optimization|Text Recognition and Optimization]]
+
 ## Videos
 
 * [How to recognize text from images (Tesseract training with OCR-D)](https://www.youtube.com/watch?v=l-rCdHjCq1A)
