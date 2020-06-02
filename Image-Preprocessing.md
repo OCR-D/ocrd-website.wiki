@@ -1,5 +1,3 @@
-# Image Preprocessing
-
 ## Relevance and Possibilities
 (Explain shortly what can be done/achieved in these workflow steps, how the individual steps are dependent on each other and which problems can be solved/reduced by them)
 
