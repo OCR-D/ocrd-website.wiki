@@ -22,7 +22,7 @@ Every path is then matched against `--regex` with `re.match`, yielding template 
 
 In this case:
   * `path/to/files/PAGE/page_0001.xml` ->
-    * `url`: `PAGE/FILE_0001.xml` (which will be copied unless `path/to/files` **is** the workspace dir)
+    * `url`: `PAGE/FILE_0001.xml` (will be copied because file name is different)
     * `fileGrp`: `PAGE`
     * `ID`: `FILE_0001`
     * `pageId`: `PHYS_0001`
@@ -35,32 +35,80 @@ In this case:
 
 For example, to import the old (first-generation zip-file) OCR-D GT directories, one could then do:
 
-```
+```sh
+# in a directory where all zip-files have been extracted already:
+for book in */; do
+
+pushd $book
+ocrd workspace init
+ocrd workspace set-id $book
+
 # only images, no copying
-ocrd workspace bulk-add --skip \
-  --regex '^.*/(?P<dispname>[^/]*)/(?P=dispname)_(?P<pageid>[0-9]*)\.tif$' \
+ocrd workspace bulk-add \
+  --skip \
+  --regex '^(?P<dispname>[^/]*)/(?P=dispname)_(?P<pageid>[0-9]*)\.tif$' \
   --file-id 'FILE_ORIG_{{ pageid }}'
   --page-id 'PHYS_{{ pageid }}' \
   --file-grp OCR-D-IMG \
-  --url '{{ dispname }}_{{ pageid }}.tif'
+  --url '{{ dispname }}_{{ pageid }}.tif' \
+  $(find . -name "*.tif")
 
 # only PAGE, no copying
 ocrd workspace bulk-add \
   --skip \
-  --regex '^.*/(?P<dispname>[^/]*)/page/(?P=dispname)_(?P<pageid>[0-9]*)\.xml$' \
+  --regex '^(?P<dispname>[^/]*)/page/(?P=dispname)_(?P<pageid>[0-9]*)\.xml$' \
   --file-id 'FILE_GT_{{ pageid }}' \
   --page-id 'PHYS_{{ pageid }}' \
   --file-grp OCR-D-GT-SEG-PAGE \
-  --url 'page/{{ dispname }}_{{ pageid }}.xml'
+  --url 'page/{{ dispname }}_{{ pageid }}.xml' \
+  $(find . -name "*.xml")
 
 # only ALTO, no copying
 ocrd workspace bulk-add \
   --skip \
-  --regex '^.*/(?P<dispname>[^/]*)/alto/(?P=dispname)_(?P<pageid>[0-9]*)\.xml$' \
+  --regex '^(?P<dispname>[^/]*)/alto/(?P=dispname)_(?P<pageid>[0-9]*)\.xml$' \
   --file-id 'FILE_GT-ALTO_{{ pageid }}' \
   --page-id 'PHYS_{{ pageid }}' \
   --file-grp OCR-D-GT-ALTO-SEG-PAGE \
   --mimetype application/alto+xml \
-  --url 'alto/{{ dispname }}_{{ pageid }}.xml'
+  --url 'alto/{{ dispname }}_{{ pageid }}.xml' \
+  $(find . -name "*.xml")
+
+popd
+done
 ```
 (You cannot match the non-existing image subdirectory as fileGrp in this convention directly, and breaking it up allows a basic form of string transformation.)
+
+## Adding data created by LAREX annotation
+
+[LAREX](https://github.com/OCR4all/LAREX) to date only supports a flat directory structure (called "bookpath"), with image file along PAGE-XML file of the same basename.
+
+The following would import such books into (OCR-D conforming) METS while **not** copying files into new (OCR-D conforming) paths:
+```sh
+# in the bookpath/library directory:
+for book in */; do
+
+pushd $book
+ocrd workspace init
+ocrd workspace set-id $book
+
+ocrd workspace bulk-add \
+  --regex '^(?P<pageid>.*)\.xml$' \
+  --file-id 'OCR-D-GT-SEG-LINE_{{ pageid }}' \
+  --page-id 'PHYS_{{ pageid }}' \
+  --file-grp OCR-D-GT-SEG-LINE \
+  --url '{{ pageid }}.xml' \
+  $(find . -name "*.xml" -not -name mets.xml)
+
+ocrd workspace bulk-add \
+  --regex '^(?P<pageid>.*)\.(^P<ext>[^.]*)$' \
+  --file-id 'OCR-D-IMG_{{ pageid }}' \
+  --page-id 'PHYS_{{ pageid }}' \
+  --file-grp OCR-D-IMG \
+  --url '{{ pageid }}.{{ ext }}' \
+  $(find . -type f -not -name "*.xml")
+
+popd
+done
+```
+
