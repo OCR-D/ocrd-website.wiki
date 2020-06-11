@@ -1,0 +1,66 @@
+
+# Adding files to workspaces in bulk
+
+
+## Basic recipe
+
+Let's assume you have directories `path/to/files/PAGE` containing PAGE files and `path/to/files/IMG` with images. The files have a basename `page_0001.xml`, `page_0001.tif'` etc.
+
+```sh
+ocrd workspace bulk-add \
+    --regex '^.*/(?P<fileGrp>[^/]+)/page_(?P<pageid>.*)\.(?P<ext>[^\.]*)$' \
+    --file-id 'FILE_{{ fileGrp }}_{{ pageid }}' \
+    --page-id 'PHYS_{{ pageid }}' \
+    --file-grp "{{ fileGrp }}" \
+    --url '{{ fileGrp }}/FILE_{{ pageid }}.{{ ext }}' \
+    'path/to/files/*/*.*'
+```
+
+This will first expand the glob to get filenames and resolve them to absolute paths.
+
+Every path is then matched against `--regex` with `re.match`, yielding template variables derived from the syntax of the path. These template variables can be used in all file-specific options. `--url` after expansion is used as the filename relative to the workspace directory and copied into the workspace if not already present. After expanding all template variables, the file is added with `Workspace.add_file`.
+
+In this case:
+  * `path/to/files/PAGE/page_0001.xml` ->
+    * `url`: `PAGE/FILE_0001.xml` (which will be copied unless `path/to/files` **is** the workspace dir)
+    * `fileGrp`: `PAGE`
+    * `ID`: `FILE_0001`
+    * `pageId`: `PHYS_0001`
+
+`--mimetype`, if not provided, is mapped from the file extension.
+
+`--ignore` will disable the check for existing files with the same `@ID` and is a huge performance boost.
+
+## Adding legacy OCR-D GT data in bulk
+
+For example, to import the old (first-generation zip-file) OCR-D GT directories, one could then do:
+
+```
+# only images, no copying
+ocrd workspace bulk-add --skip \
+  --regex '^.*/(?P<dispname>[^/]*)/(?P=dispname)_(?P<pageid>[0-9]*)\.tif$' \
+  --file-id 'FILE_ORIG_{{ pageid }}'
+  --page-id 'PHYS_{{ pageid }}' \
+  --file-grp OCR-D-IMG \
+  --url '{{ dispname }}_{{ pageid }}.tif'
+
+# only PAGE, no copying
+ocrd workspace bulk-add \
+  --skip \
+  --regex '^.*/(?P<dispname>[^/]*)/page/(?P=dispname)_(?P<pageid>[0-9]*)\.xml$' \
+  --file-id 'FILE_GT_{{ pageid }}' \
+  --page-id 'PHYS_{{ pageid }}' \
+  --file-grp OCR-D-GT-SEG-PAGE \
+  --url 'page/{{ dispname }}_{{ pageid }}.xml'
+
+# only ALTO, no copying
+ocrd workspace bulk-add \
+  --skip \
+  --regex '^.*/(?P<dispname>[^/]*)/alto/(?P=dispname)_(?P<pageid>[0-9]*)\.xml$' \
+  --file-id 'FILE_GT-ALTO_{{ pageid }}' \
+  --page-id 'PHYS_{{ pageid }}' \
+  --file-grp OCR-D-GT-ALTO-SEG-PAGE \
+  --mimetype application/alto+xml \
+  --url 'alto/{{ dispname }}_{{ pageid }}.xml'
+```
+(You cannot match the non-existing image subdirectory as fileGrp in this convention directly, and breaking it up allows a basic form of string transformation.)
