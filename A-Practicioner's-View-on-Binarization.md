@@ -10,7 +10,9 @@ Also, not all algorithms cope well with unnormalized/unenhanced images (with too
 
 Moreover, some algorithms produce quite noisy results. This _can_ be favourable for recognition (if the model is trained appropriately), but almost always degrades segmentation quality. Also, after binarization there is usually no need for very high pixel density images. Thus, there's a strong connection with _image postprocessing_ (like binary denoising and downscaling).
 
-... list processors as in the workflow table, with short remarks; also coming: `ocrd-process-image` wrapping arbitrary external binarization or image enhancement tools.
+Furthermore, at least for the class of adaptive algorithms, there is an additional interdependency. Methods like Sauvola or Niblack require setting an adequate _window size_ (such that windows are always likely to include both text and background, of sufficient variance, but are still local "enough"). Thus, there's a strong connection with DPI (pixel density of the input images), especially _DPI metadata_.
+
+... list processors as in the workflow table, with short remarks; also available now: `ocrd-preprocess-image` wrapping arbitrary external binarization or image enhancement tools.
 
 ## Recommendations
 
