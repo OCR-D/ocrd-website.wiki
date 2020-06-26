@@ -15,6 +15,8 @@ so to inform your fellow OCR-D users.
 * [OCR-D Ground Truth Guidelines](https://ocr-d.de/gt)
 * [OCR-D gitter chat](https://gitter.im/OCR-D/Lobby)
 * [OCR-D GitHub organization](https://github.com/OCR-D)
+* [[OCR-D Support Call in preparation of phase 3 of OCR-D|OCR D Support Call]]
+* [Letters of Intent of projects for phase 3 of OCR-D](https://ocr-d.de/en/phase3)
 
 ## GitHub projects and wikis
 
