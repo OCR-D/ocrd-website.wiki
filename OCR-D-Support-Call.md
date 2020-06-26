@@ -2,7 +2,12 @@
 
 ## Agenda 2020-06-24
 
-1. Kick-off presentation on OCR-D's documentation
+1. Kick-off presentation on OCR-D's documentation (Matthias Boenig)
+2. Questions, comments, problems, solutions etc.
+
+## Agenda 2020-07-15
+
+1. Introduction to the `ocrd workspace` command line tool
 2. Questions, comments, problems, solutions etc.
 
 ## Possible subjects for future presentations
