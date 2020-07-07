@@ -78,6 +78,12 @@ https://github.com/impactcentre/ocrevalUAtion
 
 https://github.com/qurator-spk/ocrd_repair_inconsistencies
 
+### language-tool
+
+Service for Dictionary Look-ups, already 25 Languages integrated, access via WEB-API
+
+https://github.com/languagetool-org/languagetool
+
 ## Data
 
 Where can we find challenging, yet well-annotated data to test such evaluations?
