@@ -25,6 +25,12 @@ https://github.com/OCR-D/ocrd_segment/wiki/SegmentationEvaluation
 2. Edit distance or precision/recall after indexing GT (ignoring reading order and/or textline order and/or reading direction – "bag of words")
 3. (only for post-correction:) precision/recall of correction
 
+complementing historical dictionaries:
+- canonicalization of historic orthography (via hybrid stochastic and linguistic modelling) at BBAW: http://www.deutschestextarchiv.de/doku/software#cab
+   note: has no rejection or confidence scoring, so every historical input will get an analysis
+- decanonicalization of modern orthography (called _historical patterns_) at CIS: https://github.com/cisocrgroup/Resources/tree/master/lexica (includes references)
+   note: is always fuzzy, so inputs will always produce many different historical candidates
+
 
 ## Tools
 
