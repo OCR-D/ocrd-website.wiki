@@ -68,8 +68,7 @@ https://github.com/ASVLeipzig/cor-asv-ann
 ### Leptonica / pyleptonica
 
 https://github.com/jsbueno/pyleptonica
-> [name=Robert Sachunsky] Why does this PR appear in the list for eval tools?
->> [name=kba] Copy/Paste error :) The PR is essential though to move forward with a potential pyleptonica-based dewarping OCR-D wrapper
+
 
 ### impactcentre/ocrevalUAtion
 
