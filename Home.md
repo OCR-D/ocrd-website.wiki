@@ -34,6 +34,7 @@ so to inform your fellow OCR-D users.
 * [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
 * [[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]
 * [[How to use the bulk-add command to generate workspaces from existing files|Workspace-Bulk-Add]]
+* [[Evaluation of (intermediary) steps of an OCR workflow|Evaluation]]
 
 ## Expert section on OCR-D-workflows
 ### Particular workflow steps
