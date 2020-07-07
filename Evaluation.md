@@ -13,7 +13,7 @@ Which data and tools can we use to objectively measure quality and compare resul
 3. RGB/Grayscale entropy or other general purpose image measures
 4. downstream segmentation quality/accuracy
 5. downstream recognition quality (gotcha)
-6. ...
+6. compare image histogram data with an ideal histogram or simple histogram classification (especially grayscale images) to determine what kind/how much preprocessing is needed in terms of saturation, hue, contrast, brightness, ...
 
 @cneud: e.g. this is the state-of-the-art for binarization evaluation for example (sadly, tools are not made open/available by the authors)
 - http://www.cenparmi.concordia.ca/ICFHR2008/Proceedings/papers/cr1133.pdf
