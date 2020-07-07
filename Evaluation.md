@@ -15,6 +15,11 @@ Which data and tools can we use to objectively measure quality and compare resul
 5. downstream recognition quality (gotcha)
 6. ...
 
+@cneud: e.g. this is the state-of-the-art for binarization evaluation for example (sadly, tools are not made open/available by the authors)
+- http://www.cenparmi.concordia.ca/ICFHR2008/Proceedings/papers/cr1133.pdf
+- http://docshare02.docshare.tips/files/27693/276932155.pdf
+
+
 ### Segmentation
 
 https://github.com/OCR-D/ocrd_segment/wiki/SegmentationEvaluation
