@@ -65,6 +65,10 @@ https://github.com/jsbueno/pyleptonica
 
 https://github.com/impactcentre/ocrevalUAtion
 
+### qurator-spk/ocrd_repair_inconsistencies
+
+https://github.com/qurator-spk/ocrd_repair_inconsistencies
+
 ## Data
 
 Where can we find challenging, yet well-annotated data to test such evaluations?
