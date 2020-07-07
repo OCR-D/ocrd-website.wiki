@@ -43,6 +43,10 @@ https://www.dropbox.com/s/ky53r9k79tb0ywz/LayoutEvaluation_1.9.132.zip?dl=0
 (partial source code:) https://github.com/PRImA-Research-Lab/prima-layout-eval
 (partial documentation:) https://github.com/PRImA-Research-Lab/prima-layout-eval/blob/master/doc/liblayouteval.pdf
 
+A Free Software reimplementation in Python has been begun by @bertsky and @wrznr:
+  * https://github.com/OCR-D/ocrd_segment/blob/master/ocrd_segment/evaluate.py
+  * https://github.com/OCR-D/ocrd_segment/wiki
+
 ### Dinglehopper
 
 https://github.com/qurator-spk/dinglehopper
