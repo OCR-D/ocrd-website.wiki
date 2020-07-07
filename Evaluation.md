@@ -77,6 +77,10 @@ How about OCR-D structure GT (1000pages DTA) @tboenig ?
 
 How about OCR-D structure+text GT?
 
+## Articles
+
+* [Automatische Qualitätsverbesserung von Fraktur-Volltexten aus der Retrodigitalisierung am Beispiel der Zeitschrift Die Grenzboten](https://www.o-bib.de/article/view/2016H1S32-55)
+
 ## Outlook
 
 - Which eval tools could be wrapped with an OCR-D CLI with manageable effort?
