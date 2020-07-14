@@ -35,6 +35,8 @@ so to inform your fellow OCR-D users.
 * [[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]
 * [[How to use the bulk-add command to generate workspaces from existing files|Workspace-Bulk-Add]]
 * [[Evaluation of (intermediary) steps of an OCR workflow|Evaluation]]
+* [[A quickstart guide to ocrd workspace|Intro ocrd workspace CLI]]
+
 
 ## Expert section on OCR-D-workflows
 ### Particular workflow steps
