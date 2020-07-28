@@ -85,7 +85,7 @@ There are three ways to pass parameters to a processor:
 
 Option 1. has been introduced in [OCR-D/core v2.11.0](https://github.com/OCR-D/core/releases/v2.11.0) and is currently the **recommended way to specify parameters**.
 
-Option 2. allows to define the parameters in a JSON file, including `#`-prefixed comments. This is most useful for processors to define and describe sets of parameters.
+Option 2. allows to define the parameters in a JSON file, including `#`-prefixed comments. This is most useful for processor developers to define and describe sets of parameters.
 
 Option 3. was the preferred way to pass parameters until the introduction of `-P KEY VALUE`. Its advantage over `-p JSON_FILE` is that the parameters can be defined ad-hoc on the command line. A major disadvantage is that quoting can become tricky when there's another level of indirection, such as when running a processor within a Docker container.
 
