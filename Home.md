@@ -36,6 +36,7 @@ so to inform your fellow OCR-D users.
 * [[How to use the bulk-add command to generate workspaces from existing files|Workspace-Bulk-Add]]
 * [[Evaluation of (intermediary) steps of an OCR workflow|Evaluation]]
 * [[A quickstart guide to ocrd workspace|Intro ocrd workspace CLI]]
+* [[Introduction to parameters in OCR-D|Intro parameters]]
 
 
 ## Expert section on OCR-D-workflows
