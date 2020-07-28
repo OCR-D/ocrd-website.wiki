@@ -73,7 +73,7 @@ Default Wiring:
   ['OCR-D-SEG-BLOCK', 'OCR-D-SEG-LINE', 'OCR-D-SEG-WORD', 'OCR-D-SEG-GLYPH'] -> ['OCR-D-OCR-TESS']
 ```
 
-You can find a description of the parameters in the section `Parameters`. Every parameter (e.g. `overwrite_words`) is listed with its name (`overwrite_words`), its datatype (`boolean` - so either `true` or `false`), its default value (`false`) and a description about what the parameter does ("Remove existing layout and text annotation below the TextLine level (regardless of textequiv_level)").
+You can find a description of the parameters in the section `Parameters`. Every parameter (e.g. `overwrite_words`) is listed with its name (`overwrite_words`), its datatype (`boolean` - so either `true` or `false`), its default value (`false`) and a description of what the parameter does ("Remove existing layout and text annotation below the TextLine level (regardless of textequiv_level)").
 
 ## How can I pass parameters to a processor?
 
