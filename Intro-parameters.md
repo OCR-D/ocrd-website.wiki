@@ -8,7 +8,7 @@ All OCR-D processors have the same [command line interface](https://ocr-d.de/en/
 
 ## Which parameters are supported by a processor?
 
-To find out which parameters are supported by a procesor, use the `--help` flag. For example, for [`ocrd-tesserocr-recognize`](https://github.com/OCR-D/ocrd_tesserocr), this is the help output:
+To find out which parameters are supported by a processor, use the `--help` flag. For example, for [`ocrd-tesserocr-recognize`](https://github.com/OCR-D/ocrd_tesserocr), this is the help output:
 
 ```sh
 $ ocrd-tesserocr-recognize --help
