@@ -37,6 +37,7 @@ so to inform your fellow OCR-D users.
 * [[Evaluation of (intermediary) steps of an OCR workflow|Evaluation]]
 * [[A quickstart guide to ocrd workspace|Intro ocrd workspace CLI]]
 * [[Introduction to parameters in OCR-D|Intro parameters]]
+* [[Introduction to OCR-D processors|Intro processors]]
 
 
 ## Expert section on OCR-D-workflows
