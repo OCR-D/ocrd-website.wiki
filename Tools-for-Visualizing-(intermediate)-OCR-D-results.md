@@ -2,8 +2,17 @@
 
 ## [PRImA PageViewer](https://www.primaresearch.org/tools/PAGEViewer)
 ### General introduction
+"The Page Viewer is a stand alone application for viewing page layout and text content of segmentation ground truth and results of page recognition/OCR systems. The natively supported file format is PAGE XML. However, ALTO XML, FineReader XML, and HOCR can be opened as well.
+
+The viewer shows the page layout as a transparent overlay on the document image. Text content and object attributes are displayed as tooltips.
+
+The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS." (https://www.primaresearch.org/tools/PAGEViewer)
+
 
 ### Advantages
+* Scheme support: all PAGE versions 
+* Platforms: Win, Linux, Mac
+* Recommended usage: viewing
 
 ### Drawbacks
 
@@ -15,8 +24,10 @@ Cutting-edge features are, among others, the support of top-down ground truthing
 
 In addition, special features such as a customisable virtual keyboard and the Aletheia Sans font with extensive coverage of special characters in Unicode have been developed to support working with the complexities of historical documents."(https://www.primaresearch.org/tools/Aletheia)
 
-
 ### Advantages
+* Scheme support: all PAGE versions 
+* Platforms: Win
+* Recommended usage: editing and viewing
 
 ### Drawbacks
 
