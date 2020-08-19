@@ -45,21 +45,27 @@ In addition, special features such as a customisable virtual keyboard and the Al
 
 ### Drawbacks
 
-
-## [OCRD Browser](https://github.com/hnesk/browse-ocrd)
-### General introduction
-An extensible viewer for OCRD mets.xml files
-
-### Advantages
-
-### Drawbacks
-
 ## [nw-page-editor](https://github.com/mauvilsa/nw-page-editor)
 ### General introduction
 
 ### Advantages
 
 ### Drawbacks
+
+# OCRD Mets Viewer and Tools
+
+## [OCRD Browser](https://github.com/hnesk/browse-ocrd)
+### General introduction
+"An extensible viewer for OCRD mets.xml files" (https://github.com/hnesk/browse-ocrd)
+
+### Advantages
+* Scheme support: all PAGE versions 
+* Platforms: Win
+* Recommended usage: viewing
+
+### Drawbacks
+
+
 
 
 # Image Viewer and Tools
