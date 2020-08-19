@@ -39,7 +39,7 @@ so to inform your fellow OCR-D users.
 * [[Introduction to parameters in OCR-D|Intro parameters]]
 * [[Introduction to OCR-D processors|Intro processors]]
 * [[Introduction to OCR-D workflows|Intro workflows]]
-
+* [[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]
 
 ## Expert section on OCR-D-workflows
 ### Particular workflow steps
