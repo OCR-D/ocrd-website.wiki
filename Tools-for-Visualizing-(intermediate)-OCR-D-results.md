@@ -77,7 +77,7 @@ The app is available in two variants. The first variant is as a desktop applicat
 # Image Viewer and Tools
 ## [Feh](https://feh.finalrewind.org/)
 ### General introduction
-
+"feh is an X11 image viewer aimed mostly at console users. Unlike most other viewers, it does not have a fancy GUI, but simply displays images. It is controlled via commandline arguments and configurable key/mouse actions." (https://feh.finalrewind.org/)
 ### Advantages
 
 ### Drawbacks
