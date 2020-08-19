@@ -80,11 +80,14 @@
 ## [LAREX](https://github.com/OCR4all/LAREX)
 ### Installation
 
+* native: as described the README on https://github.com/OCR4all/LAREX
+* Docker: `docker pull bertsky/larex` and use as described [here](https://git.informatik.uni-leipzig.de/ocr-d/larex-annotation)
+
 ### Advantages
 * Very efficient for large amounts of pages (fast, has keyboard shortcuts for everything), esp. for text correction
 * Offers custom auto-segmentation, including reading order
 * Variable colour scheme
-* Platforms: Win
+* Platforms: Linux or Docker-capable
 * Recommended usage: editing and viewing
 
 ### Drawbacks
