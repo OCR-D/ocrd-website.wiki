@@ -1,3 +1,16 @@
+   * [PAGE Tools](#page-tools)
+      * [<a href="https://www.primaresearch.org/tools/PAGEViewer" rel="nofollow">PRImA PageViewer</a>](#prima-pageviewer)
+      * [<a href="https://www.primaresearch.org/tools/Aletheia" rel="nofollow">Aletheia</a>](#aletheia)
+      * [<a href="https://transkribus.eu/Transkribus/" rel="nofollow">Transkribus</a>](#transkribus)
+      * [<a href="https://github.com/OCR4all/LAREX">LAREX</a>](#larex)
+      * [<a href="https://github.com/mauvilsa/nw-page-editor">nw-page-editor</a>](#nw-page-editor)
+   * [OCR-D Tools](#ocr-d-tools)
+      * [<a href="https://github.com/hnesk/browse-ocrd">OCRD Browser</a>](#ocrd-browser)
+   * [Image Viewer and Tools](#image-viewer-and-tools)
+      * [<a href="https://feh.finalrewind.org/" rel="nofollow">Feh</a>](#feh)
+      * [<a href="https://wiki.gnome.org/Apps/Evince" rel="nofollow">Evince</a>](#evince)
+      * [<a href="https://imagemagick.org" rel="nofollow">ImageMagick</a>](#imagemagick)
+
 # PAGE Tools
 
 ## [PRImA PageViewer](https://www.primaresearch.org/tools/PAGEViewer)
