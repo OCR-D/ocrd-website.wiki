@@ -4,7 +4,7 @@
       * [<a href="https://transkribus.eu/Transkribus/" rel="nofollow">Transkribus</a>](#transkribus)
       * [<a href="https://github.com/OCR4all/LAREX">LAREX</a>](#larex)
       * [<a href="https://github.com/mauvilsa/nw-page-editor">nw-page-editor</a>](#nw-page-editor)
-   * [OCR-D Tools](#ocr-d-tools)
+   * [METS Tools](#mets-tools)
       * [<a href="https://github.com/hnesk/browse-ocrd">OCRD Browser</a>](#ocrd-browser)
    * [Image Viewer and Tools](#image-viewer-and-tools)
       * [<a href="https://feh.finalrewind.org/" rel="nofollow">Feh</a>](#feh)
@@ -128,7 +128,7 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 ### Drawbacks
 * Custom PAGE extensions when editing
 
-# OCR-D Tools
+# METS Tools
 
 ## [OCRD Browser](https://github.com/hnesk/browse-ocrd)
 > An extensible viewer for OCRD mets.xml files
