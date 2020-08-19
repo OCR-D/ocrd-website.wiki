@@ -25,7 +25,18 @@
 
 - download a pre-built [release from Github](https://github.com/PRImA-Research-Lab/prima-page-viewer/releases)
 - unzip somewhere
-- copy/symlink the startup script from your platform's subdirectory to your search `PATH`, probably adding `--resolve-dir $PWD` (or similar) to the arguments (in order to make PageViewer resolve relative image paths w.r.t. the current working directory instead of the XML file – which is more useful for OCR-D workspaces)
+- copy/symlink the startup script from your platform's subdirectory to your search `PATH`, probably adding `--resolve-dir $PWD` (or similar) to the arguments (in order to make PageViewer resolve relative image paths w.r.t. the current working directory instead of the XML file – which is more useful for OCR-D workspaces).  
+  For example, on Linux, add this to your `~/.bash_aliases` or `~/.bashrc`:
+```
+alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JPageViewer.jar --resolve-dir $PWD'
+```
+
+### Usage
+
+    # cd into workspace directory
+    jpageviewer OCR-D-SEG-TESS/PAGE1.xml
+
+(Then continue with the _Open_ button, navigating to the next PAGE file, or close the UI and start new instance on the shell.)
 
 ### Advantages
 * Scheme support: all PAGE versions, but also ALTO
@@ -80,8 +91,11 @@
 ## [LAREX](https://github.com/OCR4all/LAREX)
 ### Installation
 
-* native: as described the README on https://github.com/OCR4all/LAREX
-* Docker: `docker pull bertsky/larex` and use as described [here](https://git.informatik.uni-leipzig.de/ocr-d/larex-annotation)
+* native: as described the [README](https://github.com/OCR4all/LAREX#installation)
+* Docker: `docker pull bertsky/larex` and then as described [here](https://git.informatik.uni-leipzig.de/ocr-d/larex-annotation), e.g. `docker run --rm -u 0:$GROUPS -v path/to/workspace:/data bertsky/larex`
+
+### Usage
+* go to `http://localhost:8080/Larex` with your browser (preferably Chrome/chromium)
 
 ### Advantages
 * Very efficient for large amounts of pages (fast, has keyboard shortcuts for everything), esp. for text correction
@@ -125,13 +139,19 @@
     sudo apt install libgirepository1.0-dev
     pip install browse-ocrd
 
+### Usage
+
+    # cd into workspace directory
+    browse-ocrd mets.xml
+
 ### Advantages
 * Scheme support: OCR-D METS conventions (https://ocr-d.de/en/spec/mets) 
+* Shows pages on all fileGrps, including AlternativeImages
 * Platforms: Linux
 * Recommended usage: viewing
 
 ### Drawbacks
-* Only shows page-level images (but not region/line/word)
+* Only shows page-level (but not region/line/word) AlternativeImage
 * Slow on large documents with many/large pages
 * No zooming currently
 
@@ -145,6 +165,11 @@
 ### Installation
 
     sudo apt install feh
+
+### Usage
+
+    # cd into workspace directory
+    feh OCR-D-IMG-BIN/
 
 ### Advantages
 * Exact zoom interpolation
@@ -161,6 +186,11 @@
 
     sudo apt install evince
 
+### Usage
+
+    # cd into workspace directory
+    evince OCR-D-IMG-BIN/PAGE1.png
+
 ### Advantages
 * Has multi-page TIFF display
 
@@ -174,6 +204,13 @@
 ### Installation
 
     sudo apt install imagemagick
+
+### Usage
+
+    # cd into workspace directory
+    identify -verbose OCR-D-IMG/*.tiff
+    compare OCR-D-IMG-BIN1/PAGE1.png OCR-D-IMG-BIN2/PAGE1.png PAGE1-BIN1-BIN2.png
+    display OCR-D-IMG-BIN1/PAGE1.png OCR-D-IMG-BIN2/PAGE1.png PAGE1-BIN1-BIN2.png
 
 ### Advantages
 * Query images with [identify](https://imagemagick.org/script/identify.php)
