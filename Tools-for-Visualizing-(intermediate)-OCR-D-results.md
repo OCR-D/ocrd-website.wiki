@@ -1,68 +1,113 @@
-# PAGE-Tools
+# PAGE Tools
 
 ## [PRImA PageViewer](https://www.primaresearch.org/tools/PAGEViewer)
-### General introduction
-"The Page Viewer is a stand alone application for viewing page layout and text content of segmentation ground truth and results of page recognition/OCR systems. The natively supported file format is PAGE XML. However, ALTO XML, FineReader XML, and HOCR can be opened as well.
 
-The viewer shows the page layout as a transparent overlay on the document image. Text content and object attributes are displayed as tooltips.
+> The Page Viewer is a stand alone application for viewing page layout and text content of segmentation ground truth and results of page recognition/OCR systems. The natively supported file format is PAGE XML. However, ALTO XML, FineReader XML, and HOCR can be opened as well.
 
-The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS." (https://www.primaresearch.org/tools/PAGEViewer)
+> The viewer shows the page layout as a transparent overlay on the document image. Text content and object attributes are displayed as tooltips.
 
+> The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS." (https://www.primaresearch.org/tools/PAGEViewer)
+
+### Installation
+
+- download a pre-built [release from Github](https://github.com/PRImA-Research-Lab/prima-page-viewer/releases)
+- unzip somewhere
+- copy/symlink the startup script from your platform's subdirectory to your search `PATH`, probably adding `--resolve-dir $PWD` (or similar) to the arguments (in order to make PageViewer resolve relative image paths w.r.t. the current working directory instead of the XML file – which is more useful for OCR-D workspaces)
 
 ### Advantages
-* Scheme support: all PAGE versions 
+* Scheme support: all PAGE versions, but also ALTO
+* Shows fully recursive regions, including reading order
+* Shows all hierarchy levels from Border to Glyph
 * Platforms: Win, Linux, Mac
 * Recommended usage: viewing
 
 ### Drawbacks
+* Bugs related to zooming (which breaks tooltips)
+* Does not show AlternativeImage content
+* Does not rotate image according to annotated skew
+* Fixed colour scheme
+* No METS or directory navigation (pages have to be opened individually)
 
 ## [Aletheia](https://www.primaresearch.org/tools/Aletheia)
-### General introduction
-"Aletheia is an advanced system for accurate and yet cost-effective analysis, recognition and annotation of scanned documents. It aids the user with a number of automated and semi-automated tools which were developed and fine-tuned based on feedback from major libraries across Europe and from their digitisation service providers which are using it in a production environment.
 
-Cutting-edge features are, among others, the support of top-down ground truthing with sophisticated split and shrink tools as well as bottom-up ground truthing supporting the aggregation of lower-level elements to more complex structures. The integrated rules and guidelines validator, in combination with powerful correction tools, enable efficient production of highly accurate ground truth as well as standardised electronic renditions of digitised documents.
+> Aletheia is an advanced system for accurate and yet cost-effective analysis, recognition and annotation of scanned documents. It aids the user with a number of automated and semi-automated tools which were developed and fine-tuned based on feedback from major libraries across Europe and from their digitisation service providers which are using it in a production environment.
 
-In addition, special features such as a customisable virtual keyboard and the Aletheia Sans font with extensive coverage of special characters in Unicode have been developed to support working with the complexities of historical documents."(https://www.primaresearch.org/tools/Aletheia)
+> Cutting-edge features are, among others, the support of top-down ground truthing with sophisticated split and shrink tools as well as bottom-up ground truthing supporting the aggregation of lower-level elements to more complex structures. The integrated rules and guidelines validator, in combination with powerful correction tools, enable efficient production of highly accurate ground truth as well as standardised electronic renditions of digitised documents.
+
+> In addition, special features such as a customisable virtual keyboard and the Aletheia Sans font with extensive coverage of special characters in Unicode have been developed to support working with the complexities of historical documents.
+> (https://www.primaresearch.org/tools/Aletheia)
+
+### Installation
 
 ### Advantages
-* Scheme support: all PAGE versions 
+* Scheme support: all PAGE versions, but also ALTO
+* Shows fully recursive regions, including reading order
+* Shows all hierarchy levels from Border to Glyph
+* Offers lots of check/fixup tools for consistency
+* Platforms: Win
+* Recommended usage: editing and viewing
+* Some directory navigation (pages have to be opened collectively)
+
+### Drawbacks
+* Does not show AlternativeImage content
+* Does not rotate image according to annotated skew
+* Fixed colour scheme
+* No METS navigation
+* Not free
+
+## [Transkribus](https://transkribus.eu/Transkribus/)
+### Installation
+
+### Advantages
+
+### Drawbacks
+* Does not support recent PAGE versions
+* Not free
+
+## [LAREX](https://github.com/OCR4all/LAREX)
+### Installation
+
+### Advantages
+* Very efficient for large amounts of pages (fast, has keyboard shortcuts for everything), esp. for text correction
+* Offers custom auto-segmentation, including reading order
+* Variable colour scheme
 * Platforms: Win
 * Recommended usage: editing and viewing
 
 ### Drawbacks
-
-## [Transkribus](https://transkribus.eu/Transkribus/)
-### General introduction
-
-### Advantages
-
-### Drawbacks
-
-## [LAREX](https://github.com/OCR4all/LAREX)
-### General introduction
-
-### Advantages
-
-### Drawbacks
+* Does not show Border or hierarchy levels below TextLine
+* Does not show recursive regions
+* Does not show AlternativeImage content
+* Does not rotate image according to annotated skew
+* No direct METS navigation (custom, flat `bookpath` directory structure which needs to be exported from OCR-D fileGrps via `ocrd-export-larex`)
+* 
 
 ## [nw-page-editor](https://github.com/mauvilsa/nw-page-editor)
-### General introduction
-"nw-page-editor is an application for editing ground truth information for diverse purposes related to the areas of document processing and text recognition. The edition is done interactively and visually on top of images of scanned documents. Additionally the app supports many keyboard shortcuts to allow more efficient editing, see section Application usage shortcuts.
+> nw-page-editor is an application for editing ground truth information for diverse purposes related to the areas of document processing and text recognition. The edition is done interactively and visually on top of images of scanned documents. Additionally the app supports many keyboard shortcuts to allow more efficient editing, see section Application usage shortcuts.
 
-The app is available in two variants. The first variant is as a desktop application based on the NW.js framework thus making it cross-platform. The second variant is as a web application that allows remote editing by multiple users and can be easily setup via a docker container." (https://github.com/mauvilsa/nw-page-editor)
+> The app is available in two variants. The first variant is as a desktop application based on the NW.js framework thus making it cross-platform. The second variant is as a web application that allows remote editing by multiple users and can be easily setup via a docker container.
+> (https://github.com/mauvilsa/nw-page-editor)
+
+### Installation
 
 ### Advantages
 * Scheme support: PAGE XML Version [http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15] and property extensions (https://github.com/omni-us/pageformat) 
 * Platforms: Win, Linux, Mac
-* Recommended usage: editing and viewing
+* Recommended usage: ~~editing and~~ viewing
 
 ### Drawbacks
+* Custom PAGE extensions when editing
 
-# OCRD Mets Viewer and Tools
+# OCR-D Tools
 
 ## [OCRD Browser](https://github.com/hnesk/browse-ocrd)
-### General introduction
-"An extensible viewer for OCRD mets.xml files" (https://github.com/hnesk/browse-ocrd)
+> An extensible viewer for OCRD mets.xml files
+> (https://github.com/hnesk/browse-ocrd)
+
+### Installation
+
+    sudo apt install libgirepository1.0-dev
+    pip install browse-ocrd
 
 ### Advantages
 * Scheme support: OCR-D METS conventions (https://ocr-d.de/en/spec/mets) 
@@ -70,14 +115,51 @@ The app is available in two variants. The first variant is as a desktop applicat
 * Recommended usage: viewing
 
 ### Drawbacks
-
-
+* Only shows page-level images (but not region/line/word)
+* Slow on large documents with many/large pages
+* No zooming currently
 
 
 # Image Viewer and Tools
 ## [Feh](https://feh.finalrewind.org/)
-### General introduction
+### Installation
+
+    sudo apt install feh
 
 ### Advantages
+* Exact zoom interpolation
+* Extensive keyboard shortcuts
+* Allows keeping zoom level across pages
+* Very versatily and fast
+* Can browse multiple files, including thumbnail mode
 
 ### Drawbacks
+* No multi-page TIFF display
+
+## [Evince](https://wiki.gnome.org/Apps/Evince)
+### Installation
+
+    sudo apt install evince
+
+### Advantages
+* Has multi-page TIFF display
+
+### Drawbacks
+* Artefacts and/or decreased sharpness in zoom interpolation
+* Cannot browse multiple files
+
+## [ImageMagick](https://imagemagick.org)
+> Use ImageMagick® to create, edit, compose, or convert bitmap images. It can read and write images in a variety of formats (over 200) including PNG, JPEG, GIF, HEIC, TIFF, DPX, EXR, WebP, Postscript, PDF, and SVG. ImageMagick can resize, flip, mirror, rotate, distort, shear and transform images, adjust image colors, apply various special effects, or draw text, lines, polygons, ellipses and Bézier curves.
+
+### Installation
+
+    sudo apt install imagemagick
+
+### Advantages
+* Query images with [identify](https://imagemagick.org/script/identify.php)
+* Compare images with [compare](https://imagemagick.org/script/compare.php)
+* View images with [display](https://imagemagick.org/script/display.php)
+* Process images with [convert](https://imagemagick.org/script/convert.php)
+
+### Drawbacks
+
