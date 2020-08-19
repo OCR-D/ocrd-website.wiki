@@ -47,8 +47,14 @@ In addition, special features such as a customisable virtual keyboard and the Al
 
 ## [nw-page-editor](https://github.com/mauvilsa/nw-page-editor)
 ### General introduction
+"nw-page-editor is an application for editing ground truth information for diverse purposes related to the areas of document processing and text recognition. The edition is done interactively and visually on top of images of scanned documents. Additionally the app supports many keyboard shortcuts to allow more efficient editing, see section Application usage shortcuts.
+
+The app is available in two variants. The first variant is as a desktop application based on the NW.js framework thus making it cross-platform. The second variant is as a web application that allows remote editing by multiple users and can be easily setup via a docker container." (https://github.com/mauvilsa/nw-page-editor)
 
 ### Advantages
+* Scheme support: PAGE XML Version [http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15] and property extensions (https://github.com/omni-us/pageformat) 
+* Platforms: Win, Linux, Mac
+* Recommended usage: editing and viewing
 
 ### Drawbacks
 
@@ -59,8 +65,8 @@ In addition, special features such as a customisable virtual keyboard and the Al
 "An extensible viewer for OCRD mets.xml files" (https://github.com/hnesk/browse-ocrd)
 
 ### Advantages
-* Scheme support: all PAGE versions 
-* Platforms: Win
+* Scheme support: OCR-D METS conventions (https://ocr-d.de/en/spec/mets) 
+* Platforms: Linux
 * Recommended usage: viewing
 
 ### Drawbacks
