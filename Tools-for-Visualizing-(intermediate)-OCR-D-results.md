@@ -31,6 +31,7 @@
 
 ## [OCRD Browser](https://github.com/hnesk/browse-ocrd)
 ### General introduction
+An extensible viewer for OCRD mets.xml files
 
 ### Advantages
 
