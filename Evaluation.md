@@ -10,6 +10,7 @@
 	* [PRImA LayoutEval](#prima-layouteval)
 	* [Dinglehopper](#dinglehopper)
 	* [cor-asv-ann-evaluate](#cor-asv-ann-evaluate)
+     * [ocreval](#eddieantonio--ocreval)
 	* [Leptonica / pyleptonica](#leptonica--pyleptonica)
 	* [impactcentre/ocrevalUAtion](#impactcentreocrevaluation)
 	* [qurator-spk/ocrd_repair_inconsistencies](#qurator-spkocrd_repair_inconsistencies)
@@ -71,7 +72,7 @@ https://www.dropbox.com/s/ky53r9k79tb0ywz/LayoutEvaluation_1.9.132.zip?dl=0
 
 (partial documentation:) https://github.com/PRImA-Research-Lab/prima-layout-eval/blob/master/doc/liblayouteval.pdf
 
-# ocrd-segment-evaluate
+### ocrd-segment-evaluate
 
 A Free Software reimplementation of PRIMA LayoutEval in Python has been begun by @bertsky and @wrznr:
   * https://github.com/OCR-D/ocrd_segment/blob/master/ocrd_segment/evaluate.py
@@ -89,6 +90,12 @@ https://github.com/qurator-spk/dinglehopper
 https://github.com/ASVLeipzig/cor-asv-ann
 
 … text alignment CER (mean+variance) with (multi-OCR) aggregation across pages/documents, confusion statistics, various metrics and normalization options (GT levels)
+
+### eddieantonio / ocreval
+
+https://github.com/eddieantonio/ocreval
+
+... ISRI evaluation tools with Unicode fixes
 
 ### Leptonica / pyleptonica
 
