@@ -77,7 +77,6 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 * Does not rotate image according to annotated skew
 * Fixed colour scheme
 * No METS navigation
-* Not free
 
 ## [Transkribus](https://transkribus.eu/Transkribus/)
 ### Installation
