@@ -41,6 +41,11 @@ so to inform your fellow OCR-D users.
 * [[Introduction to OCR-D workflows|Intro workflows]]
 * [[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]
 
+## Discussions
+
+* [[Open Tech Call - APIs - 2020-08-06|2020-08-06]]
+* [[Open Tech Call - API / Workflows - 2020-08-20|2020-08-20]]
+
 ## Expert section on OCR-D-workflows
 ### Particular workflow steps
 * [[Image Preprocessing|Image Preprocessing]]
