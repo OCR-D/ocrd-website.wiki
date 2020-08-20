@@ -136,7 +136,7 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 
 ### Installation
 
-    sudo apt install libgirepository1.0-dev
+    sudo apt install libcairo2-dev libgtk-3-dev libglib2.0-dev libgtksourceview-3.0-dev libgirepository1.0-dev
     pip install browse-ocrd
 
 ### Usage
