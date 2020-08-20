@@ -1,5 +1,27 @@
 # OCR-D - evaluation of workflows and intermediate results
 
+<!-- BEGIN-MARKDOWN-TOC -->
+* [Problem statement](#problem-statement)
+* [Tasks](#tasks)
+	* [Preprocessing](#preprocessing)
+	* [Segmentation](#segmentation)
+	* [Recognition / Post-correction](#recognition--post-correction)
+* [Tools](#tools)
+	* [PRImA LayoutEval](#prima-layouteval)
+	* [Dinglehopper](#dinglehopper)
+	* [cor-asv-ann-evaluate](#cor-asv-ann-evaluate)
+	* [Leptonica / pyleptonica](#leptonica--pyleptonica)
+	* [impactcentre/ocrevalUAtion](#impactcentreocrevaluation)
+	* [qurator-spk/ocrd_repair_inconsistencies](#qurator-spkocrd_repair_inconsistencies)
+	* [language-tool](#language-tool)
+* [Data](#data)
+	* [structural GT (for preprocessing and segmentation)](#structural-gt-for-preprocessing-and-segmentation)
+	* [textual GT (for recognition)](#textual-gt-for-recognition)
+* [Articles](#articles)
+* [Outlook](#outlook)
+
+<!-- END-MARKDOWN-TOC -->
+
 ## Problem statement
 
 Which data and tools can we use to objectively measure quality and compare results of both complete workflows and individual steps (beyond final text Character Error Rate) on a non-representative sample?
@@ -49,9 +71,12 @@ https://www.dropbox.com/s/ky53r9k79tb0ywz/LayoutEvaluation_1.9.132.zip?dl=0
 
 (partial documentation:) https://github.com/PRImA-Research-Lab/prima-layout-eval/blob/master/doc/liblayouteval.pdf
 
-A Free Software reimplementation in Python has been begun by @bertsky and @wrznr:
+# ocrd-segment-evaluate
+
+A Free Software reimplementation of PRIMA LayoutEval in Python has been begun by @bertsky and @wrznr:
   * https://github.com/OCR-D/ocrd_segment/blob/master/ocrd_segment/evaluate.py
   * https://github.com/OCR-D/ocrd_segment/wiki
+  * https://github.com/OCR-D/ocrd_segment/wiki/SegmentationEvaluation
 
 ### Dinglehopper
 
