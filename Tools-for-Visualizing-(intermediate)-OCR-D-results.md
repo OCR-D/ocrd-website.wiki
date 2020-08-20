@@ -19,7 +19,7 @@
 
 > The viewer shows the page layout as a transparent overlay on the document image. Text content and object attributes are displayed as tooltips.
 
-> The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS." (https://www.primaresearch.org/tools/PAGEViewer)
+> The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS. (https://www.primaresearch.org/tools/PAGEViewer)
 
 ### Installation
 
@@ -61,7 +61,14 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 > In addition, special features such as a customisable virtual keyboard and the Aletheia Sans font with extensive coverage of special characters in Unicode have been developed to support working with the complexities of historical documents.
 > (https://www.primaresearch.org/tools/Aletheia)
 
+Aletheia is available either as a free _Lite_ version (only requires registration via Email) or as a _Pro_ version (annual paid subscription, added features and support). 
+
+See also the [feature comparsion](https://www.primaresearch.org/tools/Aletheia/Editions) for both versions.
+
 ### Installation
+
+- unzip somewhere
+- run `Aletheia.exe`
 
 ### Advantages
 * Scheme support: all PAGE versions, but also ALTO
