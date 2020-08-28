@@ -40,6 +40,7 @@ so to inform your fellow OCR-D users.
 * [[Introduction to OCR-D processors|Intro processors]]
 * [[Introduction to OCR-D workflows|Intro workflows]]
 * [[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]
+* [[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]
 
 ## Discussions
 
