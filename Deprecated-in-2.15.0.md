@@ -4,7 +4,7 @@ With releases [2.11.0](https://github.com/OCR-D/core/releases/v2.11.0) and [2.15
 
 **NOTE:** This document uses the long-form options for clarity, you can always use `-m` instead of `--mets` and `-d` instead of `--directory`.
 
-**NOTE:** There are sensible defaults for both `--directory` (current working directory) and `--mets` (`mets.xml`). If your current working directory is a workspace directory, you cann call all commands without either:
+**NOTE:** There are sensible defaults for both `--directory` (current working directory) and `--mets` (`mets.xml`). If your current working directory is a workspace directory, you can call all commands without either:
   * `ocrd workspace -d $PWD -m mets.xml validate` -> `ocrd workspace validate`
   * `ocrd workspace -d . -m mets.xml init` -> `ocrd workspace init`
   * etc.
@@ -12,7 +12,7 @@ With releases [2.11.0](https://github.com/OCR-D/core/releases/v2.11.0) and [2.15
 
 ## `--mets-basename` vs `--mets`
 
-`ocrd workspace` no longer supports the  `--mets-basename` option. An option `--mets` is introduced that can be used instead:
+`ocrd workspace` no longer supports the `--mets-basename` option. An option `--mets` is introduced that can be used instead:
 
 * `ocrd workspace --mets-basename foo.xml init` -> `ocrd workspace --mets foo.xml init`
 
