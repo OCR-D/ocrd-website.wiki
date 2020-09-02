@@ -87,7 +87,7 @@ See also the [feature comparsion](https://www.primaresearch.org/tools/Aletheia/E
 
 ## [Transkribus](https://transkribus.eu/Transkribus/)
 ### Installation
-
+* https://transkribus.eu/wiki/index.php/Download_and_Installation
 ### Advantages
 
 ### Drawbacks
