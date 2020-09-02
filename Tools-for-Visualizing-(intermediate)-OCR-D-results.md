@@ -1,5 +1,5 @@
    * [PAGE Tools](#page-tools)
-      * [<a href="https://www.primaresearch.org/tools/PAGEViewer" rel="nofollow">PRImA PageViewer</a>](#prima-pageviewer)
+      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#prima-pageviewer">PRImA PageViewer</a>](#prima-pageviewer)
       * [<a href="https://www.primaresearch.org/tools/Aletheia" rel="nofollow">Aletheia</a>](#aletheia)
       * [<a href="https://transkribus.eu/Transkribus/" rel="nofollow">Transkribus</a>](#transkribus)
       * [<a href="https://github.com/OCR4all/LAREX">LAREX</a>](#larex)
