@@ -5,7 +5,7 @@
       * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#LAREX">LAREX</a>](#larex)
       * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#nw-page-editor">nw-page-editor</a>](#nw-page-editor)
    * [METS Tools](#mets-tools)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#browse-ocrd">OCRD Browser</a>](#ocrd-browser)
+      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#ocrd-browser">OCRD Browser</a>](#ocrd-browser)
    * [Image Viewer and Tools](#image-viewer-and-tools)
       * [<a href="https://feh.finalrewind.org/" rel="nofollow">Feh</a>](#feh)
       * [<a href="https://wiki.gnome.org/Apps/Evince" rel="nofollow">Evince</a>](#evince)
