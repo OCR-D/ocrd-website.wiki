@@ -39,7 +39,7 @@ so to inform your fellow OCR-D users.
 </details>
 
 <details>
-<summary>Expert section on OCR-D-workflows</summary>
+<summary>Expert section on OCR-D- workflows</summary>
 <br>
 Particular workflow steps<br>
 <ul>
