@@ -8,3 +8,62 @@ Feel free to add links to the [[Wiki homepage|Home]] or create a new wiki page.
 Drop a line in the [OCR-D gitter chat](https://gitter.im/OCR-D/Lobby) if you do
 so to inform your fellow OCR-D users.
 
+<details>
+<summary>Articles and tutorials</summary>
+<br>
+<ul>
+<li>[[Running OCR-D on macOS|OCR-D on macOS]]</li>
+<li>[[Running OCR-D in Windows 10 with Windows Subsystem for Linux|OCR-D on Windows]]</li>
+<li>[[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]</li>
+<li><a href="https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit">Mapping PAGE to ALTO</a></li>
+<li><a href="https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats">Comparison of OCR formats (outdated)</a></li>
+<li>[[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]</li>
+<li>[[How to use the bulk-add command to generate workspaces from existing files|Workspace-Bulk-Add]]</li>
+<li>[[Evaluation of (intermediary) steps of an OCR workflow|Evaluation]]</li>
+<li>[[A quickstart guide to ocrd workspace|Intro ocrd workspace CLI]]</li>
+<li>[[Introduction to parameters in OCR-D|Intro parameters]]</li>
+<li>[[Introduction to OCR-D processors|Intro processors]]</li>
+<li>[[Introduction to OCR-D workflows|Intro workflows]]</li>
+<li>[[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]</li>
+<li>[[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]</li>
+</ul>
+</details>
+
+<details>
+<summary>Discussions</summary>
+<br>
+<ul>
+<li>[[Open Tech Call - APIs - 2020-08-06|2020-08-06]]</li>
+<li>[[Open Tech Call - API / Workflows - 2020-08-20|2020-08-20]]</li>
+</ul>
+</details>
+
+<details>
+<summary>Expert section on OCR-D-workflows</summary>
+<br>
+Particular workflow steps<br>
+<ul>
+<li>[[Image Preprocessing|Image Preprocessing]]</li>
+<li>[[Layout Analysis|Layout Analysis]]</li>
+<li>[[Text Recognition and Optimization|Text Recognition and Optimization]]</li>
+</ul>
+</details>
+
+<details>
+<summary>Recommended workflows</summary>
+<br>
+<ul>
+<li>[[Successful Workflows for Particular Material (Template)|Successful Workflows for Particular Material (Template)]]</li>
+</ul>
+</details>
+
+<details>
+<summary>Videos</summary>
+<br>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=l-rCdHjCq1A">How to recognize text from images (Tesseract training with OCR-D) - Part 1</a></li>
+<li><a href="https://www.youtube.com/watch?v=RPflvqqhdXs">How to recognize text from images (Tesseract training with OCR-D) - Part 2</a></li>
+<li><a href="https://www.youtube.com/watch?v=l-rCdHjCq1A">How to recognize text from images (Tesseract training with OCR-D) - Part 3</a></li>
+</ul>
+</details>
+
