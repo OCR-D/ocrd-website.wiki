@@ -1,6 +1,8 @@
 <!-- vim: set ft=markdown: -->
 
-<details open>
+Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
+
+<details>
 <summary>Articles and tutorials</summary>
 <br>
 <ul>
@@ -21,7 +23,7 @@
 </ul>
 </details>
 
-<details open>
+<details>
 <summary>Discussions</summary>
 <br>
 <ul>
@@ -30,7 +32,7 @@
 </ul>
 </details>
 
-<details open>
+<details>
 <summary>Expert section on OCR-D- workflows</summary>
 <br>
 Particular workflow steps<br>
@@ -41,7 +43,7 @@ Particular workflow steps<br>
 </ul>
 </details>
 
-<details open>
+<details>
 <summary>Recommended workflows</summary>
 <br>
 <ul>
@@ -49,7 +51,7 @@ Particular workflow steps<br>
 </ul>
 </details>
 
-<details open>
+<details>
 <summary>Videos</summary>
 <br>
 <ul>
