@@ -1,7 +1,9 @@
 # Using OCR-D on Debian and Ubuntu
 
 OCR-D can be installed on different versions of Debian and Ubuntu for Intel / AMD hosts.
-Installation on other host architectures like ARM or PowerPC works partially and will be addressed separately.
+Installation on other host architectures like ARM or PowerPC works partially and is addressed separately:
+
+* [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
 
 ## Preconditions
 
