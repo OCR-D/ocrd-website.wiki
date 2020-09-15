@@ -27,6 +27,7 @@ so to inform your fellow OCR-D users.
 
 ## Articles and tutorials
 
+* [[Running OCR-D on different versions of Debian and Ubuntu|OCR-D on Debian and Ubuntu]]
 * [[Running OCR-D on macOS|OCR-D on macOS]]
 * [[Running OCR-D in Windows 10 with Windows Subsystem for Linux|OCR-D on Windows]]
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
