@@ -62,7 +62,7 @@ docker run ocrd/all:minimum ocrd-olena-binarize --help
 
 `docker run` supports a multitude of command line options, here is a list of the most important ones, that you should consider setting:
 
-* `-u`: Sets the user id/group of the user the container should be run as. In most cases, this should be your own user/group.
+* `--user` / `-u`: Sets the user id/group of the user the container should be run as. In most cases, this should be your own user/group.
 * `--rm`: Removes the container after executing. Without this flag, stopped containers will start piling up and eating up HDD space.
 * `-v` / `--mount`: These flags allow *mounting* data from the host system into the container. The `-v` has a simpler syntax for the use case of mounting a host directory to a container directory (`-v /host/path:/container/path`) whereas `--mount` is more powerful and versatile.
 * `-i` / `-t`: Marks the container run to be *interactive* (`-i`) and connects a *terminal* (`-t`): These flags go together and are a requisite for interactive sessions.
@@ -70,7 +70,7 @@ docker run ocrd/all:minimum ocrd-olena-binarize --help
 A reasonable call to binarize all images in a workspace in the current working directory with ocrd_olena (line breaks for readability):
 
 ```sh
-docker run --rm -u $(id -u):$(id -g) \
+docker run --rm --user $(id -u):$(id -g) \
     -v $PWD:/data ocrd/all:minimum \
     ocrd-olena-binarize -I FULL -O BIN -g page1
 ```
