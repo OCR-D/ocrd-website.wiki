@@ -64,14 +64,14 @@ docker run ocrd/all:minimum ocrd-olena-binarize --help
 
 * `--user` / `-u`: Sets the user id/group of the user the container should be run as. In most cases, this should be your own user/group.
 * `--rm`: Removes the container after executing. Without this flag, stopped containers will start piling up and eating up HDD space.
-* `-v` / `--mount`: These flags allow *mounting* data from the host system into the container. The `-v` has a simpler syntax for the use case of mounting a host directory to a container directory (`-v /host/path:/container/path`) whereas `--mount` is more powerful and versatile.
+* `--volume` / `--mount`: These flags allow *mounting* data from the host system into the container. The `--volume` has a simpler syntax for the use case of mounting a host directory to a container directory (`--volume /host/path:/container/path`) whereas `--mount` is more powerful and versatile.
 * `-i` / `-t`: Marks the container run to be *interactive* (`-i`) and connects a *terminal* (`-t`): These flags go together and are a requisite for interactive sessions.
 
 A reasonable call to binarize all images in a workspace in the current working directory with ocrd_olena (line breaks for readability):
 
 ```sh
 docker run --rm --user $(id -u):$(id -g) \
-    -v $PWD:/data ocrd/all:minimum \
+    --volume $PWD:/data ocrd/all:minimum \
     ocrd-olena-binarize -I FULL -O BIN -g page1
 ```
 
@@ -105,7 +105,7 @@ Note however, that while useful for getting started, you should not run Docker c
 The simplest way to mount data into a container is the `-v` flag, that allows mapping host directory to container directory. By convention, we use the `/data` path inside Docker containers for data processing, so for most use cases, it should suffice to mount the workspace directory on the host to the `/data` directory in the container:
 
 ```sh
-$ docker run -v /path/to/workspace:/data [...]
+$ docker run --volume /path/to/workspace:/data [...]
 ```
 
 You can however also mount individual files by using the `--mount` option, which is particularly useful to mount models, configuration files etc. to a specific location in the container. For example to mount a specific tesseract model to the right location for ocrd_tesserocr:
