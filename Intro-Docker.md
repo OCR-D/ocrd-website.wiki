@@ -102,7 +102,7 @@ Note however, that while useful for getting started, you should not run Docker c
 
 ### Mounting data
 
-The simplest way to mount data into a container is the `-v` flag, that allows mapping host directory to container directory. By convention, we use the `/data` path inside Docker containers for data processing, so for most use cases, it should suffice to mount the workspace directory on the host to the `/data` directory in the container:
+The simplest way to mount data into a container is the `--volume` flag, that allows mapping host directory to container directory. By convention, we use the `/data` path inside Docker containers for data processing, so for most use cases, it should suffice to mount the workspace directory on the host to the `/data` directory in the container:
 
 ```sh
 $ docker run --volume /path/to/workspace:/data [...]
