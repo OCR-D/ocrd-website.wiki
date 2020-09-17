@@ -22,7 +22,12 @@ Homebrew installs python3.8 or newer by default, but the different versions of T
 
     brew install "python@3.7"
 
-In additionl several other packages must be installed with Homebrew (tbd).
+If python3.8 was already installed before, a symbolic link `/usr/local/bin/python3.7` must be added manually after the installation of python3.7.
+
+In addition several other packages must be installed with Homebrew (tbd, list incomplete).
+
+    # Required by ocrd_olena.
+    brew install imagemagick
 
 ### Installation of XCode
 
