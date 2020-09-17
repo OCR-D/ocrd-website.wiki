@@ -1,5 +1,7 @@
 ## OCR-D Installation on NVIDIA Jetson Nano and Xavier
 
+**Note: This documentation is old. It needs an update to use `ocrd_all`.**
+
 ### Basic installations
 
 #### Install Python3 module venv
