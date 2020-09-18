@@ -62,7 +62,7 @@ Options:
 
 The `-m/--mets` option allows you to define the path to the `mets.xml` if it is not in the current working directory.
 
-The `-l/--loglevel` option overrides log level for all processors. Run with `-l DEBUG` to get the most detailled log output.
+The `-l/--loglevel` option overrides log level for all processors. Run with `-l DEBUG` to get the most detailed log output.
 
 The main benefit of the `--overwrite` option is in re-processing a workflow. Normally, a processor will abort with an error message if any of the output files it intends to create already exist. With `--overwrite` these warnings go away. While useful for debugging and developing a workflow, you should *never use `--overwrite` in a production environment!* If not re-processing, these errors are genuine bugs, please [report them](https://github.com/OCR-D/core/issues/new) instead of hiding them with `--overwrite`.
 
