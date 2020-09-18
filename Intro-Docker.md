@@ -116,7 +116,7 @@ docker run --mount type=bind,source=/path/to/model.traineddata,destination=/usr/
 
 ### Cleaning up
 
-If you do not use the `--rm` flag consistenly, you will end up with stopped containers and obsolete images over time.
+If you do not use the `--rm` flag consistently, you will end up with stopped containers and obsolete images over time.
 
 The simplest way to clean up everything - dangling images, stopped containers, unused network bridges etc. - is the `docker system prune` command. It will ask for confirmation and show you how much HDD space was reclaimed.
 
