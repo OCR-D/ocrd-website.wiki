@@ -42,7 +42,7 @@ Most options have a long form, beginning with two `--` and using `-`-separated w
 
 ## `--help`, `--version` and `--dump-json`
 
-These are documentation-related options that allow users and software developers to learn how a particular processor works (`--help`), at which version the processor and underlying [OCR-D/core](https://github.com/OCR-D/core) software are (`--version`) and to directly inspect the [ocrd-tool.json](https://ocr-d.de/en/spec/ocrd_tool) of a procesor (`--dump-json`).
+These are documentation-related options that allow users and software developers to learn how a particular processor works (`--help`), at which version the processor and underlying [OCR-D/core](https://github.com/OCR-D/core) software are (`--version`) and to directly inspect the [ocrd-tool.json](https://ocr-d.de/en/spec/ocrd_tool) of a processor (`--dump-json`).
 
 **Note:** As of [OCR-D/core v2.12.0](https://github.com/OCR-D/core/releases), you can also just omit all options to get the `--help` output of a processor:
 
