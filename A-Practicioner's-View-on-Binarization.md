@@ -34,5 +34,5 @@ Furthermore, at least for the class of adaptive algorithms, there is an addition
 
 [@jbarth-ubhd](https://gitter.im/OCR-D/Lobby?at=5f2bf201a2fddd664428c7a5):
 
-> sauvola + kim is recommended in https://ocr-d.de/en/workflows for binarization, but sauvola parameter k is depended on black and white level. The wolf algorithm works independed of black and white level (does not need an individual parameter). singh is second best, sauvola-ms-split produces the thinnest of acceptable results. See https://digi.ub.uni-heidelberg.de/diglitData/v/olena-20200807.tif (multi-layer tif with different methods {method label at bottom} & black+white+noise levels)
+> sauvola + kim is recommended in https://ocr-d.de/en/workflows for binarization, but sauvola parameter k is depended on black and white level. The wolf algorithm works independent of black and white level (does not need an individual parameter). singh is second best, sauvola-ms-split produces the thinnest of acceptable results. See https://digi.ub.uni-heidelberg.de/diglitData/v/olena-20200807.tif (multi-layer tif with different methods {method label at bottom} & black+white+noise levels)
 
