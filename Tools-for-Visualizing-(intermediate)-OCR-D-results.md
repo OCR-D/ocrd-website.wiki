@@ -63,7 +63,7 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 
 Aletheia is available either as a free _Lite_ version (only requires registration via Email) or as a _Pro_ version (annual paid subscription, added features and support). 
 
-See also the [feature comparsion](https://www.primaresearch.org/tools/Aletheia/Editions) for both versions.
+See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/Editions) for both versions.
 
 ### Installation
 
