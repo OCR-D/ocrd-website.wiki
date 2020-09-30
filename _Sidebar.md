@@ -52,6 +52,29 @@ Particular workflow steps<br>
 </details>
 
 <details>
+  <summary>Workflow Guide</summary>
+  <ul>
+    <li>[[Workflow Guide: preprocessing|Workflow-Guide-preprocessing]]</li>
+    <li>[[Workflow Guide: binarization|Workflow-Guide-binarization]]</li>
+    <li>[[Workflow Guide: cropping|Workflow-Guide-cropping]]</li>
+    <li>[[Workflow Guide: denoising|Workflow-Guide-denoising]]</li>
+    <li>[[Workflow Guide: deskewing|Workflow-Guide-deskewing]]</li>
+    <li>[[Workflow Guide: dewarping|Workflow-Guide-dewarping]]</li>
+    <li>[[Workflow Guide: region-segmentation|Workflow-Guide-region-segmentation]]</li>
+    <li>[[Workflow Guide: clipping|Workflow-Guide-clipping]]</li>
+    <li>[[Workflow Guide: line-segmentation|Workflow-Guide-line-segmentation]]</li>
+    <li>[[Workflow Guide: resegmentation|Workflow-Guide-resegmentation]]</li>
+    <li>[[Workflow Guide: text-recognition|Workflow-Guide-text-recognition]]</li>
+    <li>[[Workflow Guide: text-alignment|Workflow-Guide-text-alignment]]</li>
+    <li>[[Workflow Guide: post-correction|Workflow-Guide-post-correction]]</li>
+    <li>[[Workflow Guide: ocr-evaluation|Workflow-Guide-ocr-evaluation]]</li>
+    <li>[[Workflow Guide: adaption-of-coordinates|Workflow-Guide-adaption-of-coordinates]]</li>
+    <li>[[Workflow Guide: format-conversion|Workflow-Guide-format-conversion]]</li>
+    <li>[[Workflow Guide: archiving|Workflow-Guide-archiving]]</li>
+  </ul>
+</details>
+
+<details>
 <summary>Videos</summary>
 <br>
 <ul>

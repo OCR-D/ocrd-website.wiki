@@ -1,0 +1,98 @@
+
+In this processing step, an (optimized) document image is taken as an input and the
+image is segmented into the various regions, including columns.
+Segments are also classified, either coarse (text, separator, image, table, ...) or fine-grained (paragraph, marginalia, heading, ...).
+
+**Note:** If you use `ocrd-tesserocr-segment-region`, which uses only bounding boxes instead of polygon coordinates,
+then you should post-process via `ocrd-segment-repair` with `plausibilize=True` to obtain better results without large overlaps.
+
+**Note:** The `ocrd-sbb-textline-detector` and `ocrd-cis-ocropy-segment` processors do not only segment the page, but also the text lines within
+the detected text regions in one step. Therefore with those (and only with those!) processors you don't
+need to segment into lines in an extra step.
+
+
+<table class="before-after">
+  <thead>
+    <tr>
+      <th>&nbsp;</th>
+      <th>&nbsp;</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <a href="https://ocr-d.de/assets/workflow/OCR-D-IMG-CROP_0001.png"><img src="https://ocr-d.de/assets/workflow/OCR-D-IMG-CROP_0001.png" alt=""></a>
+      </td>
+      <td>
+        <a href="https://ocr-d.de/assets/workflow/seg-page.PNG"><img src="https://ocr-d.de/assets/workflow/seg-page.PNG" alt=""></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+#### Available processors
+
+<table class="processor-table">
+  <thead>
+    <tr>
+      <th>Processor</th>
+      <th>Parameter</th>
+      <th>Remarks</th>
+    <th>Call</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-processor="ocrd-tesserocr-segment-region">
+      <td>ocrd-tesserocr-segment-region</td>
+      <td></td>
+      <td>Recommended</td>
+      <td><code>ocrd-tesserocr-segment-region -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG</code></td>
+    </tr>
+    <tr data-processor="ocrd-segment-repair">
+      <td>ocrd-segment-repair</td>
+      <td><code>-P plausibilize true</code></td>
+      <td>Only to be used after `ocrd-tesserocr-segment-region`</td>
+      <td><code>ocrd-segment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true</code></td>
+    </tr>
+    <tr data-processor="ocrd-sbb-textline-detector">
+      <td>ocrd-sbb-textline-detector</td>
+      <td><code>-P model /path/to/model</code></td>
+      <td>Models can be found [here](https://qurator-data.de/sbb_textline_detector/); you need to **pass your local path to the model on your hard drive** as parameter value for this processor to work!</td>
+      <td><code>ocrd-sbb-textline-detector -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-LINE -P model /path/to/model</code></td>
+    </tr>
+    <tr data-processor="ocrd-cis-ocropy-segment">
+      <td>ocrd-cis-ocropy-segment</td>
+      <td><code>-P level-of-operation page</code></td>
+      <td></td>
+    <td><code>ocrd-cis-ocropy-segment -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-LINE -P level-of-operation page</code></td>
+    </tr>
+    <tr data-processor="ocrd-anybaseocr-block-segmentation">
+      <td>ocrd-anybaseocr-block-segmentation</td>
+      <td><code>-P block_segmentation_model /path/to/mrcnn</code><br/>
+  <code>block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code>
+      </td>
+      <td>For available models take a look at this <a href="https://github.com/OCR-D/ocrd_anybaseocr/tree/master/ocrd_anybaseocr/models"; you need to **pass your local path to the model on your hard drive**
+    as parameter value for this processor to work!>site</a></td>
+      <td><code>ocrd-anybaseocr-block-segmentation -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG -P block_segmentation_model /path/to/mrcnn -P block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code></td>
+    </tr>
+    <tr data-processor="ocrd-pc-segmentation">
+      <td>ocrd-pc-segmentation</td>
+      <td></td>
+      <td></td>
+      <td><code>ocrd-pc-segmentation -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG</code></td>
+    </tr>
+  </tbody>
+</table>
+
+## Notes on parameter usage
+
+E.g.
+
+  * *which parameters do you use with what values?*
+  * *which parameters are insufficiently documented?*
+  * *which aspects of a processor should be parameterizable but are not?*
+
+## Notes on document-specific usage
+
+E.g. *which processors worked best with what material?* -- feel free to post sample images here, too.

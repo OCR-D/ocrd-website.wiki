@@ -50,13 +50,32 @@ so to inform your fellow OCR-D users.
 * [[Open Tech Call - API / Workflows - 2020-08-20|2020-08-20]]
 
 ## Expert section on OCR-D-workflows
+
 ### Particular workflow steps
-* [[Image Preprocessing|Image Preprocessing]]
-* [[Layout Analysis|Layout Analysis]]
-* [[Text Recognition and Optimization|Text Recognition and Optimization]]
+
+* [[Workflow Guide: preprocessing|Workflow-Guide-preprocessing]]
+* [[Workflow Guide: binarization|Workflow-Guide-binarization]]
+* [[Workflow Guide: cropping|Workflow-Guide-cropping]]
+* [[Workflow Guide: denoising|Workflow-Guide-denoising]]
+* [[Workflow Guide: deskewing|Workflow-Guide-deskewing]]
+* [[Workflow Guide: dewarping|Workflow-Guide-dewarping]]
+* [[Workflow Guide: region-segmentation|Workflow-Guide-region-segmentation]]
+* [[Workflow Guide: clipping|Workflow-Guide-clipping]]
+* [[Workflow Guide: line-segmentation|Workflow-Guide-line-segmentation]]
+* [[Workflow Guide: resegmentation|Workflow-Guide-resegmentation]]
+* [[Workflow Guide: text-recognition|Workflow-Guide-text-recognition]]
+* [[Workflow Guide: text-alignment|Workflow-Guide-text-alignment]]
+* [[Workflow Guide: post-correction|Workflow-Guide-post-correction]]
+* [[Workflow Guide: ocr-evaluation|Workflow-Guide-ocr-evaluation]]
+* [[Workflow Guide: adaption-of-coordinates|Workflow-Guide-adaption-of-coordinates]]
+* [[Workflow Guide: format-conversion|Workflow-Guide-format-conversion]]
+* [[Workflow Guide: archiving|Workflow-Guide-archiving]]
+
 
 ### Recommended workflows
+
 * [[Successful Workflows for Particular Material (Template)|Successful Workflows for Particular Material (Template)]]
+* [Selection of OCR-D workflows](https://github.com/kba/ocrd-workflows)
 
 ## Videos
 

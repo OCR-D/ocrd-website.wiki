@@ -55,7 +55,7 @@ the raw image is taken and enhanced by e.g. grayscale conversion, brightness nor
 E.g.
 
   * *which parameters do you use with what values?*
-  * *which parameters are insuficiently documented?*
+  * *which parameters are insufficiently documented?*
   * *which aspects of a processor should be parameterizable but are not?*
 
 ## Notes on document-specific usage
