@@ -88,7 +88,7 @@ We recommend using the `maximum` or `maximum-git` tags unless you don't need all
 
 ## Tips and Tricks
 
-### Logging into a container
+### Log into a container
 
 The [`docker run` command line syntax](#advanced-docker-run) can be daunting and error-prone, especially when you're just starting out with OCR-D processors.
 
