@@ -19,7 +19,7 @@ An overview on the existing model repositories and short descriptions on the mos
       <td><code>-P model Fraktur</code><br/>
         <code>model "GT4HistOCR_50000000.997_191951</code>
       </td>
-      <td>Recommended <br/> Model can be found <a href="https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/Fraktur_5000000/">here</a><br/>/tessdata_best/GT4HistOCR_50000000.997_191951.traineddata)</td>
+      <td>Recommended <br/> Model can be found <a href="https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/GT4HistOCR_5000000/tessdata_best/">here</a><br/>(GT4HistOCR_50000000.997_191951.traineddata),<br/>a faster variant is <a href="https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/GT4HistOCR_5000000/tessdata_fast/">here</a></td>
       <td><code>TESSDATA_PREFIX="/test/data/tesseractmodels/" ocrd-tesserocr-recognize -I OCR-D-DEWARP-LINE -O OCR-D-OCR -P model Fraktur</code></td>
     </tr>
     <tr data-processor="ocrd-calamari-recognize">
@@ -36,9 +36,18 @@ An overview on the existing model repositories and short descriptions on the mos
 
 
 **Note:** For `ocrd-tesserocr` the environment variable `TESSDATA_PREFIX` has
-to be set to point to the directory where the used models are stored. (The
-directory should at least contain the following models: `deu.traineddata`,
-`eng.taineddata`, `osd.traineddata`)
+to be set to point to the directory where the used models are stored unless
+the default directory (normally $VIRTUAL_ENV/share/tessdata) is used.
+The directory should at least contain the following models:
+`deu.traineddata`, `eng.traineddata`, `osd.traineddata`.
+
+**Note:** Faster models for `tesserocr-recognize` are available from
+https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/Fraktur_5000000/tessdata_fast/.
+A good and currently the fastest model is
+[Fraktur-fast](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/Fraktur_5000000/tessdata_fast/Fraktur-fast.traineddata).
+UB Mannheim provides many more [models online](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/)
+which were trained on different GT data sets, for example from
+[Austrian Newspapers](https://ub-backup.bib.uni-mannheim.de/~stweil/ocrd-train/data/ONB/tessdata_fast/).
 
 
 **Note:** If you want to go on with the optional post correction, you should also set the `textequiv_level` to `glyph` or in the case of
