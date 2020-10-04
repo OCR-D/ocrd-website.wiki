@@ -24,7 +24,7 @@ Therefore, we recommend you do not build your own workflows in shell script but 
 
 ## `ocrd process`
 
-`ocrd process` expects a list of sequential tasks in the form of OCR-D processor command line calls. Every task must be quoted to define the boundary between tasks and the `ocrd-` prefix that all OCR-D processors share, can be omitted for conciseness, e.g.
+`ocrd process` expects a list of sequential tasks in the form of OCR-D processor command line calls. Every task must be quoted to define the boundary between tasks, and the `ocrd-` prefix that all OCR-D processors share can be omitted for conciseness, e.g.
 
 ```sh
 ocrd process \
@@ -33,7 +33,7 @@ ocrd process \
   'tesserocr-segment-region -I BIN -O SEG'
 ```
 
-Before executing this worklow, `ocrd process` will raise an issue
+Before executing this workflow, `ocrd process` will raise an issue
 `Input file group not contained in METS or produced by previous steps: BIN'` and allow the user to debug the input/output file group wiring.
 
 Every task supports a subset of the [OCR-D processor CLI](https://ocr-d.de/en/spec/cli):
