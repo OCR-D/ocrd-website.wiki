@@ -43,6 +43,7 @@ so to inform your fellow OCR-D users.
 * [[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]
 * [[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]
 * [[Introduction to Docker in OCR-D|Intro Docker]]
+* [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 
 ## Discussions
 
