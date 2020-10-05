@@ -30,6 +30,7 @@ so to inform your fellow OCR-D users.
 * [[Running OCR-D on different versions of Debian and Ubuntu|OCR-D on Debian and Ubuntu]]
 * [[Running OCR-D on macOS|OCR-D on macOS]]
 * [[Running OCR-D in Windows 10 with Windows Subsystem for Linux|OCR-D on Windows]]
+* [[Running OCR-D on POWER8 (IBM pSeries)|OCR-D on POWER8]]
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
 * [Mapping PAGE to ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
 * [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
