@@ -18,23 +18,28 @@ are optimised for input from single OCR engines, whereas `ocrd-cis-postcorrect` 
   <tbody>
     <tr data-processor="ocrd-cor-asv-ann-process">
       <td>ocrd-cor-asv-ann-process</td>
-      <td><code>{"textequiv_level":"word","model_file":"/path/to/model/model.h5"}</code></td>
-      <td>Models can be found <a href="https://github.com/ASVLeipzig/cor-asv-ann-models">here</a>; you need to **pass your local path to the model on your hard drive**
-    as parameter value for this processor to work!</td>
+      <td><code>{"textequiv_level":"word", "model_file":"/path/to/model/model.h5"}</code></td>
+      <td>Pre-trained models can be found <a href="https://github.com/ASVLeipzig/cor-asv-ann-models">here</a>;
+      <br/>For <code>model_file</code> you need to <b>pass the local path on your hard drive</b>
+      as parameter value.
+     (Relative paths are resolved from the workspace directory or the environment variable <code>CORASVANN_DATA</code>.)
+     There is no default <code>model_file</code>.</td>
       <td><code>ocrd-cor-asv-ann-process -I OCR-D-OCR -O OCR-D-PROCESS -P textequiv_level word -P model_file /path/to/model/model.h5</code></td>
     </tr>
     <tr data-processor="ocrd-cis-postcorrect">
       <td>ocrd-cis-postcorrect</td>
       <td><code>
-      {"profilerPath": "/path/to/profiler.bash","profilerConfig": str,"nOCR": int,"model": "/path/to/model/model.zip"}
+      {"profilerPath": "/path/to/profiler.bash", "profilerConfig": str, "nOCR": int, "model": "/path/to/model/model.zip"}
       </code></td>
         <td>
-      The various parameters should be specified in a JSON file. If you don't want to use a profiler, you can set the value for "profilerConfig" to
-      "ignored". In this case, your profiler.bash should look like this:
-      `#!/bin/bash
-      cat > /dev/null
-      echo '{}'`
-      you need to **pass your local path to the model on your hard drive** as parameter value for this processor to work!
+      The various parameters should be specified in a JSON file. If you don't want to use a profiler, you can set the value for <code>profilerConfig</code> to <code>ignored</code>.
+      In this case, your <code>profiler.bash</code> should look like this:<pre><code>
+#!/bin/bash
+cat > /dev/null
+echo '{}'
+</code></pre>
+      For <code>model</code> you need to <b>pass the local path on your hard drive</b> as parameter value.
+      There is no default <code>model</code>.
       </td>
       <td><code>ocrd-cis-postcorrect -I OCR-D-ALIGN -O OCR-D-CORRECT -p postcorrect.json</code></td>
     </tr>
