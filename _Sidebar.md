@@ -8,6 +8,7 @@ Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
 <ul>
 <li>[[Running OCR-D on macOS|OCR-D on macOS]]</li>
 <li>[[Running OCR-D in Windows 10 with Windows Subsystem for Linux|OCR-D on Windows]]</li>
+<li>[[Running OCR-D on POWER8 (IBM pSeries)|OCR-D on POWER8]]</li>
 <li>[[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]</li>
 <li><a href="https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit">Mapping PAGE to ALTO</a></li>
 <li><a href="https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats">Comparison of OCR formats (outdated)</a></li>
@@ -20,6 +21,8 @@ Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
 <li>[[Introduction to OCR-D workflows|Intro workflows]]</li>
 <li>[[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]</li>
 <li>[[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]</li>
+<li>[[Introduction to Docker in OCR-D|Intro Docker]]</li>
+<li>[[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]</li>
 </ul>
 </details>
 
