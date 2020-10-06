@@ -14,22 +14,18 @@ In this processing step, the text output of the OCR or post-correction can be ev
   <tbody>
     <tr data-processor="ocrd-dinglehopper">
       <td>ocrd-dinglehopper</td>
-      <td>&nbsp;</td>
-      <td>First input group should point to the ground truth.</td>
+      <td></td>
+      <td>For page-wise visual comparison (2 file groups). First input group should point to the ground truth.</td>
       <td><code>ocrd-dinglehopper -I OCR-D-GT,OCR-D-OCR -O OCR-D-EVAL</code></td>
     </tr>
     <tr data-processor="ocrd-cor-asv-ann-evaluate">
       <td>ocrd-cor-asv-ann-evaluate</td>
       <td>
-      <p>
-      <code>
-      {"metric": "Levenshtein" (default), "NFC", "NFKC", "historic-latin"}
-      </code>
-      <code>
-      {"confusion": integer}
-      </code>
-      </p></td>
-      <td>First input group should point to the ground truth. There is no output file group, it only uses logging. If you want to save the evaluation findings in a file, you could e.g. add `2> eval.txt` at the end of your command</td>
+      <code>-P metric historic-latin</code>
+      <code>-P confusion 20</code>
+      </td>
+      <td>For document-wide aggregation (N file groups). First input group should point to the ground truth. 
+      <br/>There is no output file group, it only uses logging. If you want to save the evaluation findings in a file, you could e.g. add <code>2> eval.txt</code> at the end of your command (or use <code>ocrd-make</code>).</td>
       <td><code>ocrd-cor-asv-ann-evaluate -I OCR-D-GT,OCR-D-OCR</code></td>
     </tr>
   </tbody>
