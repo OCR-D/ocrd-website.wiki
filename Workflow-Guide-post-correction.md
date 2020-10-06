@@ -18,7 +18,7 @@ are optimised for input from single OCR engines, whereas `ocrd-cis-postcorrect` 
   <tbody>
     <tr data-processor="ocrd-cor-asv-ann-process">
       <td>ocrd-cor-asv-ann-process</td>
-      <td><code>{"textequiv_level":"word", "model_file":"/path/to/model/model.h5"}</code></td>
+      <td><code>-P textequiv_level word -P model_file /path/to/model/model.h5</code></td>
       <td>Pre-trained models can be found <a href="https://github.com/ASVLeipzig/cor-asv-ann-models">here</a>;
       <br/>For <code>model_file</code> you need to <b>pass the local path on your hard drive</b>
       as parameter value.
@@ -28,11 +28,9 @@ are optimised for input from single OCR engines, whereas `ocrd-cis-postcorrect` 
     </tr>
     <tr data-processor="ocrd-cis-postcorrect">
       <td>ocrd-cis-postcorrect</td>
-      <td><code>
-      {"profilerPath": "/path/to/profiler.bash", "profilerConfig": str, "nOCR": int, "model": "/path/to/model/model.zip"}
-      </code></td>
+      <td><code>-P profilerPath /path/to/profiler.bash -P profilerConfig ignored -P nOCR 2 -P model /path/to/model/model.zip</code></td>
         <td>
-      The various parameters should be specified in a JSON file. If you don't want to use a profiler, you can set the value for <code>profilerConfig</code> to <code>ignored</code>.
+      The <code>profilerConfig</code> parameters can be specified in a JSON file. If you do not want to use a profiler, you can set the value for <code>profilerConfig</code> to <code>ignored</code>.
       In this case, your <code>profiler.bash</code> should look like this:<pre><code>
 #!/bin/bash
 cat > /dev/null
