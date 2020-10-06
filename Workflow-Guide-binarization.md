@@ -41,7 +41,7 @@ can be especially useful for images which have not been enhanced.
     <tr data-processor="ocrd-olena-binarize">
       <td>ocrd-olena-binarize
       </td>
-      <td>
+      <td><code>-P k 0.10</code>
       </td>
       <td>Recommended</td>
       <td class="processor-call">
@@ -51,13 +51,13 @@ can be especially useful for images which have not been enhanced.
     <tr data-processor="ocrd-cis-ocropy-binarize">
         <td>ocrd-cis-ocropy-binarize</td>
         <td><code>-P threshold 0.1</code></td>
-        <td></td>
+        <td>Fast</td>
         <td><code>ocrd-cis-ocropy-binarize -I OCR-D-IMG -O OCR-D-BIN</code></td>
       </tr>
     <tr data-processor="ocrd-skimage-binarize">
       <td>ocrd-skimage-binarize</td>
-      <td></td>
-      <td></td>
+      <td><code>-P k 0.10</code></td>
+      <td>Slow</td>
       <td><code>ocrd-skimage-binarize -I OCR-D-IMG -O OCR-D-BIN</code></td>
     </tr>
     <tr data-processor="ocrd-anybaseocr-binarize">
