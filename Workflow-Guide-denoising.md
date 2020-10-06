@@ -1,4 +1,4 @@
-In this processing step, artifacts like little specks (both in foreground or background) are removed from the binarized image.
+In this processing step, artifacts like little specks (both in foreground or background) are removed from the binarized image. (Not to be confused with raw denoising in step 0.)
 
 This may not be necessary for all prints, and depends heavily on the selected binarization algorithm.
 
@@ -36,14 +36,14 @@ This may not be necessary for all prints, and depends heavily on the selected bi
   <tbody>
     <tr data-processor="ocrd-cis-ocropy-denoise">
       <td>ocrd-cis-ocropy-denoise</td>
-      <td></td>
+      <td><code>-P noise_maxsize 3.0</code></td>
       <td></td>
       <td><code>ocrd-cis-ocropy-denoise -I OCR-D-BIN2 -O OCR-D-DENOISE</code></td>
     </tr>
     <tr data-processor="ocrd-skimage-denoise">
       <td>ocrd-skimage-denoise</td>
-      <td></td>
-      <td></td>
+      <td><code>-P maxsize 3.0</code></td>
+      <td>Slow</td>
       <td><code>ocrd-skimage-denoise -I OCR-D-BIN2 -O OCR-D-DENOISE</code></td>
     </tr>
   </tbody>
