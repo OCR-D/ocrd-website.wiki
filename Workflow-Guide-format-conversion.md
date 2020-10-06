@@ -18,45 +18,46 @@ accessible format that can be used as-is by expert and layman alike.
 <tbody>
     <tr data-processor="ocrd-fileformat-transform">
       <td>ocrd-fileformat-transform</td>
-      <td><code><pre>
-        {"from-to": "alto2.0 alto3.0"}
-        # or {"from-to": "alto2.0 alto3.1"}
-        # or {"from-to": "alto2.0 hocr"}
-        # or {"from-to": "alto2.1 alto3.0"}
-        # or {"from-to": "alto2.1 alto3.1"}
-        # or {"from-to": "alto2.1 hocr"}
-        # or {"from-to": "alto page"}
-        # or {"from-to": "alto text"}
-        # or {"from-to": "gcv hocr"}
-        # or {"from-to": "hocr alto2.0"}
-        # or {"from-to": "hocr alto2.1"}
-        # or {"from-to": "hocr text"}
-        # or {"from-to": "page alto"}
-        # or {"from-to": "page hocr"}
-        # or {"from-to": "page text"}
-      </pre></code>
+      <td><pre><code>-P from-to "alto2.0 alto3.0"
+      # or "alto2.0 alto3.1"
+      # or "alto2.0 hocr"
+      # or "alto2.1 alto3.0"
+      # or "alto2.1 alto3.1"
+      # or "alto2.1 hocr"
+      # or "alto page"
+      # or "alto text"
+      # or "gcv hocr"
+      # or "hocr alto2.0"
+      # or "hocr alto2.1"
+      # or "hocr text"
+      # or "page alto"
+      # or "page hocr"
+      # or "page text"
+      </code></pre>
       </td>
-      <td>as the values consist of two words, when using `-P` they have to be enclosed in quotation marks; e.g. -P from-to "alto2.0 alto3.0"<br/>
-    if you want to save all OCR results in one file, you can use the following command: `cat OCR* > full.txt`
+      <td>As the value consists of two words, when using <code>-P</code> form it has to be enclosed in quotation marks.<br/>
+      If you want to save all OCR results in one file, you can use the following command: `cat OCR* > full.txt`
     </td>
       <td><code>ocrd-fileformat-transform -I OCR-D-OCR -O OCR-D-ALTO</code></td>
     </tr>
     <tr data-processor="ocrd-pagetopdf">
       <td>ocrd-pagetopdf</td>
-      <td><code><pre>
-      {
-        # fix (invalid) negative coordinates
-        "negative2zero": true,
-        # create a single "fat" PDF
-        "multipage": "name_of_pdf",
-        # render text on this level
-        "textequiv_level": "word",
-        # draw polygon outlines in the PDF
-        "outlines": "line"
-      }
-      </pre></code>
+      <td><pre><code>{
+  # font file name to use for rendering text
+  "font": "AletheiaSans.ttf",
+  # fix (invalid) negative coordinates
+  "negative2zero": true,
+  # concatenate to multi-page PDF (empty for none)
+  "multipage": "name_of_pdf",
+  # multi-page PDF page labels
+  "pagelabel": "pageId",
+  # render text on this hierarchy level
+  "textequiv_level": "word",
+  # draw polygon outlines in the PDF (empty for none)
+  "outlines": "line"
+}</code></pre>
       </td>
-      <td>&nbsp;</td>
+      <td></td>
       <td><code>ocrd-pagetopdf -I OCR-D-OCR -O OCR-D-PDF -P textequiv_level word</code></td>
     </tr>
 </tbody>
