@@ -45,20 +45,21 @@ need to segment into lines in an extra step.
   <tbody>
     <tr data-processor="ocrd-tesserocr-segment-region">
       <td>ocrd-tesserocr-segment-region</td>
-      <td></td>
+      <td><code>-P find_tables false</code></td>
       <td>Recommended</td>
       <td><code>ocrd-tesserocr-segment-region -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG</code></td>
     </tr>
     <tr data-processor="ocrd-segment-repair">
       <td>ocrd-segment-repair</td>
       <td><code>-P plausibilize true</code></td>
-      <td>Only to be used after `ocrd-tesserocr-segment-region`</td>
+      <td>Only to be used after <code>ocrd-tesserocr-segment-region</code></td>
       <td><code>ocrd-segment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true</code></td>
     </tr>
     <tr data-processor="ocrd-sbb-textline-detector">
       <td>ocrd-sbb-textline-detector</td>
       <td><code>-P model /path/to/model</code></td>
-      <td>Models can be found [here](https://qurator-data.de/sbb_textline_detector/); you need to **pass your local path to the model on your hard drive** as parameter value for this processor to work!</td>
+      <td>Models can be found <a href="https://qurator-data.de/sbb_textline_detector/">here</a>; <br/>
+      For <code>model</code> you need to <b>pass the local path on your hard drive</b> as parameter value.</td>
       <td><code>ocrd-sbb-textline-detector -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-LINE -P model /path/to/model</code></td>
     </tr>
     <tr data-processor="ocrd-cis-ocropy-segment">
@@ -69,11 +70,10 @@ need to segment into lines in an extra step.
     </tr>
     <tr data-processor="ocrd-anybaseocr-block-segmentation">
       <td>ocrd-anybaseocr-block-segmentation</td>
-      <td><code>-P block_segmentation_model /path/to/mrcnn</code><br/>
-  <code>block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code>
+      <td><code>-P block_segmentation_model /path/to/mrcnn</code> -P block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code>
       </td>
-      <td>For available models take a look at this <a href="https://github.com/OCR-D/ocrd_anybaseocr/tree/master/ocrd_anybaseocr/models"; you need to **pass your local path to the model on your hard drive**
-    as parameter value for this processor to work!>site</a></td>
+      <td>For available models take a look at <a href="https://github.com/OCR-D/ocrd_anybaseocr/tree/master/ocrd_anybaseocr/models">this site</a>; 
+      you need to <b>pass the local path on your hard drive</b> as parameter value.</td>
       <td><code>ocrd-anybaseocr-block-segmentation -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG -P block_segmentation_model /path/to/mrcnn -P block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code></td>
     </tr>
     <tr data-processor="ocrd-pc-segmentation">
