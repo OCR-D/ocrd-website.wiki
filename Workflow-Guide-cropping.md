@@ -37,14 +37,14 @@ footer, color scale etc.). Otherwise you might run into severe segmentation prob
   <tbody>
     <tr data-processor="ocrd-anybaseocr-crop">
       <td>ocrd-anybaseocr-crop</td>
-      <td>&nbsp;</td>
+      <td></td>
       <td>The input image has to be binarized and <br>should be deskewed for the module to work.</td>
       <td><code>ocrd-anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP</code></td>
     </tr>
     <tr data-processor="ocrd-tesserocr-crop">
       <td>ocrd-tesserocr-crop</td>
-      <td>&nbsp;</td>
       <td></td>
+      <td>Cannot cope well with facing pages (textual noise is detected as text).</td>
       <td><code>ocrd-tesserocr-crop -I OCR-D-BIN -O OCR-D-CROP</code></td>
     </tr>
   </tbody>
