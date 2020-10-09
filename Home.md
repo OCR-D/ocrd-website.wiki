@@ -72,6 +72,7 @@ so to inform your fellow OCR-D users.
 * [[Workflow Guide: adaption-of-coordinates|Workflow-Guide-adaption-of-coordinates]]
 * [[Workflow Guide: format-conversion|Workflow-Guide-format-conversion]]
 * [[Workflow Guide: archiving|Workflow-Guide-archiving]]
+* [[Workflow Guide: recommended workflows|Workflow-Guide-recommendations]]
 
 
 ### Recommended workflows
