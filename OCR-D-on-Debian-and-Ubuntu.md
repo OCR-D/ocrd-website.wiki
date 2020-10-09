@@ -63,9 +63,10 @@ Start with these commands from the shell:
 
     # For newer distributions with a locally built Python 3.7,
     # that must be used explicitly to create a virtual environment.
-    # Skip the next two commands for distributions which already
+    # Skip the next three commands for distributions which already
     # provide Python 3.6 or Python 3.7.
     python3.7 -m venv $HOME/src/github/OCR-D/ocrd_all/venv
+    pip install --upgrade pip
     source $HOME/src/github/OCR-D/ocrd_all/venv/bin/activate
 
     # Build the OCR-D tools. This takes some time.
