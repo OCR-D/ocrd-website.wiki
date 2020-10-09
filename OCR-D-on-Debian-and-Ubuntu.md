@@ -4,6 +4,7 @@ OCR-D can be installed on different versions of Debian and Ubuntu for Intel / AM
 Installation on other host architectures like ARM or PowerPC works partially and is addressed separately:
 
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
+* [[Running OCR-D on POWER8|OCR-D on POWER8]]
 
 ## Preconditions
 
