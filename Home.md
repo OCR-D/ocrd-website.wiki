@@ -78,7 +78,7 @@ so to inform your fellow OCR-D users.
 ### Recommended workflows
 
 * [[Successful Workflows for Particular Material (Template)|Successful Workflows for Particular Material (Template)]]
-* [Selection of OCR-D workflows](https://github.com/kba/ocrd-workflows)
+* [Selection of OCR-D workflows](https://github.com/OCR-D/ocrd-workflows)
 
 ## Videos
 
