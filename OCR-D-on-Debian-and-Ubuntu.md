@@ -1,6 +1,6 @@
-# Using OCR-D on Debian and Ubuntu
+# Using OCR-D on Debian GNU Linux, Linux Mint and Ubuntu
 
-OCR-D can be installed on different versions of Debian and Ubuntu for Intel / AMD hosts.
+OCR-D can be installed on different versions of Debian, Mint and Ubuntu for Intel / AMD hosts.
 Installation on other host architectures like ARM or PowerPC works partially and is addressed separately:
 
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
@@ -20,6 +20,10 @@ Debian 10 (Buster) is known to work without special preconditions.
 
 Debian 11 (Bullseye) and newer versions provide Python 3.8 which currently does not work with all parts of OCR-D. With an additional installation of Python 3.7, all parts of OCR-D work.
 
+### Linux Mint
+
+[Linux Mint 20 Ulyana](https://www.linuxmint.com/) and newer versions provide Python 3.8 which currently does not work with all parts of OCR-D. With an additional installation of Python 3.7, all parts of OCR-D work.
+
 ### Ubuntu
 
 [Ubuntu 18.04 LTS (Bionic Beaver)](https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_18.04_LTS_(Bionic_Beaver)) is the officially supported Linux distribution for OCR-D. The installation therefore does not require any special preconditions.
@@ -30,7 +34,13 @@ Ubuntu 20.04 LTS (Focal Fossa) and newer versions provide Python 3.8 which curre
 
 ### Installation of Python 3.7
 
-An additional local installation of Python 3.7 is required for all distributions which only provide Python 3.8 or even newer versions of Python. It can be built using these commands:
+An additional local installation of Python 3.7 is required for all distributions
+which only provide Python 3.8 or even newer versions of Python.
+
+Do not install `python3.7` if there is already an installation of `python3.8`.
+Virtual Python environments for Python 3.7 cannot be created with that combination.
+
+Instead of a pre-packaged Python 3.7, it can be built using these commands:
 
     # Get the Python C code.
     mkdir $HOME/src/github/python
