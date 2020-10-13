@@ -45,7 +45,7 @@ Instead of a pre-packaged Python 3.7, it can be built using these commands:
     # Get the Python C code.
     mkdir $HOME/src/github/python
     cd $HOME/src/github/python
-    git clone git@github.com:python/cpython.git
+    git clone https://github.com/python/cpython.git
     cd cpython
 
     # Switch to the latest Python 3.7 release (check which one is the latest).
