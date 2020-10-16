@@ -1,5 +1,3 @@
-# How to create searchable Fulltext-Data for DFG-Viewer
-
 The OCR-D Pilot Phase at ULB Saxony-Anhalt (2020) was aimed towards the production of searchable fulltext data for use in the DFG- as well as IIIF Viewers. Already digitized materials from the library - specifically from the historical documents at the inhouse section of ULB's collections - formed the basis for the workflow, as they are readily available via OAI-PMH API. The goal was a workflow that operated under real use-case scenarios rather than a theoretical construction based on assumption.
 
 ## Workflow Configuration
