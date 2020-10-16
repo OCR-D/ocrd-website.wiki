@@ -18,10 +18,10 @@ The ALTO XML data resulted from a Makefile Workflow-Configuration of the followi
 
 ## Setup
 
-To enhance Runtime Performance and stability, each single digitized book's pages were processed in up to 12 single Docker-Containers from Docker-Image `ocrd/all:2020-08-04`. From overall 50.000 pages, about 500 (around 1%) were dropped due to errors. These errors are almost completely related to rather difficult input data (large illustrations, maps, tables, handwritten notes and alike).
+To enhance runtime performance and stability, each single digitized book's pages were processed in up to 12 single Docker-Containers from Docker-Image `ocrd/all:2020-08-04`. From overall 50.000 pages, about 500 (around 1%) were dropped due errors. These errors are almost completely related to rather difficult input data (large illustrations, maps, tables, handwritten notes and alike).
 During tests, the parallelization of the entire workflow proved to be more error-prone and thus was dropped in favour of the page separation.
 
-Because of the pages' partition, all files need to be integrated into the METS/MODS afterwards. This step is not required if the entire work is processed as one, but made neccessary due to the separation. It can be initiated by creating a OCR-D-Workspace from an OAI-Record (following snippets implemented with standard python 3.6 using additional functionalities from ocrd_core-package):
+Because of the pages' partition, all files need to be integrated into the METS/MODS afterwards. This step is not required if the entire work is processed at once, but made necessary due to the separation. It can be initiated by creating a OCR-D-Workspace from an OAI-Record (following snippets implemented with standard python 3.6 using additional functionalities from ocrd_core-package):
 
 ```python
 from ocrd.resolver import (
