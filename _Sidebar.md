@@ -23,6 +23,7 @@ Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
 <li>[[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]</li>
 <li>[[Introduction to Docker in OCR-D|Intro Docker]]</li>
 <li>[[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]</li>
+<li>[[How to create searchable fulltext data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]</li>
 </ul>
 </details>
 
