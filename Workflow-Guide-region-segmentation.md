@@ -100,3 +100,5 @@ E.g. *which processors worked best with what material?* -- feel free to post sam
 `ocrd-tesserocr-segment-region` tends to produce `floating_regions` on non-standard layout like lists, e.g. found in newspapers. It furthermore struggles with multicolumn texts like http://tudigit.ulb.tu-darmstadt.de/show/Gue-11660-24
 
 `ocrd-sbb-textline-detector` does no segmentation into headings, paragraph and regions, but is quite good with finding text regions.
+
+`ocrd-tesserocr-segment-region` with `-P find_tables true` needs a separate segmentation step for the table regions using `ocrd-tesserocr-segment-table` (see https://github.com/OCR-D/ocrd_tesserocr/issues/134 and https://github.com/OCR-D/ocrd_all/issues/190 for details).
