@@ -9,6 +9,7 @@ Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
 <li>[[Running OCR-D on macOS|OCR-D on macOS]]</li>
 <li>[[Running OCR-D in Windows 10 with Windows Subsystem for Linux|OCR-D on Windows]]</li>
 <li>[[Running OCR-D on POWER8 (IBM pSeries)|OCR-D on POWER8]]</li>
+<li>[[Running browse-ocrd in a Docker container|browse ocrd in Docker]]</li>
 <li>[[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]</li>
 <li><a href="https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit">Mapping PAGE to ALTO</a></li>
 <li><a href="https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats">Comparison of OCR formats (outdated)</a></li>
