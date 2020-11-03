@@ -142,25 +142,28 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 
 ### Installation
 
-    sudo apt install libcairo2-dev libgtk-3-dev libglib2.0-dev libgtksourceview-3.0-dev libgirepository1.0-dev
+    sudo make deps-ubuntu
     pip install browse-ocrd
 
 ### Usage
 
-    # cd into workspace directory
-    browse-ocrd mets.xml
+    browse-ocrd path/to/mets.xml # or open METS interactively
 
 ### Advantages
 * Scheme support: OCR-D METS conventions (https://ocr-d.de/en/spec/mets) 
-* Shows pages on all fileGrps, including AlternativeImages
+* Shows pages on all fileGrps, including AlternativeImages (on all hierarchy levels)
+* Shows concatenated text
+* Shows raw PAGE-XML with syntax highlighting
+* Can start JPageViewer for current PAGE-XML
+* Shows rendered HTML (from `ocrd-dinglehopper` comparison reports)
+* Allows fast zooming into/out of images
+* Can show multiple pages or views next to each other
+* Gives page/segment IDs in mouse-over tooltips
 * Platforms: Linux
 * Recommended usage: viewing
 
 ### Drawbacks
-* Only shows page-level (but not region/line/word) AlternativeImage
-* Slow on large documents with many/large pages
-* No zooming currently
-
+* No text search currently
 
 # Image Viewer and Tools
 ## [Feh](https://feh.finalrewind.org/)
