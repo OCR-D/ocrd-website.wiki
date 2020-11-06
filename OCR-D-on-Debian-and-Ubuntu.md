@@ -77,8 +77,8 @@ Start with these commands from the shell:
     # Skip the next three commands for distributions which already
     # provide Python 3.6 or Python 3.7.
     python3.7 -m venv $HOME/src/github/OCR-D/ocrd_all/venv
-    pip install --upgrade pip
     source $HOME/src/github/OCR-D/ocrd_all/venv/bin/activate
+    pip install --upgrade pip
 
     # Build the OCR-D tools. This takes some time.
     sudo make deps-ubuntu
