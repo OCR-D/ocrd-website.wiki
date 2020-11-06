@@ -37,7 +37,7 @@ Ubuntu 20.04 LTS (Focal Fossa) and newer versions provide Python 3.8 which curre
 An additional local installation of Python 3.7 is required for all distributions
 which only provide Python 3.8 or even newer versions of Python.
 
-Do not install `python3.7` if there is already an installation of `python3.8`.
+Do not install the `python3.7` package from your distribution if there is already an installation of `python3.8`.
 Virtual Python environments for Python 3.7 cannot be created with that combination.
 
 Instead of a pre-packaged Python 3.7, it can be built using these commands:
