@@ -43,13 +43,13 @@ Virtual Python environments for Python 3.7 cannot be created with that combinati
 Instead of a pre-packaged Python 3.7, it can be built using these commands:
 
     # Get the Python C code.
-    mkdir $HOME/src/github/python
+    mkdir -p $HOME/src/github/python
     cd $HOME/src/github/python
     git clone https://github.com/python/cpython.git
     cd cpython
 
     # Switch to the latest Python 3.7 release (check which one is the latest).
-    git checkout -b v3.7.9 v3.7.9
+    git checkout -b v3.7 v3.7.9
 
     # Configure and build in a subdirectory, and install in $HOME.
     mkdir bin
