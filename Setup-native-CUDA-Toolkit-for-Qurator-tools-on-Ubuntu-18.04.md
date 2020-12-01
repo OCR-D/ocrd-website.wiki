@@ -20,7 +20,7 @@ returns a list with suitable drivers and indicates which one is recommended.
 
 Now you can install the recommended nvidia-driver-{version} with
 
-`sudo apt install nvidia-driver-{version}`
+`sudo apt-get install nvidia-driver-{version}`
 
 To check if the installation succeeded, run
 
