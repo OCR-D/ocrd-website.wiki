@@ -67,9 +67,9 @@ wget https://developer.nvidia.com/compute/machine-learning/cudnn/secure/7.6.5.32
 Install each of them by running 
 
 ```
-sudo dpkg -i libcudnn7_7.6.5.32-1+Bcuda10.0_amd64.deb
-sudo dpkg -i libcudnn7-dev_7.6.5.32-1+Bcuda10.0_amd64.deb
-sudo dpkg -i libcudnn7-doc_7.6.5.32-1+Bcuda10.0_amd64.deb
+sudo dpkg -i libcudnn7_7.6.5.32-1+cuda10.0_amd64.deb
+sudo dpkg -i libcudnn7-dev_7.6.5.32-1+cuda10.0_amd64.deb
+sudo dpkg -i libcudnn7-doc_7.6.5.32-1+cuda10.0_amd64.deb
 ```
 
 ### 4. Post installation action
