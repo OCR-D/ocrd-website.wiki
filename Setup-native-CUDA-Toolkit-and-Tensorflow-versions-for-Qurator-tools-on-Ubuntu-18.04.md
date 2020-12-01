@@ -43,7 +43,7 @@ and follow the installation procedure
 sudo dpkg -i cuda-repo-ubuntu1804-10-0-local-10.0.130-410.48_1.0-1_amd64.deb
 sudo apt-key add /var/cuda-repo-<version>/7fa2af80.pub
 sudo apt-get update
-sudo apt-get install nvidia-cuda-toolkit
+sudo apt-get install nvidia-cuda-toolkit-10-0
 ```
 
 It is **important** here to specify `sudo apt-get install nvidia-cuda-toolkit` rather than `sudo apt-get install cuda` because CUDA will otherwise install a different version of the nvidia-driver, which can cause issues and instabilities with the operating system.
