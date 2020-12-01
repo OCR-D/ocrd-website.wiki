@@ -5,7 +5,7 @@ Several of the tools provided by the [Qurator-SPK](https://github.com/qurator-sp
 
 All of these benefit from improved processing speed when a GPU and CUDA are used. 
 However, since the above tools require `tensorflow-gpu` version 1.15.x from [PyPI](https://pypi.org/project/tensorflow-gpu/#history), which is [compatible](https://cvs.moegen-wir.net/mikegerber/test-nvidia) 
-only with a specific CUDA Toolkit version (10.0), here is a short guide on how to setup the CUDA Toolkit and TensorFlow 
+only with a specific CUDA Toolkit version (10.0), here is a short guide on how to setup the CUDA Toolkit 
 installation natively on Ubuntu 18.04 x86_64 with the correct versions required by the Qurator-SPK tools.
 
 ### 1. Installation of nvidia-driver
