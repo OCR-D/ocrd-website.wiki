@@ -22,6 +22,8 @@ Now you can install the recommended nvidia-driver-{version} with
 
 `sudo apt-get install nvidia-driver-{version}`
 
+If the installation completes successfully, it is recommended to perform a reboot now.
+
 To check if the installation succeeded, run
 
 `nvidia-smi`
