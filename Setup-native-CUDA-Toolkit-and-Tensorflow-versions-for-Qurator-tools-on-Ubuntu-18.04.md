@@ -46,7 +46,7 @@ sudo apt-get update
 sudo apt-get install cuda-toolkit-10-0
 ```
 
-It is **important** here to specify `sudo apt-get install nvidia-cuda-toolkit` rather than `sudo apt-get install cuda` because CUDA will otherwise install a different version of the nvidia-driver, which can cause issues and instabilities with the operating system.
+It is **important** here to specify `sudo apt-get install cuda-toolkit-10-0` rather than `sudo apt-get install cuda` because CUDA will otherwise install a different version of the nvidia-driver, which can cause issues and instabilities with the operating system.
 
 To verify whether the installation suceeded, run
 
