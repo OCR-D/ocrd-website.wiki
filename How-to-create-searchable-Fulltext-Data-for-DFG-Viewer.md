@@ -13,7 +13,7 @@ The ALTO XML data resulted from a Makefile Workflow-Configuration of the followi
 * `ocrd-cis-ocropy-clip`
 * `ocrd-cis-ocropy-segment` (`"spread": 2.4`)
 * `ocrd-cis-ocropy-dewarp`
-* `ocrd-tesserocr-recognize` (`"overwrite_words": true, "model" : "gt4hist_5000k+Fraktur+frk+deu"`)
+* `ocrd-tesserocr-recognize` (`"overwrite_segments": true, "model" : "gt4hist_5000k+Fraktur+frk+deu"`)
 * `ocrd-fileformat-transform`
 
 ## Setup
