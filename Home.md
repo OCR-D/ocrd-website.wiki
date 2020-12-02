@@ -33,7 +33,7 @@ so to inform your fellow OCR-D users.
 * [[Running OCR-D on POWER8 (IBM pSeries)|OCR-D on POWER8]]
 * [[Running browse-ocrd in a Docker container|browse ocrd in Docker]]
 * [[OCR-D Installation on NVIDIA Jetson Nano and Xavier|OCR-D Installation on NVIDIA Jetson Nano and Xavier]]
-* [Mapping PAGE to ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
+* [Mapping between PAGE and ALTO](https://docs.google.com/document/d/1cCgHF-FTFkpGRFjZYE0LvvERajiVjJUDePscpN1IExw/edit)
 * [Comparison of OCR formats (outdated)](https://github.com/UB-Mannheim/ocr-fileformat/wiki/Comparison-of-OCR-formats)
 * [[A Practicioner's View on Binarization|A-Practicioner's-View-on-Binarization]]
 * [[How to use the bulk-add command to generate workspaces from existing files|Workspace-Bulk-Add]]
@@ -45,6 +45,7 @@ so to inform your fellow OCR-D users.
 * [[Visualizing (intermediate) OCR-D-results|Tools-for-Visualizing-(intermediate)-OCR-D-results]]
 * [[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]
 * [[Introduction to Docker in OCR-D|Intro Docker]]
+* [[How to import Abbyy-generated ALTO|How-to-import-Abbyy-generated-ALTO]]
 * [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 * [[How to create searchable fulltext data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]
 * [[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
