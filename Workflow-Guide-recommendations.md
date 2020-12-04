@@ -17,6 +17,11 @@ segmentation, table detection and even binarization (Otsu), just like the
 upstream `tesseract` command line tool, it's a good single-step workflow to get
 a baseline result to compare to granular workflows.
 
+**Note:** Be aware that you will most likely obtain significantly better
+results by configuring a more granular workflow like e.g. the
+[workflows](#best-results-for-selected-pages)
+[below](#good-results-for-slower-processors).
+
 <table class="processor-table">
   <thead>
     <tr>
