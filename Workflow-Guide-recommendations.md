@@ -8,12 +8,12 @@ Note that for our test pages, not all steps described above werde needed to obta
 Depending on your particular images, you might want to include those processors again for better results.
 
 We are currently working on regression tests with the help of which we will be able to provide more profound
-workflows soon, which will replace those interm solutions. 
+workflows soon, which will replace those interim solutions. 
 
 ## Minimal workflow
 
-Since `ocrd-tesserocr-recognize` can do all line segmentation, region
-segmentation, table detection and even binarization (Otsu), just like the
+Since `ocrd-tesserocr-recognize` can do binarization (Otsu), region
+segmentation, table recognition, line segmentation and text recognition at once, just like the
 upstream `tesseract` command line tool, it's a good single-step workflow to get
 a baseline result to compare to granular workflows.
 
@@ -34,7 +34,7 @@ results by configuring a more granular workflow like e.g. the
     <tr>
       <td>1</td>
       <td>ocrd-tesserocr-recognize</td>
-      <td>-P segmentation_level line -P textequiv_level word -P find_tables true -P overwrite_segments true -P model GT4HistOCR_50000000.997_191951</td>
+      <td>-P segmentation_level region -P textequiv_level word -P find_tables true -P model GT4HistOCR_50000000.997_191951</td>
     </tr>
   </tbody>
 </table>
