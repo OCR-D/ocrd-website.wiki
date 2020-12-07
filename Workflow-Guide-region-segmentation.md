@@ -13,8 +13,8 @@ polygon outlines instead of just coarse bounding boxes with lots of
 hard-to-recover overlap).
 
 **Note:** The `ocrd-tesserocr-segment`, `ocrd-tesserocr-recognize`, `ocrd-sbb-textline-detector` and
-`ocrd-cis-ocropy-segment` processors do [not only segment the page, but
-also](#step-x-multistep) the text lines within the detected text regions in one
+`ocrd-cis-ocropy-segment` processors do not only segment the page, but
+also the text lines within the detected text regions in one
 step. Therefore with those (and only with those!) processors you don't need to
 segment into lines in an extra step and can continue with [step 13 - line-level dewarping](#step-13-dewarping-line-level).
 

@@ -9,7 +9,7 @@ outline is added to the annotation of the output PAGE.
 boxes instead of polygon coordinates, then you should post-process with the
 processors described in [Step 12](#step-12-resegmentation-line-level).
 _Alternatively_, consider using the all-in-one capabilities of
-[`ocrd-tesserocr-recognize`](#step-x-multistep), which can do line segmentation
+[`ocrd-tesserocr-recognize`](#step-7-region-segmentation), which can do line segmentation
 and text recognition in one step by querying Tesseract's internal iterator
 (accessing the more precise polygon outlines instead of just coarse bounding
 boxes with lots of hard-to-recover overlap).
