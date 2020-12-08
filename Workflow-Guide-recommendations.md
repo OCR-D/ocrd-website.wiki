@@ -156,7 +156,7 @@ If your computer is not that powerful you may try this workflow. It works fine f
     <tr>
       <td>7</td>
       <td>ocrd-tesserocr-segment</td>
-      <td></td>
+      <td>-P shrink_polygons true</td>
     </tr>
     <tr>
     <tr>
@@ -180,7 +180,7 @@ ocrd process \
   "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
   "skimage-denoise -I OCR-D-BIN2 -O OCR-D-BIN-DENOISE -P level-of-operation page" \
   "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
-  "tesserocr-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG" \
+  "tesserocr-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG -P shrink_polygons true" \
   "cis-ocropy-dewarp -I OCR-D-SEG -O OCR-D-SEG-DEWARP" \
   "tesserocr-recognize -I OCR-D-SEG-DEWARP -O OCR-D-OCR -P textequiv_level glyph -P overwrite_segments true -P model GT4HistOCR_50000000.997_191951}"
 ```

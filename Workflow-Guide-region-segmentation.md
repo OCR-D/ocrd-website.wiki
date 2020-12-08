@@ -10,7 +10,8 @@ large overlaps. _Alternatively_, consider using the all-in-one capabilities of
 segmentation and line segmentation (and optionally also text recognition) in
 one step by querying Tesseract's internal iterator (accessing the more precise
 polygon outlines instead of just coarse bounding boxes with lots of
-hard-to-recover overlap).
+hard-to-recover overlap). _Alternatively_, run with `shrink_polygons=True`
+(accessing that same iterator to calculate convex hull polygons).
 
 **Note:** The `ocrd-tesserocr-segment`, `ocrd-tesserocr-recognize`, `ocrd-sbb-textline-detector` and
 `ocrd-cis-ocropy-segment` processors do not only segment the page, but
@@ -27,33 +28,36 @@ processors with calls to `ocrd-tesserocr-recognize` with specific parameters:
   <tbody>
     <tr>
       <td>ocrd-tesserocr-segment-region -P overwrite_regions true -P find_tables false</td>
-      <td>ocrd-tesserocr-recognize -P textequiv_level none -P segmentation_level region -P overwrite_segments true -P find_tables false</td>
+      <td>ocrd-tesserocr-recognize -P textequiv_level region -P segmentation_level region -P overwrite_segments true -P find_tables false</td>
     </tr>
     <tr>
       <td>ocrd-tesserocr-segment-table -P overwrite_cells true</td>
-      <td>ocrd-tesserocr-recognize -P textequiv_level none -P segmentation_level cell -P overwrite_segments true</td>
+      <td>ocrd-tesserocr-recognize -P textequiv_level cell -P segmentation_level cell -P overwrite_segments true</td>
     </tr>
     <tr>
       <td>ocrd-tesserocr-segment-line -P overwrite_lines true</td>
-      <td>ocrd-tesserocr-recognize -P textequiv_level none -P segmentation_level line -P overwrite_segments true</td>
+      <td>ocrd-tesserocr-recognize -P textequiv_level line -P segmentation_level line -P overwrite_segments true</td>
     </tr>
     <tr>
       <td>ocrd-tesserocr-segment-word -P overwrite_words true</td>
-      <td>ocrd-tesserocr-recognize -P textequiv_level none -P segmentation_level word -P overwrite_segments true</td>
+      <td>ocrd-tesserocr-recognize -P textequiv_level word -P segmentation_level word -P overwrite_segments true</td>
     </tr>
   </tbody>
 </table>
 
 **Note:** The three parameters `segmentation_level`, `textequiv_level` and
-`model` define the behavior of `ocrd-tesserocr-segment`:
+`model` define the behavior of `ocrd-tesserocr-recognize`:
 
-* `segmentation_level` determines the *highest level* to segment.
-* `textequiv_level` determines the *lowest level* to segment. Use `"none"` to segment until the lowest level, i.e. glyphs.
-* `model` determines the model to use for text recognition.
+* `segmentation_level` determines the *highest level* to segment. Use `"none"` to disable segmentation altogether, i.e. only recognize existing segments.
+* `textequiv_level` determines the *lowest level* to segment. Use `"none"` to segment until the lowest level (`"glyph"`) and disable recognition altogether, only analyse layout.
+* `model` determines the model to use for text recognition. Use `""` or do not set at all to disable recognition, i.e. only analyse layout.
 
-To segment existing regions into lines (and only lines): `segmentation_level="line"`, `textequiv_level="line"`, `model=""`
+Examples:
+* To segment existing regions into lines (and only lines) only: `segmentation_level="line"`, `textequiv_level="line"`, `model=""`
+* To segment existing regions into lines (and only lines) and recognize text: `segmentation_level="line"`, `textequiv_level="line"`, `model="Fraktur"`
 
-To segment existing regions into lines (and only lines) and recognize text: `segmentation_level="line"`, `textequiv_level="line"`, `model="Fraktur"`
+For detailed descriptions of behaviour and options, see [tesserocr's README](https://github.com/OCR-D/ocrd_tesserocr/blob/master/README.md) and
+`ocrd-tesserocr-recognize/segment/segment-region/segment-table/segment-line/segment-word --help` help.
 
 
 <table class="before-after">
@@ -90,9 +94,9 @@ To segment existing regions into lines (and only lines) and recognize text: `seg
   <tbody>
     <tr data-processor="ocrd-tesserocr-segment">
       <td>ocrd-tesserocr-segment</td>
-      <td><code>-P find_tables false -P shrink_polygon true -P segmentation_level region -P textequiv_level none</code></td>
+      <td><code>-P find_tables false -P shrink_polygons true</code></td>
       <td>Recommended. Will reuse internal tesseract iterators to produce a complete segmentation with tight polygons instead of bounding boxes where possible</td>
-      <td><code>ocrd-tesserocr-segment -I OCR-D-DEWARP-PAGE -O OCR-D-SEG</code></td>
+      <td><code>ocrd-tesserocr-segment -I OCR-D-DEWARP-PAGE -O OCR-D-SEG -P find_tables false -P shrink_polygons true</code></td>
     </tr>
     <tr data-processor="ocrd-sbb-textline-detector">
       <td>ocrd-sbb-textline-detector</td>
@@ -111,7 +115,7 @@ To segment existing regions into lines (and only lines) and recognize text: `seg
       <td>ocrd-tesserocr-segment-region</td>
       <td><code>-P find_tables false</code></td>
       <td>Recommended</td>
-      <td><code>ocrd-tesserocr-segment-region -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG</code></td>
+      <td><code>ocrd-tesserocr-segment-region -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG -P find_tables false -P shrink_polygons true</code></td>
     </tr>
     <tr data-processor="ocrd-segment-repair">
       <td>ocrd-segment-repair</td>
