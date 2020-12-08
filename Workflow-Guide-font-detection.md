@@ -1,7 +1,7 @@
-These processors can determine the font family (e.g. Antiqua, Fraktur,
+Optionally, this processor can determine the font family (e.g. Antiqua, Fraktur,
 Schwabacher) to help select the right models for text detection.
 
-**Note:** `ocrd-typegroups-classifier` annotates font families on page
+`ocrd-typegroups-classifier` annotates font families on page
 level, including the confidence value (separated by colon). Supported `fontFamily` values:
   * `Antiqua`
   * `Bastarda`
@@ -16,7 +16,10 @@ level, including the confidence value (separated by colon). Supported `fontFamil
   * `other_font`
   * `not_a_font`
 
-**Note:** `ocrd-typegroups-classifier` only works on *non-binarized* RGB images.
+**Note:** `ocrd-typegroups-classifier` was trained on a very large and diverse
+dataset, with both geometric and color-space random augmentation (contrast,
+brightness, hue, even compression artifacts and 2 different binarization
+methods), so it works best on the raw, *non-binarized* RGB image.
 
 **Note:** `ocrd-typegroups-classifier` comes with a non-OCR-D CLI that allows
 for the generation of "heatmaps" on the page to visualize which regions of the page
