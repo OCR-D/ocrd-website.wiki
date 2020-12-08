@@ -41,7 +41,7 @@ are classified as using a certain font with a certain confidence, see the
     <tr data-processor="ocrd-typegroups-classifier">
       <td>ocrd-typegroups-classifier</td>
       <td><code>-P network /path/to/densenet121.tgc</code></td>
-      <td>Download [`densenet121.tgc` from GitHub](https://github.com/seuretm/ocrd_typegroups_classifier/raw/master/ocrd_typegroups_classifier/models/densenet121.tgc)</td>
+      <td>Download <a href="https://github.com/seuretm/ocrd_typegroups_classifier/raw/master/ocrd_typegroups_classifier/models/densenet121.tgc"><code>densenet121.tgc</code> from GitHub</a></td>
       <td><code>ocrd-typegroups-classifier -I OCR-D-IMG -O OCR-D-IMG-FONTS</code></td>
     </tr>
   </tbody>
