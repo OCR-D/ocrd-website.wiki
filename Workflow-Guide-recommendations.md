@@ -84,11 +84,6 @@ page](https://ocr-d-repo.scc.kit.edu/api/v1/dataresources/dda89351-7596-46eb-973
       <td>-P level-of-operation page</td>
     </tr>
     <tr>
-      <td>9</td>
-      <td>ocrd-tesserocr-deskew</td>
-      <td></td>
-    </tr>
-    <tr>
       <td>13</td>
       <td>ocrd-cis-ocropy-dewarp</td>
       <td></td>
@@ -149,11 +144,6 @@ If your computer is not that powerful you may try this workflow. It works fine f
       <td></td>
     </tr>
     <tr>
-      <td>3</td>
-      <td>ocrd-skimage-binarize</td>
-      <td>-P method li</td>
-    </tr>
-    <tr>
       <td>4</td>
       <td>ocrd-skimage-denoise</td>
       <td>-P level-of-operation page</td>
@@ -188,7 +178,6 @@ If your computer is not that powerful you may try this workflow. It works fine f
 ocrd process \
   "cis-ocropy-binarize -I OCR-D-IMG -O OCR-D-BIN" \
   "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
-  "skimage-binarize -I OCR-D-CROP -O OCR-D-BIN2 -P method li" \
   "skimage-denoise -I OCR-D-BIN2 -O OCR-D-BIN-DENOISE -P level-of-operation page" \
   "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
   "tesserocr-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG" \
