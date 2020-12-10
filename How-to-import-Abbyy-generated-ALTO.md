@@ -2,7 +2,7 @@
 
 In order to re/post-process (or just evaluate) results from ABBYY in OCR-D, you need to convert its ALTO output to PAGE first. (You can also get AbbyyXml if your license permits it, but this is not covered here.)
 
-You can use [ocrd-fileformat-transform](https://github.com/ocr-d/ocrd_fileformat) from for this, which wraps [ocr-transform.sh](https://github.com/UB-Mannheim/ocr-fileformat) which includes the [prima-page-converter](https://github.com/PRImA-Research-Lab/prima-page-converter).
+You can use [ocrd-fileformat-transform](https://github.com/ocr-d/ocrd_fileformat) for this, which wraps [ocr-transform.sh](https://github.com/UB-Mannheim/ocr-fileformat) which includes the [prima-page-converter](https://github.com/PRImA-Research-Lab/prima-page-converter).
 
 ## Problem
 
