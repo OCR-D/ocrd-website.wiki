@@ -81,8 +81,20 @@ accessible format that can be used as-is by expert and layman alike.
     <tr data-processor="ocrd-segment-extract-lines">
       <td>ocrd-segment-extract-lines</td>
       <td><code>-P mimetype image/png -P transparency true</code></td>
-      <td>Get text line images (cropped, masked and deskewed as annotated) along with JSON files for line annotations (custom format).</td>
+      <td>Get text line images (cropped, masked and deskewed as annotated) along with text files (Ocropus convention) and JSON files for line annotations (custom format).</td>
       <td><code>ocrd-segment-extract-lines -I OCR-D-SEG-LINE -O OCR-D-IMG-LINE</code></td>
+    </tr>
+    <tr data-processor="ocrd-segment-extract-words">
+      <td>ocrd-segment-extract-words</td>
+      <td><code>-P mimetype image/png -P transparency true</code></td>
+      <td>Get word images (cropped, masked and deskewed as annotated) along with text files (Ocropus convention) and JSON files for word annotations (custom format).</td>
+      <td><code>ocrd-segment-extract-words -I OCR-D-SEG-WORD -O OCR-D-IMG-WORD</code></td>
+    </tr>
+    <tr data-processor="ocrd-segment-extract-glyphs">
+      <td>ocrd-segment-extract-glyphs</td>
+      <td><code>-P mimetype image/png -P transparency true</code></td>
+      <td>Get glyph images (cropped, masked and deskewed as annotated) along with text files (Ocropus convention) and JSON files for glyph annotations (custom format).</td>
+      <td><code>ocrd-segment-extract-glyph -I OCR-D-SEG-GLYPH -O OCR-D-IMG-GLYPH</code></td>
     </tr>
     <tr data-processor="ocrd-segment-from-masks">
       <td>ocrd-segment-from-masks</td>
