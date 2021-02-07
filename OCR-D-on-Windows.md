@@ -99,7 +99,7 @@ Now you are ready to run the OCR-D tools. Try to run one of them:
 
     ocrd --help
 
-Congratulation if that works. You are now ready to use the OCR-D tools.
+Congratulations if that works. You are now ready to use the OCR-D tools.
 Each time when you open a new shell and want to work with OCR-D tools,
 you must activate the virtual Python environment again:
 
