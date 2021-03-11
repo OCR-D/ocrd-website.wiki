@@ -1,44 +1,49 @@
-   * [PAGE Tools](#page-tools)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#prima-pageviewer">PRImA PageViewer</a>](#prima-pageviewer)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#Aletheia" rel="nofollow">Aletheia</a>](#aletheia)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#Transkribus">Transkribus</a>](#transkribus)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#LAREX">LAREX</a>](#larex)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#nw-page-editor">nw-page-editor</a>](#nw-page-editor)
-   * [METS Tools](#mets-tools)
-      * [<a href="https://github.com/OCR-D/ocrd-website/wiki/Tools-for-Visualizing-(intermediate)-OCR-D-results#ocrd-browser">OCRD Browser</a>](#ocrd-browser)
-   * [Image Viewer and Tools](#image-viewer-and-tools)
-      * [<a href="https://feh.finalrewind.org/" rel="nofollow">Feh</a>](#feh)
-      * [<a href="https://wiki.gnome.org/Apps/Evince" rel="nofollow">Evince</a>](#evince)
-      * [<a href="https://imagemagick.org" rel="nofollow">ImageMagick</a>](#imagemagick)
+
+* [PAGE Tools](#page-tools)
+  * [PRImA PageViewer](#prima-pageviewer)
+  * [Aletheia](#aletheia)
+  * [Transkribus](#transkribus)
+  * [LAREX](#larex)
+  * [nw-page-editor](#nw-page-editor)
+* [METS Tools](#mets-tools)
+  * [OCRD Browser](#ocrd-browser)
+* [Image Viewer and Tools](#image-viewer-and-tools)
+  * [<a href="https://feh.finalrewind.org/" rel="nofollow">Feh</a>](#feh)
+  * [<a href="https://wiki.gnome.org/Apps/Evince" rel="nofollow">Evince</a>](#evince)
+  * [<a href="https://imagemagick.org" rel="nofollow">ImageMagick</a>](#imagemagick)
 
 # PAGE Tools
 
 ## [PRImA PageViewer](https://www.primaresearch.org/tools/PAGEViewer)
 
-> The Page Viewer is a stand alone application for viewing page layout and text content of segmentation ground truth and results of page recognition/OCR systems. The natively supported file format is PAGE XML. However, ALTO XML, FineReader XML, and HOCR can be opened as well.
-
+> The Page Viewer is a stand alone application for viewing page layout and text content of segmentation ground truth and results of page recognition/OCR systems. The natively supported file format is PAGE XML. However, ALTO XML, FineReader XML, and HOCR can be opened as well.  
+>
 > The viewer shows the page layout as a transparent overlay on the document image. Text content and object attributes are displayed as tooltips.
-
-> The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS. (https://www.primaresearch.org/tools/PAGEViewer)
+>
+> The Page Viewer requires a Java Runtime Environment version 6 or later. Both 32 and 64 bit installations are supported. Supported platforms are: Windows, Linux, and MacOS. (<https://www.primaresearch.org/tools/PAGEViewer>)
 
 ### Installation
 
-- download a pre-built [release from Github](https://github.com/PRImA-Research-Lab/prima-page-viewer/releases)
-- unzip somewhere
-- copy/symlink the startup script from your platform's subdirectory to your search `PATH`, probably adding `--resolve-dir $PWD` (or similar) to the arguments (in order to make PageViewer resolve relative image paths w.r.t. the current working directory instead of the XML file – which is more useful for OCR-D workspaces).  
-  For example, on Linux, add this to your `~/.bash_aliases` or `~/.bashrc`:
-```
+* download a pre-built [release from Github](https://github.com/PRImA-Research-Lab/prima-page-viewer/releases)
+* unzip somewhere
+* copy/symlink the startup script from your platform's subdirectory to your search `PATH`, probably adding `--resolve-dir $PWD` (or similar) to the arguments (in order to make PageViewer resolve relative image paths w.r.t. the current working directory instead of the XML file – which is more useful for OCR-D workspaces).  
+For example, on Linux, add this to your `~/.bash_aliases` or `~/.bashrc`:
+
+```bash
 alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JPageViewer.jar --resolve-dir $PWD'
 ```
 
 ### Usage
 
+```bash
     # cd into workspace directory
     jpageviewer OCR-D-SEG-TESS/PAGE1.xml
+```
 
 (Then continue with the _Open_ button, navigating to the next PAGE file, or close the UI and start new instance on the shell.)
 
 ### Advantages
+
 * Scheme support: all PAGE versions, but also ALTO
 * Shows fully recursive regions, including reading order
 * Shows all hierarchy levels from Border to Glyph
@@ -46,6 +51,7 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 * Recommended usage: viewing
 
 ### Drawbacks
+
 * Bugs related to zooming (which breaks tooltips)
 * Does not show AlternativeImage content
 * Does not rotate image according to annotated skew
@@ -55,22 +61,23 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 ## [Aletheia](https://www.primaresearch.org/tools/Aletheia)
 
 > Aletheia is an advanced system for accurate and yet cost-effective analysis, recognition and annotation of scanned documents. It aids the user with a number of automated and semi-automated tools which were developed and fine-tuned based on feedback from major libraries across Europe and from their digitisation service providers which are using it in a production environment.
-
+>
 > Cutting-edge features are, among others, the support of top-down ground truthing with sophisticated split and shrink tools as well as bottom-up ground truthing supporting the aggregation of lower-level elements to more complex structures. The integrated rules and guidelines validator, in combination with powerful correction tools, enable efficient production of highly accurate ground truth as well as standardised electronic renditions of digitised documents.
-
+>
 > In addition, special features such as a customisable virtual keyboard and the Aletheia Sans font with extensive coverage of special characters in Unicode have been developed to support working with the complexities of historical documents.
-> (https://www.primaresearch.org/tools/Aletheia)
+> (<https://www.primaresearch.org/tools/Aletheia>)
 
-Aletheia is available either as a free _Lite_ version (only requires registration via Email) or as a _Pro_ version (annual paid subscription, added features and support). 
+Aletheia is available either as a free _Lite_ version (only requires registration via Email) or as a _Pro_ version (annual paid subscription, added features and support).
 
 See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/Editions) for both versions.
 
 ### Installation
 
-- unzip somewhere
-- run `Aletheia.exe`
+* unzip somewhere
+* run `Aletheia.exe`
 
 ### Advantages
+
 * Scheme support: all PAGE versions, but also ALTO
 * Shows fully recursive regions, including reading order
 * Shows all hierarchy levels from Border to Glyph
@@ -80,30 +87,38 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Some directory navigation (pages have to be opened collectively)
 
 ### Drawbacks
+
 * Does not show AlternativeImage content
 * Does not rotate image according to annotated skew
 * Fixed colour scheme
 * No METS navigation
 
 ## [Transkribus](https://transkribus.eu/Transkribus/)
+
 ### Installation
-* https://transkribus.eu/wiki/index.php/Download_and_Installation
+
+* <https://transkribus.eu/wiki/index.php/Download_and_Installation>
+
 ### Advantages
 
 ### Drawbacks
+
 * Does not support recent PAGE versions
 * Not free
 
 ## [LAREX](https://github.com/OCR4all/LAREX)
+
 ### Installation
 
 * native: as described the [README](https://github.com/OCR4all/LAREX#installation)
 * Docker: `docker pull bertsky/larex` and then as described [here](https://git.informatik.uni-leipzig.de/ocr-d/larex-annotation), e.g. `docker run --rm -u 0:$GROUPS -v path/to/workspace:/data bertsky/larex`
 
 ### Usage
+
 * go to `http://localhost:8080/Larex` with your browser (preferably Chrome/chromium)
 
 ### Advantages
+
 * Very efficient for large amounts of pages (fast, has keyboard shortcuts for everything), esp. for text correction
 * Offers custom auto-segmentation, including reading order
 * Variable colour scheme
@@ -111,46 +126,55 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Recommended usage: editing and viewing
 
 ### Drawbacks
+
 * Does not show Border or hierarchy levels below TextLine
 * Does not show recursive regions
 * Does not show AlternativeImage content
 * Does not rotate image according to annotated skew
 * No direct METS navigation (custom, flat `bookpath` directory structure which needs to be exported from OCR-D fileGrps via `ocrd-export-larex`)
-* 
 
 ## [nw-page-editor](https://github.com/mauvilsa/nw-page-editor)
-> nw-page-editor is an application for editing ground truth information for diverse purposes related to the areas of document processing and text recognition. The edition is done interactively and visually on top of images of scanned documents. Additionally the app supports many keyboard shortcuts to allow more efficient editing, see section Application usage shortcuts.
 
+> nw-page-editor is an application for editing ground truth information for diverse purposes related to the areas of document processing and text recognition. The edition is done interactively and visually on top of images of scanned documents. Additionally the app supports many keyboard shortcuts to allow more efficient editing, see section Application usage shortcuts.
+>
 > The app is available in two variants. The first variant is as a desktop application based on the NW.js framework thus making it cross-platform. The second variant is as a web application that allows remote editing by multiple users and can be easily setup via a docker container.
-> (https://github.com/mauvilsa/nw-page-editor)
+> (<https://github.com/mauvilsa/nw-page-editor>)
 
 ### Installation
 
 ### Advantages
-* Scheme support: PAGE XML Version [http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15] and property extensions (https://github.com/omni-us/pageformat) 
+
+* Scheme support: PAGE XML Version [http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15] and property extensions (<https://github.com/omni-us/pageformat>)
 * Platforms: Win, Linux, Mac
 * Recommended usage: ~~editing and~~ viewing
 
 ### Drawbacks
+
 * Custom PAGE extensions when editing
 
 # METS Tools
 
 ## [OCRD Browser](https://github.com/hnesk/browse-ocrd)
+
 > An extensible viewer for OCRD mets.xml files
-> (https://github.com/hnesk/browse-ocrd)
+> (<https://github.com/hnesk/browse-ocrd>)
 
 ### Installation
 
+```bash
     sudo make deps-ubuntu
     pip install browse-ocrd
+```
 
 ### Usage
 
+```bash
     browse-ocrd path/to/mets.xml # or open METS interactively
+```
 
 ### Advantages
-* Scheme support: OCR-D METS conventions (https://ocr-d.de/en/spec/mets) 
+
+* Scheme support: OCR-D METS conventions (<https://ocr-d.de/en/spec/mets>)
 * Shows pages on all fileGrps, including AlternativeImages (on all hierarchy levels)
 * Shows concatenated text
 * Shows raw PAGE-XML with syntax highlighting
@@ -163,24 +187,31 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Recommended usage: viewing
 
 ### Drawbacks
+
 * No text search currently
 
 # Image Viewer and Tools
+
 ## [Feh](https://feh.finalrewind.org/)
 
 > feh is an X11 image viewer aimed mostly at console users. Unlike most other viewers, it does not have a fancy GUI, but simply displays images. It is controlled via commandline arguments and configurable key/mouse actions.
-> (https://feh.finalrewind.org/)
+> (<https://feh.finalrewind.org/>)
 
 ### Installation
 
+```bash
     sudo apt install feh
+```
 
 ### Usage
 
+```bash
     # cd into workspace directory
     feh OCR-D-IMG-BIN/
+```
 
 ### Advantages
+
 * Exact zoom interpolation
 * Extensive keyboard shortcuts
 * Allows keeping zoom level across pages
@@ -188,44 +219,57 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Can browse multiple files, including thumbnail mode
 
 ### Drawbacks
+
 * No multi-page TIFF display
 
 ## [Evince](https://wiki.gnome.org/Apps/Evince)
+
 ### Installation
 
+```bash
     sudo apt install evince
+```
 
 ### Usage
 
+```bash
     # cd into workspace directory
     evince OCR-D-IMG-BIN/PAGE1.png
+```
 
 ### Advantages
+
 * Has multi-page TIFF display
 
 ### Drawbacks
+
 * Artefacts and/or decreased sharpness in zoom interpolation
 * Cannot browse multiple files
 
 ## [ImageMagick](https://imagemagick.org)
+
 > Use ImageMagick® to create, edit, compose, or convert bitmap images. It can read and write images in a variety of formats (over 200) including PNG, JPEG, GIF, HEIC, TIFF, DPX, EXR, WebP, Postscript, PDF, and SVG. ImageMagick can resize, flip, mirror, rotate, distort, shear and transform images, adjust image colors, apply various special effects, or draw text, lines, polygons, ellipses and Bézier curves.
 
 ### Installation
 
+```bash
     sudo apt install imagemagick
+```
 
 ### Usage
 
+```bash
     # cd into workspace directory
     identify -verbose OCR-D-IMG/*.tiff
     compare OCR-D-IMG-BIN1/PAGE1.png OCR-D-IMG-BIN2/PAGE1.png PAGE1-BIN1-BIN2.png
     display OCR-D-IMG-BIN1/PAGE1.png OCR-D-IMG-BIN2/PAGE1.png PAGE1-BIN1-BIN2.png
+```
 
 ### Advantages
+
 * Query images with [identify](https://imagemagick.org/script/identify.php)
 * Compare images with [compare](https://imagemagick.org/script/compare.php)
 * View images with [display](https://imagemagick.org/script/display.php)
 * Process images with [convert](https://imagemagick.org/script/convert.php)
 
 ### Drawbacks
-
