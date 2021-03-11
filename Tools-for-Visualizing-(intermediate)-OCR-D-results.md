@@ -3,6 +3,7 @@
   * [PRImA PageViewer](#prima-pageviewer)
   * [Aletheia](#aletheia)
   * [Transkribus](#transkribus)
+  * [Transkribus SWT-Client](#transkribus-swt-client)
   * [LAREX](#larex)
   * [nw-page-editor](#nw-page-editor)
 * [METS Tools](#mets-tools)
@@ -93,18 +94,45 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Fixed colour scheme
 * No METS navigation
 
-## [Transkribus](https://transkribus.eu/Transkribus/)
+## [Transkribus](<https://readcoop.eu/transkribus>)
+
+Service-Plattform for collaborative creation of HTR plus OCR.  
+Provides Expert-Client-Download and a Browser-base Lite-Version.
+Requires Online-Registration for full ulitization.
 
 ### Installation
 
-* <https://transkribus.eu/wiki/index.php/Download_and_Installation>
+* Expert-Client: <https://readcoop.eu/transkribus/download/>
+* Lite: Requires Registration
 
 ### Advantages
+
+* edit shapes
 
 ### Drawbacks
 
 * Does not support recent PAGE versions
 * Not free
+
+## [Transkribus SWT-Client](<https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui>)
+
+Based on [Transkribus Expert-Client](#tranksribus).
+
+### Installation
+
+Requires local build. For detailed instructions, please see:
+ <https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui>
+
+### Advantages
+
+* edit shapes
+* No Registration required
+* imports recent ALTO 3.0+ with `ComponentBlock`-Elements
+* imports recent PAGE 2019 with `pc:`-Namespace removed
+
+### Drawbacks
+
+* exports only PAGE 2013
 
 ## [LAREX](https://github.com/OCR4all/LAREX)
 
