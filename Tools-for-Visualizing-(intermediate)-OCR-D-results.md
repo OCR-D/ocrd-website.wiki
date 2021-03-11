@@ -94,45 +94,46 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Fixed colour scheme
 * No METS navigation
 
-## [Transkribus](<https://readcoop.eu/transkribus>)
+## [Transkribus](https://readcoop.eu/transkribus)
 
-Service-Plattform for collaborative creation of HTR plus OCR.  
-Provides Expert-Client-Download and a Browser-base Lite-Version.
-Requires Online-Registration for full ulitization.
+* Service platform for collaborative creation of HTR and OCR.
+* Provides an [desktop client for advanced use](https://readcoop.eu/transkribus/download) and a [lightweight browser version](https://transkribus.eu/lite/) with reduced functionality
+* Requires [signing up with](https://account.readcoop.eu/) READ-COOP to use
 
 ### Installation
 
-* Expert-Client: <https://readcoop.eu/transkribus/download/>
-* Lite: Requires Registration
+* Desktop client: <https://readcoop.eu/transkribus/download/>
+* Lite: Requires registration
 
 ### Advantages
 
-* edit shapes
+* Supports editing polygons
 
 ### Drawbacks
 
+* Not Free Software, recognition backend and trained models are proprietary
+* [Commercial software](https://readcoop.eu/transkribus/credits/)
 * Does not support recent PAGE versions
-* Not free
+* Producees invalid PAGE-XML because of extensions in the same namespace
 
 ## [Transkribus SWT-Client](<https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui>)
 
-Based on [Transkribus Expert-Client](#tranksribus).
+Transkribus SWT-Client is an open source alternative client based on the [Transkribus desktop client](#tranksribus).
 
 ### Installation
 
-Requires local build. For detailed instructions, please see:
- <https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui>
+Requires local build. For detailed instructions, please see the [project's README](https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui).
 
 ### Advantages
 
-* edit shapes
+* Supports editing polygons
 * No Registration required
-* imports recent ALTO 3.0+ with `ComponentBlock`-Elements
-* imports recent PAGE 2019 with `pc:`-Namespace removed
+* Imports recent ALTO 3.0+ with `ComponentBlock` elements
+* Imports recent PAGE 2019 with `pc:` namespace removed
 
 ### Drawbacks
 
-* exports only PAGE 2013
+* Only supports export to the older PAGE-XML 2013 format
 
 ## [LAREX](https://github.com/OCR4all/LAREX)
 
