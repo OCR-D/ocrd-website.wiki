@@ -94,7 +94,7 @@ accessible format that can be used as-is by expert and layman alike.
       <td>ocrd-segment-extract-glyphs</td>
       <td><code>-P mimetype image/png -P transparency true</code></td>
       <td>Get glyph images (cropped, masked and deskewed as annotated) along with text files (Ocropus convention) and JSON files for glyph annotations (custom format).</td>
-      <td><code>ocrd-segment-extract-glyph -I OCR-D-SEG-GLYPH -O OCR-D-IMG-GLYPH</code></td>
+      <td><code>ocrd-segment-extract-glyphs -I OCR-D-SEG-GLYPH -O OCR-D-IMG-GLYPH</code></td>
     </tr>
     <tr data-processor="ocrd-segment-from-masks">
       <td>ocrd-segment-from-masks</td>
