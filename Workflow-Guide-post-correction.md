@@ -18,9 +18,9 @@ are optimised for input from single OCR engines, whereas `ocrd-cis-postcorrect` 
   <tbody>
     <tr data-processor="ocrd-cor-asv-ann-process">
       <td>ocrd-cor-asv-ann-process</td>
-      <td><code>-P textequiv_level word -P model_file /path/to/model/model.h5</code></td>
-      <td>Pre-trained models can be found <a href="https://github.com/ASVLeipzig/cor-asv-ann-models">here</a>;
-      <br/>For <code>model_file</code> you need to <b>pass the local path on your hard drive</b>
+      <td><code>-P textequiv_level word -P model_file modelname</code></td>
+      <td>Pre-trained models can be found <a href="https://github.com/ASVLeipzig/cor-asv-ann-models">here</a> or downloaded via the [OCR-D resource manager](https://ocr-d.de/en/models);
+      <br/>If you didn't download the model with the `resource manager`, for <code>model_file</code> you need to <b>pass the local path on your hard drive</b>
       as parameter value.
      (Relative paths are resolved from the workspace directory or the environment variable <code>CORASVANN_DATA</code>.)
      There is no default <code>model_file</code>.</td>

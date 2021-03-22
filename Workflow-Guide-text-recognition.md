@@ -2,6 +2,9 @@ This processor recognizes text in segmented lines.
 
 An overview on the existing model repositories and short descriptions on the most important models can be found [here](https://ocr-d.de/en/models).
 
+We strongly recommend to use the [OCR-D resource manager](https://ocr-d.de/en/models) to download the models, as this way you don't have to specify
+the path to each model.
+
 #### Available processors
 
 <table class="processor-table">
@@ -23,12 +26,15 @@ An overview on the existing model repositories and short descriptions on the mos
     </tr>
     <tr data-processor="ocrd-calamari-recognize">
       <td>ocrd-calamari-recognize</td>
-      <td><code>-P checkpoint "/path/to/models/*.ckpt.json"</code></td>
+      <td>
+        if you downloaded your model with the [OCR-D resource manager](https://ocr-d.de/en/models), use<code>-P checkpoint_dir modelname</code><br/>
+        else use <code>-P checkpoint_dir /path/to/models</code>
+      </td>
       <td>
         Recommended<br/>Model can be found <a href="https://qurator-data.de/calamari-models/GT4HistOCR/2019-12-11T11_10+0100/model.tar.xz">here</a>;
         <br/>For <code>checkpoint</code> you need to <b>pass the local path on your hard drive</b> as parameter value, and <b>keep the verbatim asterisk (<code>*</code>)</b>.
       </td>
-      <td><code>ocrd-calamari-recognize -I OCR-D-DEWARP-LINE -O OCR-D-OCR -P checkpoint /path/to/models/\*.ckpt.json</code></td>
+      <td><code>ocrd-calamari-recognize -I OCR-D-DEWARP-LINE -O OCR-D-OCR -P checkpoint_dir qurator-gt4histocr-1.0</code></td>
     </tr>
   </tbody>
 </table>

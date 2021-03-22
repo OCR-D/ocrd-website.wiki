@@ -98,7 +98,7 @@ page](https://ocr-d-repo.scc.kit.edu/api/v1/dataresources/dda89351-7596-46eb-973
     <tr>
       <td><a href="#step-14-text-recognition">14</a></td>
       <td>ocrd-calamari-recognize</td>
-      <td>-P checkpoint /path/to/models/\*.ckpt.json</td>
+      <td>-P checkpoint_dir qurator-gt4histocr-1.0</td>
     </tr>
   </tbody>
 </table>
@@ -114,14 +114,15 @@ ocrd process \
   "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
   "cis-ocropy-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG -P level-of-operation page" \
   "cis-ocropy-dewarp -I OCR-D-SEG -O OCR-D-SEG-LINE-RESEG-DEWARP" \
-  "calamari-recognize -I OCR-D-SEG-LINE-RESEG-DEWARP -O OCR-D-OCR -P checkpoint /path/to/models/\*.ckpt.json"
+  "calamari-recognize -I OCR-D-SEG-LINE-RESEG-DEWARP -O OCR-D-OCR -P checkpoint_dir qurator-gt4histocr-1.0"
 ```
 
 **Note:**
 (1) This workflow expects your images to be stored in a folder called `OCR-D-IMG`. If your images are saved in a different folder,
 you need to adjust `-I OCR-D-IMG` in the second line of the call above with the name of your folder, e.g. `-I MAX`
-(2) For the last processor in this workflow, `ocrd-calamari-recognize`, you need to specify your local path to the model on your hard drive
-as parameter value! The last line of the `ocrd-process` call above could e.g. look like this:
+(2) For the last processor in this workflow, `ocrd-calamari-recognize`, you need to specify the model which is to be used. 
+If you didn't download it via the [OCR-D resource manager](https://ocr-d.de/en/models), you have to use the `checkpoint` parameter
+and pass your local path to the model on your hard drive as parameter value! In this case, the last line of the `ocrd-process` call above could e.g. look like this:
 ```sh
   "calamari-recognize -I OCR-D-SEG-LINE-RESEG-DEWARP -O OCR-D-OCR -P checkpoint /test/data/calamari_models/\*.ckpt.json"
 ```
@@ -195,4 +196,5 @@ ocrd process \
 (1) This workflow expects your images to be stored in a folder called `OCR-D-IMG`. If your images are saved in a different folder,
 you need to adjust `-I OCR-D-IMG` in the second line of the call above with the name of your folder, e.g. `-I my_images`
 (2) For the last processor in this workflow, `ocrd-tesserocr-recognize`, the environment variable TESSDATA_PREFIX has to be
-set to point to the directory where the used models are stored if they are not in the default location.
+set to point to the directory where the used models are stored if they are not in the default location. If you downloaded your models
+with the [OCR-D resource manager](https://ocr-d.de/en/models), this is already taken care of.
