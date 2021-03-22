@@ -58,7 +58,7 @@ Instead of a pre-packaged Python 3.7, it can be built using these commands:
     make install
 
     # Optionally remove some links which conflict with the pre-installed Python provided by the distribution.
-    rm -iv $HOME/bin/*3
+    rm -iv $HOME/bin/*3 $HOME/bin/python3-config
 
 ### Installation of OCR-D tools
 
