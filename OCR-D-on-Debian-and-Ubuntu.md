@@ -51,6 +51,9 @@ Instead of a pre-packaged Python 3.7, it can be built using these commands:
     # Switch to the latest Python 3.7 release (check which one is the latest).
     git checkout -b v3.7 v3.7.9
 
+    # Install packages which are required for the build.
+    sudo .github/workflows/posix-deps-apt.sh
+
     # Configure and build in a subdirectory, and install in $HOME.
     mkdir bin
     cd bin
