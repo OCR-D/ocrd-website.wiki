@@ -9,7 +9,7 @@ It requires lots of free disk space (more than 10 GiB).
 
 ## Running OCR-D tools on macOS
 
-Install Xcode and Homebrew first.
+Install Xcode command line tools and Homebrew first.
 
 ### Installation of Homebrew and required software packages
 
@@ -29,9 +29,9 @@ In addition several other packages must be installed with Homebrew (tbd, list in
     # Required by ocrd_olena.
     brew install imagemagick
 
-### Installation of XCode
+### Installation of XCode command line tools
 
-tbd.
+The installation is started by running `xcode-select --install`.
 
 ### Installation of OCR-D tools
 
