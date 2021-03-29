@@ -4,7 +4,7 @@ OCR-D can be used on macOS. It requires additional software which is provided fo
 
 ## Preconditions
 
-The installation was tested on the latest version of macOS Catalina.
+The installation was tested on the latest version of macOS Big Sur.
 It requires lots of free disk space (more than 10 GiB).
 
 ## Running OCR-D tools on macOS
