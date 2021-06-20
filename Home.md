@@ -46,6 +46,7 @@ so to inform your fellow OCR-D users.
 * [[Guide to updating ocrd workspace calls for 2.15.0+|Deprecated-in-2.15.0]]
 * [[Introduction to Docker in OCR-D|Intro Docker]]
 * [[How to import Abbyy-generated ALTO|How-to-import-Abbyy-generated-ALTO]]
+* [[How to create searchable Fulltext Data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]
 * [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 * [[How to create searchable fulltext data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]
 * [[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
