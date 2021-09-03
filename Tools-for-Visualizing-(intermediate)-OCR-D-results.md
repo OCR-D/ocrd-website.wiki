@@ -159,8 +159,8 @@ Requires local build. For detailed instructions, please see the [project's READM
 ### Drawbacks
 
 * Does not show Border or hierarchy levels below TextLine
-* Does not show recursive regions
-* Does not show AlternativeImage content
+* Does not show recursive regions (e.g. table contents)
+* ~~Does not show AlternativeImage content~~ (fixed in current `dev` version / v0.6)
 * ~~Does not rotate image according to annotated skew~~ (fixed in current `dev` version / v0.6)
 * ~~No direct METS navigation (custom, flat `bookpath` directory structure which needs to be exported from OCR-D fileGrps via `ocrd-export-larex`)~~ (fixed in current `dev` version / v0.6)
 
