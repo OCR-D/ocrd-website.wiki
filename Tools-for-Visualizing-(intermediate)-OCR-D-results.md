@@ -140,7 +140,9 @@ Requires local build. For detailed instructions, please see the [project's READM
 ### Installation
 
 * native: as described the [README](https://github.com/OCR4all/LAREX#installation)
-* Docker: `docker pull bertsky/larex` and then as described [here](https://git.informatik.uni-leipzig.de/ocr-d/larex-annotation), e.g. `docker run --rm -u 0:$GROUPS -v path/to/workspace:/data bertsky/larex`
+* Docker:
+   - `docker pull bertsky/larex` and then as described [here](https://git.informatik.uni-leipzig.de/ocr-d/larex-annotation), e.g. `docker run --rm -u 0:$GROUPS -p 8080:8080 -v path/to/workspace:/data bertsky/larex`
+   - `docker pull maxnth/larex` and then as described [here](https://github.com/maxnth/LAREX_Docker), e.g. `docker run --rm -u 0:$GROUPS -p 8080:8080 -v path/to/workspace:/home/books -v path/to/larex.config:/larex.config maxnth/larex`
 
 ### Usage
 
@@ -159,8 +161,8 @@ Requires local build. For detailed instructions, please see the [project's READM
 * Does not show Border or hierarchy levels below TextLine
 * Does not show recursive regions
 * Does not show AlternativeImage content
-* Does not rotate image according to annotated skew
-* No direct METS navigation (custom, flat `bookpath` directory structure which needs to be exported from OCR-D fileGrps via `ocrd-export-larex`)
+* ~~Does not rotate image according to annotated skew~~ (fixed in current `dev` version / v0.6)
+* ~~No direct METS navigation (custom, flat `bookpath` directory structure which needs to be exported from OCR-D fileGrps via `ocrd-export-larex`)~~ (fixed in current `dev` version / v0.6)
 
 ## [nw-page-editor](https://github.com/mauvilsa/nw-page-editor)
 
