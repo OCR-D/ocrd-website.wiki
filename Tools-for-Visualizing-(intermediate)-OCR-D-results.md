@@ -54,6 +54,7 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 ### Drawbacks
 
 * Bugs related to zooming (which breaks tooltips)
+* Sometimes does not open the document if PAGE is not sufficient (although valid) – without error message indicating cause
 * Does not show AlternativeImage content
 * Does not rotate image according to annotated skew
 * Fixed colour scheme
@@ -207,11 +208,16 @@ Requires local build. For detailed instructions, please see the [project's READM
 
 * Scheme support: OCR-D METS conventions (<https://ocr-d.de/en/spec/mets>)
 * Shows pages on all fileGrps, including AlternativeImages (on all hierarchy levels)
+* Shows segmentation (in PageViewer-like colour scheme), with
+  - structural elements selectable (Border, ReadingOrder, Region, TextLine, Baseline, Word, Glyph)
+  - mouse-over element ID and content, and exact coordinates
+  - warnings where polygon path is invalid
+  - AlternativeImages (including cropped and deskewed)
 * Shows concatenated text
 * Shows raw PAGE-XML with syntax highlighting
 * Can start JPageViewer for current PAGE-XML
 * Shows rendered HTML (from `ocrd-dinglehopper` comparison reports)
-* Allows fast zooming into/out of images
+* Allows fast zooming into/out of images or text
 * Can show multiple pages or views next to each other
 * Gives page/segment IDs in mouse-over tooltips
 * Platforms: Linux
