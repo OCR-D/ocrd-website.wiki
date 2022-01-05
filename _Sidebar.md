@@ -86,7 +86,7 @@ Particular workflow steps<br>
 <summary>Videos</summary>
 <br>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=l-rCdHjCq1A">How to recognize text from images (Tesseract training with OCR-D) - Part 1</a></li>
+<li><a href="https://www.youtube.com/watch?v=JPDeiGc2an8">How to recognize text from images (Tesseract training with OCR-D) - Part 1</a></li>
 <li><a href="https://www.youtube.com/watch?v=RPflvqqhdXs">How to recognize text from images (Tesseract training with OCR-D) - Part 2</a></li>
 <li><a href="https://www.youtube.com/watch?v=l-rCdHjCq1A">How to recognize text from images (Tesseract training with OCR-D) - Part 3</a></li>
 </ul>
