@@ -71,6 +71,7 @@ Particular workflow steps<br>
     <li>[[Workflow Guide: clipping|Workflow-Guide-clipping]]</li>
     <li>[[Workflow Guide: line-segmentation|Workflow-Guide-line-segmentation]]</li>
     <li>[[Workflow Guide: resegmentation|Workflow-Guide-resegmentation]]</li>
+    <li>[[Workflow Guide: olr-evaluation|Workflow-Guide-olr-evaluation]]</li>
     <li>[[Workflow Guide: text-recognition|Workflow-Guide-text-recognition]]</li>
     <li>[[Workflow Guide: text-alignment|Workflow-Guide-text-alignment]]</li>
     <li>[[Workflow Guide: post-correction|Workflow-Guide-post-correction]]</li>
