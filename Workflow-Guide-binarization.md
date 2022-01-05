@@ -41,9 +41,9 @@ can be especially useful for images which have not been enhanced.
     <tr data-processor="ocrd-olena-binarize">
       <td>ocrd-olena-binarize
       </td>
-      <td><code>-P k 0.10</code>
+      <td><code>-P impl wolf -P k 0.10</code>
       </td>
-      <td>Recommended</td>
+      <td>Fast</td>
       <td class="processor-call">
         <code>ocrd-olena-binarize -I OCR-D-IMG -O OCR-D-BIN</code>
       </td>
@@ -57,7 +57,7 @@ can be especially useful for images which have not been enhanced.
     <tr data-processor="ocrd-sbb-binarize">
       <td>ocrd-sbb-binarize</td>
       <td><code>-P model</code></td>
-      <td>pre-trained models can be downloaded from [here](https://qurator-data.de/sbb_binarization/) or via the [OCR-D resource manager](https://ocr-d.de/en/models)</td>
+      <td>Recommended; pre-trained models can be downloaded from <a href="https://qurator-data.de/sbb_binarization/">here</a> or via the <a href="https://ocr-d.de/en/models">OCR-D resource manager</a></td>
       <td><code>ocrd-sbb-binarize -I OCR-D-IMG -O OCR-D-BIN -P model modelname</code></td>
  </tr>
 	<tr data-processor="ocrd-skimage-binarize">
@@ -66,11 +66,11 @@ can be especially useful for images which have not been enhanced.
       <td>Slow</td>
       <td><code>ocrd-skimage-binarize -I OCR-D-IMG -O OCR-D-BIN</code></td>
     </tr>
-    <tr data-processor="ocrd-anybaseocr-binarize">
-      <td>ocrd-anybaseocr-binarize</td>
-      <td><code>-P threshold 0.1</code></td>
+    <tr data-processor="ocrd-doxa-binarize">
+      <td>ocrd-doxa-binarize</td>
+      <td><code>-P algorithm ISauvola</code></td>
       <td>Fast</td>
-      <td><code>ocrd-anybaseocr-binarize -I OCR-D-IMG -O OCR-D-BIN</code></td>
+      <td><code>ocrd-doxa-binarize -I OCR-D-IMG -O OCR-D-BIN</code></td>
     </tr>
   </tbody>
 </table>
