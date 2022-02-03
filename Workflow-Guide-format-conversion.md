@@ -60,12 +60,6 @@ accessible format that can be used as-is by expert and layman alike.
       <td></td>
       <td><code>ocrd-pagetopdf -I OCR-D-OCR -O OCR-D-PDF -P textequiv_level word</code></td>
     </tr>
-    <tr data-processor="ocrd-export-larex">
-      <td>ocrd-export-larex</td>
-      <td></td>
-      <td>Create a file group with PAGE alongside image files (differing only in file name suffix) to accommodate <a href="https://github.com/OCR4all/LAREX">LAREX'</a> <i>bookpath</i> directory assumptions.</td>
-      <td><code>ocrd-export-larex -I OCR-D-OCR -O OCR-D-LAREX</code></td>
-    </tr>
     <tr data-processor="ocrd-segment-extract-pages">
       <td>ocrd-segment-extract-pages</td>
       <td><code>-P mimetype image/png -P transparency true</code></td>
