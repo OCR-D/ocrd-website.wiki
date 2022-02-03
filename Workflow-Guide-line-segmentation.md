@@ -16,7 +16,7 @@ boxes with lots of hard-to-recover overlap). _Alternatively_, run with
 `shrink_polygons=True` (accessing that same iterator to calculate convex hull
 polygons)
 
-**Note:** As described in [Step 7](#step-7-page-segmentation), `ocrd-sbb-textline-detector` and `ocrd-cis-ocropy-segment` do not only segment
+**Note:** As described in [Step 7](#step-7-page-segmentation), `ocrd-eynollah-segment`, `ocrd-sbb-textline-detector` and `ocrd-cis-ocropy-segment` do not only segment
 the page, but also the text lines within the detected text regions in one step. Therefore with those (and only with those!) processors you don’t
 need to segment into lines in an extra step.
 

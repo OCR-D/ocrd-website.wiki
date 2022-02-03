@@ -2,7 +2,7 @@ In this processing step, an (optimized) document image is taken as an input and 
 image is segmented into the various regions, including columns.
 Segments are also classified, either coarse (text, separator, image, table, ...) or fine-grained (paragraph, marginalia, heading, ...).
 
-**Note:** The `ocrd-tesserocr-segment`, `ocrd-tesserocr-recognize`, `ocrd-sbb-textline-detector` and
+**Note:** The `ocrd-tesserocr-segment`, `ocrd-tesserocr-recognize`, `ocrd-eynollah-segment`, `ocrd-sbb-textline-detector` and
 `ocrd-cis-ocropy-segment` processors do not only segment the page, but
 also the text lines within the detected text regions in one
 step. Therefore with those (and only with those!) processors you don't need to
@@ -97,6 +97,13 @@ For detailed descriptions of behaviour and options, see [tesserocr's README](htt
       <td><code>-P find_tables false -P shrink_polygons true</code></td>
       <td>Recommended. Will reuse internal tesseract iterators to produce a complete segmentation with tight polygons instead of bounding boxes where possible</td>
       <td><code>ocrd-tesserocr-segment -I OCR-D-DEWARP-PAGE -O OCR-D-SEG -P find_tables false -P shrink_polygons true</code></td>
+    </tr>
+    <tr data-processor="ocrd-eynollah-segment">
+      <td>ocrd-eynollah-segment</td>
+      <td><code>-P models</code></td>
+      <td>Models can be found <a href="https://qurator-data.de/eynollah/models_eynollah.tar.gz)">here</a> or downloaded with the <a href="https://ocr-d.de/en/models">OCR-D resource manager</a>; <br/>
+      If you didn't download the model with the <code>resmgr</code>, for <code>model</code> you need to <strong>pass the absolute path on your hard drive</strong> as parameter value.</td>
+      <td><code>ocrd-eynollah-segment -I OCR-D-IMG -O OCR-D-SEG -P models default</code></td>
     </tr>
     <tr data-processor="ocrd-sbb-textline-detector">
       <td>ocrd-sbb-textline-detector</td>
