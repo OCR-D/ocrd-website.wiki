@@ -27,8 +27,8 @@ processors with calls to `ocrd-tesserocr-recognize` with specific parameters:
   <thead><tr><th>processor call</th><th><code>ocrd-tesserocr-recognize</code> parameters</th></tr></thead>
   <tbody>
     <tr>
-      <td>ocrd-tesserocr-segment-region -P overwrite_regions true -P find_tables false</td>
-      <td>ocrd-tesserocr-recognize -P textequiv_level region -P segmentation_level region -P overwrite_segments true -P find_tables false</td>
+      <td>ocrd-tesserocr-segment-region -P overwrite_regions true</td>
+      <td>ocrd-tesserocr-recognize -P textequiv_level region -P segmentation_level region -P overwrite_segments true</td>
     </tr>
     <tr>
       <td>ocrd-tesserocr-segment-table -P overwrite_cells true</td>
@@ -101,8 +101,8 @@ For detailed descriptions of behaviour and options, see [tesserocr's README](htt
     <tr data-processor="ocrd-sbb-textline-detector">
       <td>ocrd-sbb-textline-detector</td>
       <td><code>-P model modelname</code></td>
-      <td>Models can be found <a href="https://qurator-data.de/sbb_textline_detector/">here</a> or downloaded with the [OCR-D resource manager](https://ocr-d.de/en/models); <br/>
-      If you didn't download the model with the `resource manager`, for <code>model</code> you need to <strong>pass the local path on your hard drive</strong> as parameter value.</td>
+      <td>Models can be found <a href="https://qurator-data.de/sbb_textline_detector/">here</a> or downloaded with the <a href="https://ocr-d.de/en/models">OCR-D resource manager</a>; <br/>
+      If you didn't download the model with <code>resmgr</code>, for <code>model</code> you need to <strong>pass the local filesystem path</strong> as parameter value.</td>
       <td><code>ocrd-sbb-textline-detector -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-LINE -P model /path/to/model</code></td>
     </tr>
     <tr data-processor="ocrd-cis-ocropy-segment">
@@ -126,8 +126,8 @@ For detailed descriptions of behaviour and options, see [tesserocr's README](htt
     <tr data-processor="ocrd-anybaseocr-block-segmentation">
       <td>ocrd-anybaseocr-block-segmentation</td>
       <td><code>-P block_segmentation_model mrcnn_name</code> -P block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code></td>
-      <td>For available models take a look at <a href="https://github.com/OCR-D/ocrd_anybaseocr/tree/master/ocrd_anybaseocr/models">this site</a> ocr download them via [OCR-D resource manager](https://ocr-d.de/en/models); 
-      If you didn't use the `resource manager`, you need to <strong>pass the local path on your hard drive</strong> as parameter value.</td>
+      <td>For available models take a look at <a href="https://github.com/OCR-D/ocrd_anybaseocr/tree/master/ocrd_anybaseocr/models">this site</a> ocr download them via <a href="https://ocr-d.de/en/models">OCR-D resource manager</a>; 
+      If you didn't use <code>resmgr</code>, you need to <strong>pass the local filesystem path</strong> as parameter value.</td>
       <td><code>ocrd-anybaseocr-block-segmentation -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG -P block_segmentation_model mrcnn_name -P block_segmentation_weights /path/to/model/block_segmentation_weights.h5</code></td>
     </tr>
     <tr data-processor="ocrd-pc-segmentation">
@@ -135,6 +135,11 @@ For detailed descriptions of behaviour and options, see [tesserocr's README](htt
       <td></td>
       <td></td>
       <td><code>ocrd-pc-segmentation -I OCR-D-DEWARP-PAGE -O OCR-D-SEG-REG</code></td>
+    </tr>
+    <tr data-processor="ocrd-detectron2-segment">
+      <td>ocrd-detectron2-segment</td>
+      <td></td>
+      <td>For available models, any model for <a href="https://github.com/facebookresearch/detectron2">Detectron2</a> forks trained on document layout analysis datasets can be integrated; instructions and examples can be found <a href="https://github.com/bertsky/ocrd_detectron2#models">here</a></td>
     </tr>
   </tbody>
 </table>
@@ -155,4 +160,4 @@ E.g. *which processors worked best with what material?* -- feel free to post sam
 
 `ocrd-sbb-textline-detector` does no segmentation into headings, paragraph and regions, but is quite good with finding text regions.
 
-`ocrd-tesserocr-segment-region` with `-P find_tables true` needs a separate segmentation step for the table regions using `ocrd-tesserocr-segment-table` (see https://github.com/OCR-D/ocrd_tesserocr/issues/134 and https://github.com/OCR-D/ocrd_all/issues/190 for details).
+`ocrd-tesserocr-segment-region` with `-P find_tables true` subsequently needs a separate segmentation step for the table regions using `ocrd-tesserocr-segment-table` (see https://github.com/OCR-D/ocrd_tesserocr/issues/134 and https://github.com/OCR-D/ocrd_all/issues/190 for details) or `ocrd-cis-ocropy-segment` with `-P level-of-operation table`.
