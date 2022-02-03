@@ -76,7 +76,7 @@ Particular workflow steps<br>
     <li>[[Workflow Guide: text-alignment|Workflow-Guide-text-alignment]]</li>
     <li>[[Workflow Guide: post-correction|Workflow-Guide-post-correction]]</li>
     <li>[[Workflow Guide: ocr-evaluation|Workflow-Guide-ocr-evaluation]]</li>
-    <li>[[Workflow Guide: adaption-of-coordinates|Workflow-Guide-adaption-of-coordinates]]</li>
+    <li>[[Workflow Guide: adaptation-of-coordinates|Workflow-Guide-adaptation-of-coordinates]]</li>
     <li>[[Workflow Guide: format-conversion|Workflow-Guide-format-conversion]]</li>
     <li>[[Workflow Guide: archiving|Workflow-Guide-archiving]]</li>
     <li>[[Workflow Guide: recommended workflows|Workflow-Guide-recommendations]]</li>
