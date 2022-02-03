@@ -78,6 +78,8 @@ Particular workflow steps<br>
     <li>[[Workflow Guide: ocr-evaluation|Workflow-Guide-ocr-evaluation]]</li>
     <li>[[Workflow Guide: adaptation-of-coordinates|Workflow-Guide-adaptation-of-coordinates]]</li>
     <li>[[Workflow Guide: format-conversion|Workflow-Guide-format-conversion]]</li>
+    <li>[[Workflow Guide: generic transformations|Workflow-Guide-generic-transformations]]</li>
+    <li>[[Workflow Guide: dummy processing|Workflow-Guide-dummy-processing]]</li>
     <li>[[Workflow Guide: archiving|Workflow-Guide-archiving]]</li>
     <li>[[Workflow Guide: recommended workflows|Workflow-Guide-recommendations]]</li>
   </ul>
