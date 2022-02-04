@@ -34,7 +34,7 @@ In this processing step, the text output of the OCR or post-correction can be ev
   </tbody>
 </table>
 
-## Comparison
+#### Comparison
 
 | | ocrd-dinglehopper | ocrd-cor-asv-ann-evaluate |
 | --- | ----------------| -------------------- |
