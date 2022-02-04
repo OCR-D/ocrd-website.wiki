@@ -30,7 +30,7 @@ into one annotation.
   </tbody>
 </table>
 
-## Comparison
+#### Comparison
 
 | | ocrd-cor-asv-ann-align | ocrd-cis-align |
 | --- | --- | --- |
