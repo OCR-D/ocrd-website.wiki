@@ -8,6 +8,11 @@ The ALTO files were created from PAGE XML as part of `ocrd process`:
 ocrd process [...] 'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT2 -P from-to "page alto"'
 </pre>
 
+> **Note:** Depending on the OCR-D workflow (e.g. whether or not cropping is used, what hierarchy level the OCR text is annotated on) and preferences (e.g. reading order representation, ALTO version), additional settings for the [ALTO converter](https://github.com/kba/page-to-alto) might be necessary. These can be passed as an additional argument `script-args`. For example:
+> <pre>
+> ocrd-fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT2 -P from-to "page alto" -P script-args "--no-check-words --dummy-word --no-check-border --reading-order reading-order --textline-order index --trailing-dash-to-hyp --skip-empty-lines"
+> </pre>
+
 OCR-D also creates a METS file, but here the original METS file is processed further:
 
 <pre>
@@ -21,7 +26,7 @@ cp ../477429599.xml .
 ocrd workspace -m 477429599.xml remove-group --recursive --force FULLTEXT
 
 # Add new ALTO files from OCR results in directory FULLTEXT2.
-ocrd workspace -m 477429599.xml bulk-add --regex '^.*/FILE_(?P<pageid>.*)_.*\.(?P<ext>[^\.]*)$' --file-id 'FILE_{{ pageid }}_ALTO' --page-id 'PHYS_{{ pageid }}' --file-grp FULLTEXT --mimetype text/xml --url 'alto/477429599_{{ pageid }}.{{ ext }}' FULLTEXT2/*.xml
+ocrd workspace -m 477429599.xml bulk-add --regex '^.*/FILE_(?P<pageid>.*)_.*\.xml$' --page-id 'PHYS_{{ pageid }}' --file-grp FULLTEXT --mimetype text/xml --url 'alto/477429599_{{ pageid }}.xml' FULLTEXT2/*.xml
 
 # Replace local file references for ALTO files by URLs.
 perl -pi -e 's,LOCTYPE.*alto,LOCTYPE="URL" xlink:href="https://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/alto,' 477429599.xml
