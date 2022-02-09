@@ -13,7 +13,9 @@ $ ocrd-olena-binarize --help
 
 Usage: ocrd-olena-binarize [OPTIONS]
 
-  OLENA's binarization algos for OCR-D (on page-level)
+  popular binarization algorithms implemented by Olena/SCRIBO, wrapped for OCR-D (on page level only)
+
+[...]
 
 Options:
   -I, --input-file-grp USE        File group(s) used as input
@@ -29,10 +31,13 @@ Options:
   -w, --working-dir PATH          Working directory of local workspace
   -l, --log-level [OFF|ERROR|WARN|INFO|DEBUG|TRACE]
                                   Log level
+  -C, --show-resource RESNAME     Dump the content of processor resource RESNAME
+  -L, --list-resources            List names of processor resources
   -J, --dump-json                 Dump tool description as JSON and exit
   -h, --help                      This help message
   -V, --version                   Show version
 
+Parameters:
 [...]
 ```
 
@@ -82,6 +87,12 @@ If you need more information for debugging, add `-l DEBUG` to the invocation.
 ## `-p` and `-P`
 
 These options allow passing parameters to a processor. See [the article on parameters](https://github.com/OCR-D/ocrd-website/wiki/Intro-parameters) for a description of how these options work.
+
+## `-L` and `-C`
+
+Like [`-h`, `-V` and `-J`](#--help---version-and---dump-json), these options make the processor perform tasks other than actual processing. They both relate to [processor resources](https://ocr-d.de/en/spec/cli#processor-resources) – i.e. data files like parameter presets (i.e. configuration) or file parameters (i.e. models) for the processor.
+
+With `--list-resources`, all installed resources are enumerated. With `--show-resource`, a single resource can be retrieved for inspection.
 
 ## `--overwrite`
 
