@@ -104,7 +104,7 @@ ocrd process \
 
 As you can see, the `workflow-configuration` variant is much more structured and less repetitive (and therefore: less error-prone).
 
-Note: Irrespective of dependency checking (for incremental/fail-over processing), the declarative content of a makefile-based configuration can also be _extracted_ into plain shell syntax via `make -Bsn -f workflow.mk > workflow.sh`.
+Note: Irrespective of dependency checking (for incremental/fail-over processing), the declarative content of a makefile-based configuration can also be _extracted_ into plain shell syntax via `make -Bsn -f workflow.mk > workflow.sh` (for shell commands) or `make -f workflow.mk show` (for `ocrd process` syntax).
 
 While making use of the advanced features of GNU make for `workflow-configuration` workflows requires a learning curve, it is easy to get started by adapting the various predefined workflows.
 
