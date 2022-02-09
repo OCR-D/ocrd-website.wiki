@@ -20,3 +20,5 @@ Sometimes PAGE-XML annotations need to be processed specially to make a workflow
     </tr>
   </tbody>
 </table>
+
+## Notes
