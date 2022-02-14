@@ -1,3 +1,6 @@
+
+<p>Questions about transcriptions are usually answered with rules in level 2. Also a reference to GT-Guideline is given.</p>
+
 <table>
   <tr>
     <th>Question</th>
