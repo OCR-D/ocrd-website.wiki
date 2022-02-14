@@ -1,6 +1,3 @@
-# Title
-
-
 <p>Questions about transcriptions are usually answered with rules in level 2. Also a reference to GT-Guideline is given.</p>
 <p>Solutions to problems in transcription for GT are given below. These are generally usable, but in special cases (such as the creation of a very specific ground truth), individual solutions must be made when creating the transcription for GT. It is recommended that solutions always be consistent, uniform, and understandable.</p>
 <table>
