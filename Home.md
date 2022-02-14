@@ -55,7 +55,7 @@ so to inform your fellow OCR-D users.
 * [[Open Tech Call - APIs - 2020-08-06|2020-08-06]]
 * [[Open Tech Call - API / Workflows - 2020-08-20|2020-08-20]]
 
-## Expert section on OCR-D-workflows
+## Section on OCR-D-workflows
 
 ### Particular workflow steps
 
@@ -91,3 +91,7 @@ so to inform your fellow OCR-D users.
 * [How to recognize text from images (Tesseract training with OCR-D)](https://www.youtube.com/watch?v=l-rCdHjCq1A)
 * [How to recognize text from images (Tesseract training with OCR-D) - Part 2](https://www.youtube.com/watch?v=RPflvqqhdXs)
 * [How to recognize text from images (Tesseract training with OCR-D) - Part 3](https://www.youtube.com/watch?v=l-rCdHjCq1A)
+
+## Section on Ground Truth
+
+### Questions and answers about special problems
