@@ -6,7 +6,8 @@
   </tr>
   <tr>
     <td>Unterscheidung Macron/Tilde -> wichtig, oft ist im Originaltext kaum zu erkennen, was von beiden verwendet wurde<br/>
-![image](https://user-images.githubusercontent.com/26142921/153892788-bd02cdc6-7ef6-4b24-9eb3-93fef64c5b6a.png)
+<img src="https://user-images.githubusercontent.com/26142921/153892788-bd02cdc6-7ef6-4b24-9eb3-93fef64c5b6a.png"/>
+
 
 </td>
 <td></td>
