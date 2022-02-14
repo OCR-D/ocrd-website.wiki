@@ -1,6 +1,8 @@
+# Title
+
 
 <p>Questions about transcriptions are usually answered with rules in level 2. Also a reference to GT-Guideline is given.</p>
-
+<p>Solutions to problems in transcription for GT are given below. These are generally usable, but in special cases (such as the creation of a very specific ground truth), individual solutions must be made when creating the transcription for GT. It is recommended that solutions always be consistent, uniform, and understandable.</p>
 <table>
   <tr>
     <th>Question</th>
@@ -10,10 +12,15 @@
   <tr>
     <td>Unterscheidung Macron/Tilde -> wichtig, oft ist im Originaltext kaum zu erkennen, was von beiden verwendet wurde<br/>
 <img src="https://user-images.githubusercontent.com/26142921/153892788-bd02cdc6-7ef6-4b24-9eb3-93fef64c5b6a.png"/>
-
-
 </td>
-<td></td>
+<td>
+Level 2: Es wird eine Zeichenkombination aus dem Graphem und in der Regel aus einer übergestellte Tilde gebildet. Wenn eine Unterscheidung nicht möglich ist sowie es sich in allen Fällen um ein Kürzungsstrich handelt, ist die <b>übergestellte Tilde</b> zu verwenden. Dazu wird der Unicode <tt>U+0303, COMBINING TILDE</tt> genutzt
+<br/><br/>
+Guidelines: 
+<ul><li>
+<a href="https://ocr-d.de/de/gt-guidelines/trans/trNasalstrich.html">allgemein Anmerkungen</a></li>
+<li><a href="https://ocr-d.de/en/gt-guidelines/trans/trNasalstrich.html">general Note</a></li></ul>
+</td>
 </tr>
 <tr>
 <td>
@@ -22,15 +29,20 @@
 <li>Sollen handschriftliche Eintragungen/ neuzeitliche Seitenangaben mit aufgenommen werden?</li>
 </ul>
 </td>
-</td>
-<td></td>
+<td>
+Bei Druckwerken werden handschriftliche Anmerkungen als <tt>GraphicRegion type="handwritten-annotation</tt> gekennzeichnet.
+<br/><br/>
+Guidelines: 
+<ul><li>
+<a href="https://ocr-d.de/de/gt-guidelines/trans/trHandschrift.html">allgemein Handschriftliche Anmerkungen</a></li>
+<li><a href="https://ocr-d.de/en/gt-guidelines/trans/trHandschrift.html">general handwritten annotation</a></li></ul></td>
 </tr>
 <tr>
 <td>Handschriftliche Textkorrekturen mit transkribieren?</td>
-<td></td>
+<td>Bei Druckwerken werden handschriftliche Textkorrketuren in der Regel nicht transkribiert.</td>
 </tr>
 <tr>
-<td>Zusammengesetzte Buchstaben im deutschen Text (w: i+v, k: l+r-rotunda) wie transkribieren</td>
+<td>Zusammengesetzte Buchstaben im deutschen Text (w: i+v, k: l+r-rotunda) wie transkribieren.</td>
 <td></td>
 </tr>
 <tr>
