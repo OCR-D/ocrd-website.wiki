@@ -71,7 +71,9 @@ Guidelines:
 </tr>
 <tr>
 <td>Wie ist mit Wörtern umzugehen, die durch Beschädigungen der Vorlage (Löcher, Risse) unvollständig sind, insbesondere, wenn das Wort dadurch gar nicht mehr identifizierbar ist?</td>
-<td></td>
+<td>
+Beschädigungen der Vorlage (Löcher, Risse...) sind nicht die Regel, sondern eine Ausnahme. Damit mit dem Trainingsmaterial (GT) stabile und robust neuronale Netze trainiert werden können, ist dieses geringe Vorkommen zu beachten.<br/>
+</td>
 </tr>
 <tr>
 <td>
