@@ -54,9 +54,9 @@ Eine Initiale ist ein Anfangsbuchstabe, der am Beginn eines Kapitels oder Abschn
 <b>Beispiel:</b><br/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Initialen.png"/><br/>
 Die Initiale sollte in der Regel immer Teil des ersten Wortes sein, (Anfangsbuchstabe). Die Transkription der Initiale ist ohne Spatium anzuschließen.<br/>
-Die Initiale ist mit einer spezifizierten TextRegion auszuzeichnen.
-<tt><TextRegion type="drop-capital"></tt><br/>
-In folgendem Beispiel handelt es sich nicht um eine Initiale.
+Die Initiale ist mit einer spezifizierten TextRegion auszuzeichnen.<br/>
+<tt>&lt;TextRegion type="drop-capital"&gt;</tt><br/><br/>
+Bei diesem Beispiel handelt es sich nicht um eine Initiale.<br/>
 <img src="https://user-images.githubusercontent.com/26142921/154097805-dfcead43-a1a3-44a0-a7be-6098e0a99da3.png"/>
 <br/><br/>
 Guidelines:
