@@ -48,7 +48,26 @@ Guidelines:
 </tr>
 <tr>
 <td>Initiale mit transkribieren? Wenn Initiale Teil des ersten Wortes ist, ohne Spatium anschließen aber dennoch Großbuchstabe?</td>
-<td></td>
+<td>
+Eine Initiale ist ein Anfangsbuchstabe, der am Beginn eines Kapitels oder Abschnitts steht. Dieser Buchstaben zeichnet sich durch seinen Schmuck, Verzierung oder durch seine vollständige andersartige Gestaltung gegenüber der verwendeten Schriftart aus.<br/>
+<br/>
+<b>Beispiel:</b><br/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Initialen.png"/><br/>
+Die Initiale sollte in der Regel immer Teil des ersten Wortes sein, (Anfangsbuchstabe). Die Transkription der Initiale ist ohne Spatium anzuschließen.<br/>
+Die Initiale ist mit einer spezifizierten TextRegion auszuzeichnen.
+<tt><TextRegion type="drop-capital"></tt><br/>
+In folgendem Beispiel handelt es sich nicht um eine Initiale.
+<img src="https://user-images.githubusercontent.com/26142921/154097805-dfcead43-a1a3-44a0-a7be-6098e0a99da3.png"/>
+<br/><br/>
+Guidelines:
+<ul>
+<li><a href="https://ocr-d.de/de/gt-guidelines/trans/lyInitiale.html">Initiale (drop-capital)</a>
+</li>
+<li>
+<a href="https://ocr-d.de/en/gt-guidelines/trans/lyInitiale.html">Initial (drop-capital)</a>
+</li>
+</ul>
+</td>
 </tr>
 <tr>
 <td>Wie ist mit Wörtern umzugehen, die durch Beschädigungen der Vorlage (Löcher, Risse) unvollständig sind, insbesondere, wenn das Wort dadurch gar nicht mehr identifizierbar ist?</td>
