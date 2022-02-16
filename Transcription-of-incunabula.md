@@ -44,7 +44,13 @@ Guidelines:
 </tr>
 <tr>
 <td>Transkription, wenn ein Zeichen in unterschiedlichen Bedeutungszusammenhängen verwendet wird (z.B. z)</td>
-<td></td>
+<td>Bei der Erstellung von GT wird weitestgehend von Bedeutungszusammenhängen unabhängig transkribiert. Jedoch kann davon abgewichen werden, wenn das Trainingsmaterial:
+<ul>
+<li>für einen sehr spezielle Nutzung,</li>
+<li>für eine sehr homogene Sammlung von Dokumenten/Vorlagen vorgesehen ist.</li>
+</ul>
+<p>Für die Nutzung solch eines GT sollten Metadaten darauf hinweisen, dass Zeichen in unterschiedlichen Zusammenhängen transkribiert wurden.</p>
+</td>
 </tr>
 <tr>
 <td>Initiale mit transkribieren? Wenn Initiale Teil des ersten Wortes ist, ohne Spatium anschließen aber dennoch Großbuchstabe?</td>
@@ -76,9 +82,9 @@ Beschädigungen der Vorlage (Löcher, Risse...) sind nicht die Regel, sondern ei
 Wenn Schäden transkribiert werden sollten diese wenn möglich als &lt;NoiseRegion&gt; ausgezeichnet werden.<br/><br/>
 Guidelines:
 <ul>
-<li><a href="https://ocr-d.de/de/gt-guidelines/trans/lyRauschen.html">Schäden, Schmutz, Verfärbungen, Rauschen</a>
-<li><a href="https://ocr-d.de/en/gt-guidelines/trans/lyRauschen.html">Damage, Dirt, Stains, Noise</a>
-
+<li><a href="https://ocr-d.de/de/gt-guidelines/trans/lyRauschen.html">Schäden, Schmutz, Verfärbungen, Rauschen</a></li>
+<li><a href="https://ocr-d.de/en/gt-guidelines/trans/lyRauschen.html">Damage, Dirt, Stains, Noise</a></li>
+</ul>
 </td>
 </tr>
 <tr>
