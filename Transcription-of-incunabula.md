@@ -73,6 +73,12 @@ Guidelines:
 <td>Wie ist mit Wörtern umzugehen, die durch Beschädigungen der Vorlage (Löcher, Risse) unvollständig sind, insbesondere, wenn das Wort dadurch gar nicht mehr identifizierbar ist?</td>
 <td>
 Beschädigungen der Vorlage (Löcher, Risse...) sind nicht die Regel, sondern eine Ausnahme. Damit mit dem Trainingsmaterial (GT) stabile und robust neuronale Netze trainiert werden können, ist dieses geringe Vorkommen zu beachten.<br/>
+Wenn Schäden transkribiert werden sollten diese wenn möglich als &lt;NoiseRegion&gt; ausgezeichnet werden.<br/><br/>
+Guidelines:
+<ul>
+<li><a href="https://ocr-d.de/de/gt-guidelines/trans/lyRauschen.html">Schäden, Schmutz, Verfärbungen, Rauschen</a>
+<li><a href="https://ocr-d.de/en/gt-guidelines/trans/lyRauschen.html">Damage, Dirt, Stains, Noise</a>
+
 </td>
 </tr>
 <tr>
