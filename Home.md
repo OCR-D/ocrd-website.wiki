@@ -12,7 +12,7 @@ so to inform your fellow OCR-D users.
 ## Official OCR-D links
 
 * [OCR-D Website](https://ocr-d.de)
-* [OCR-D Ground Truth Guidelines](https://ocr-d.de/gt)
+* [OCR-D Ground Truth Guidelines](https://ocr-d.de/en/gt-guidelines/trans)
 * [OCR-D gitter chat](https://gitter.im/OCR-D/Lobby)
 * [OCR-D GitHub organization](https://github.com/OCR-D)
 * [[OCR-D Support Call in preparation of phase 3 of OCR-D|OCR D Support Call]]
@@ -49,6 +49,7 @@ so to inform your fellow OCR-D users.
 * [[How to create searchable full-text data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]
 * [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 * [[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
+* [[Transcription of incunabula|Transcription-of-incunabula]]
 
 ## Discussions
 
