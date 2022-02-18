@@ -11,6 +11,8 @@ Postorten zulässig. Gebühr
 25 ₰
 ```
 Bei dem Zeichen handelt es sich um `U+20B0 GERMAN PENNY SIGN`.
+
 Wenn ein Leerzeichen(-raum) zwischen dem Symbol und dem Betrag vorhanden ist, ist dieses/r mit **einem** Leerzeichen zu transkribieren.
-Dieses Zeichen kann auch für Denar oder Denier stehen. (siehe [External Beispiele](https://lgg-leipzig.de/wp-content/uploads/2020/04/waehrungs-und-gewichtszeichen.pdf?page=2))
+
+Dieses Zeichen kann auch für Denar oder Denier stehen. (siehe [weitere Beispiele](https://lgg-leipzig.de/wp-content/uploads/2020/04/waehrungs-und-gewichtszeichen.pdf?page=2))
 
