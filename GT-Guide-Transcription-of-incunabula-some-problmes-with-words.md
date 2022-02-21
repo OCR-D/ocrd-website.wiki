@@ -15,7 +15,7 @@
 </tr>
 <tr>
 <td>
-<img scr="https://user-images.githubusercontent.com/26142921/153895695-0396f7ed-2c65-4aed-aef8-4f6b9d6efcc1.png"/>
+<img src="https://user-images.githubusercontent.com/26142921/153895695-0396f7ed-2c65-4aed-aef8-4f6b9d6efcc1.png"/>
 </td>
 <td>ↄ (U+2184)</td>
 </tr>
