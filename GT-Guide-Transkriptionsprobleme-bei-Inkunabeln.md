@@ -11,8 +11,8 @@ Es empfiehlt sich, die Transkription im Level zwei zu erstellen. Aus diesem Grun
 
 ### Guidelines: 
 
-* ![allgemein Anmerkungen](https://ocr-d.de/de/gt-guidelines/trans/trNasalstrich.html)
-* ![general Note](https://ocr-d.de/en/gt-guidelines/trans/trNasalstrich.html)
+* [allgemein Anmerkungen](https://ocr-d.de/de/gt-guidelines/trans/trNasalstrich.html)
+* [general Note](https://ocr-d.de/en/gt-guidelines/trans/trNasalstrich.html)
 
 
 
@@ -28,8 +28,8 @@ Bei Druckwerken werden handschriftliche Anmerkungen als `GraphicRegion type="han
 
 ### Guidelines: 
 
-* ![allgemein Handschriftliche Anmerkungen](https://ocr-d.de/de/gt-guidelines/trans/trHandschrift.html)
-* ![general handwritten annotation](https://ocr-d.de/en/gt-guidelines/trans/trHandschrift.html)
+* [allgemein Handschriftliche Anmerkungen](https://ocr-d.de/de/gt-guidelines/trans/trHandschrift.html)
+* [general handwritten annotation](https://ocr-d.de/en/gt-guidelines/trans/trHandschrift.html)
 
 
 
@@ -85,8 +85,8 @@ Bei diesem Beispiel handelt es sich nicht um eine Initiale.
 ![image](https://user-images.githubusercontent.com/26142921/154097805-dfcead43-a1a3-44a0-a7be-6098e0a99da3.png)
 
 ### Guidelines:
-* ![Initiale \(drop-capital\)](https://ocr-d.de/de/gt-guidelines/trans/lyInitiale.html)
-* ![Initial \(drop-capital\)](https://ocr-d.de/en/gt-guidelines/trans/lyInitiale.html)
+* [Initiale \(drop-capital\)](https://ocr-d.de/de/gt-guidelines/trans/lyInitiale.html)
+* [Initial \(drop-capital\)](https://ocr-d.de/en/gt-guidelines/trans/lyInitiale.html)
 
 
 
@@ -101,5 +101,5 @@ Beschädigungen der Vorlage (Löcher, Risse...) sind nicht die Regel, sondern ei
 Wenn Schäden transkribiert werden sollten diese wenn möglich als &lt;NoiseRegion&gt; ausgezeichnet werden.<br/><br/>
 
 ### Guidelines:
-* ![Schäden, Schmutz, Verfärbungen, Rauschen](https://ocr-d.de/de/gt-guidelines/trans/lyRauschen.html)
-* ![Damage, Dirt, Stains, Noise](https://ocr-d.de/en/gt-guidelines/trans/lyRauschen.html)
+* [Schäden, Schmutz, Verfärbungen, Rauschen](https://ocr-d.de/de/gt-guidelines/trans/lyRauschen.html)
+* [Damage, Dirt, Stains, Noise](https://ocr-d.de/en/gt-guidelines/trans/lyRauschen.html)
