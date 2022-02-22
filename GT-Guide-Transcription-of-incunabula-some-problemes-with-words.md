@@ -1,4 +1,4 @@
-# Transkriptionsprobleme bei Inkunabeln
+# Transkriptionsprobleme bei Inkunabeln (Wörter und Zeichen)
 |Beispiel   | Transkription (entspricht dem Level 2)   |
 |---|---|
 |![image](https://user-images.githubusercontent.com/26142921/153895672-7ac71814-2b2c-4706-9132-033fedda9d53.png)|nob̉|
