@@ -1,4 +1,4 @@
-## Transkriptionsprobleme bei Inkunabeln
+# Transkriptionsprobleme bei Inkunabeln
 |Beispiel   | Transkription (entspricht dem Level 2)   |
 |---|---|
 |![image](https://user-images.githubusercontent.com/26142921/153895672-7ac71814-2b2c-4706-9132-033fedda9d53.png)|nob̉|
@@ -44,13 +44,13 @@
 |![image](https://user-images.githubusercontent.com/26142921/153900604-4414eb49-ec46-439e-a1a6-f168cb3a7572.png)|tetua-|
 |![image](https://user-images.githubusercontent.com/26142921/153900631-198d6841-5d95-424b-baaf-ba6099b1d80c.png)|iude- |
 
-### Hinweise
-#### externe Hilfen
+## Hinweise
+### externe Hilfen
 * [Musteralphabete](https://www.adfontes.uzh.ch/ressourcen/schriften-lesen/musteralphabete)
 * [cappelli-online](https://www.adfontes.uzh.ch/ressourcen/abkuerzungen/cappelli-online)
 * [Gesamtkatalog der Wiegendrucke](https://staatsbibliothek-berlin.de/die-staatsbibliothek/abteilungen/handschriften/inkunabeln-wiegendrucke)
 
-#### Guideline:
+### Guideline:
 * [Alphabete, Kürzungs- und Sonderzeichen](https://ocr-d.de/de/gt-guidelines/trans/trFremdsprache.html)
 * [Alphabets, Abbreviations and Special Characters](https://ocr-d.de/en/gt-guidelines/trans/trFremdsprache.html)
 * [Silbentrennung](https://ocr-d.de/de/gt-guidelines/trans/trSilbentrennung.html)
