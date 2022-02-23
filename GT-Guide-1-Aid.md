@@ -1,11 +1,12 @@
 # Wie kann ich meine GT-Anfrage an OCR-D am besten schreiben
 
-## Benennung der Page:
+## Technische und praktische Hinweise 
+### Benennung der Page:
 GT-Guide [Kurztitel]
 
 Die Anfrage sollte immer mit **GT-Guide** beginnen, danach folgt ein Kurztitel aus ein oder mehreren prägnanten Wörtern, die das Problem beschreiben.
 
-## Gliederung der Anfrage:
+### Gliederung der Anfrage:
 ```
 # Kurztitel der Anfrage
 ## Vollständige Frage
@@ -27,7 +28,7 @@ Beschreibungstext etc.
 
 ```
 
-## Verwendetes Markup:
+### Verwendetes Markup:
 
 Es ist das Markdown-Format zu verwenden. 
 
