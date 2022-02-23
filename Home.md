@@ -96,6 +96,7 @@ so to inform your fellow OCR-D users.
 ## Section on Ground Truth
 
 ### Questions and answers about special problems
+* [[How to write a question on Ground Truth (Guideline)|GT-Guide-1-Aid]]
 * [[GT Guide Currency symbol|GT Guide Währungssymbol]]
 * [[GT Guide Transcription of incunabula|GT Guide Transkriptionsprobleme bei Inkunabeln]]
 * [[GT Guide Transcription of incunabula some problemes with words|GT Guide Transcription of incunabula some problemes with words]]
