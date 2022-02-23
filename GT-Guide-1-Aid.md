@@ -10,18 +10,18 @@ Die Anfrage sollte immer mit **GT-Guide** beginnen, danach folgt ein Kurztitel a
 # Kurztitel der Anfrage
 ## Vollständige Frage
 
-Es kann nun eine ausführlichere Beschreibung des Problems, Angaben zur Vorlagen... folgen. 
+Es kann nun eine ausführlichere Beschreibung des Problems und Angaben zur Vorlage... folgen. 
 Abbildungen können ebenfalls beigelegt werden. Diese können per Drag-and-Drop oder per Link in die Frage eingefügt werden.
 Ebenfalls können auch Tabellen eingefügt werden. Bitte nutzen Sie dazu die Markdown-Syntax.
 ```
 Es können **auch** mehrere Fragen gestellt werden. Diese sollten aber gegliedert werden.
 
 ```
-# erste Frage (Kurztitel)
+# Erste Frage (Kurztitel)
 ## Vollständige Frage
 Beschreibungstext etc.
 
-# zweite Frage (Kurztitel)
+# Zweite Frage (Kurztitel)
 ## Vollständige Frage
 Beschreibungstext etc.
 
