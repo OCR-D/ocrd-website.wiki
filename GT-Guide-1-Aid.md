@@ -2,7 +2,7 @@
 
 ## Technische und praktische Hinweise 
 ### Benennung der Wiki-Page:
-GT-Guide [Kurztitel]
+GT-Guide `[Kurztitel]`
 
 Die Anfrage sollte immer mit **GT-Guide** beginnen, danach folgt ein Kurztitel aus ein oder mehreren prägnanten Wörtern, die das Problem beschreiben.
 
