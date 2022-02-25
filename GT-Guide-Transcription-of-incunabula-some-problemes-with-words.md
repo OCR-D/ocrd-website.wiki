@@ -14,7 +14,7 @@
 |![image](https://user-images.githubusercontent.com/26142921/153895960-f57d65ef-6c61-49df-9d54-0b255d622076.png)|Jnſignis|
 |![image](https://user-images.githubusercontent.com/26142921/153895989-dc4b26be-ea4e-4ea0-8def-34a1522354ec.png)|dicabilʼ (l + U+U2BC)|
 |![image](https://user-images.githubusercontent.com/26142921/153896020-fbd46b41-8960-4d4f-97dc-dc4e540124fd.png)|ꝑ (U+A751)|
-||ꝓ (U+A753) |
+|![image](https://user-images.githubusercontent.com/26142921/155739020-412b5a98-f6e3-4872-b278-913ea282fb73.png)|ꝓ (U+A753) |
 |![image](https://user-images.githubusercontent.com/26142921/153897349-751f61b4-0126-4bbf-8c00-2b32b20742e5.png)|pͥncipale (p + U+0365)|
 |![image](https://user-images.githubusercontent.com/26142921/153897375-b55575c4-83c6-4f30-9ab9-0a1bd3360cd2.png)|pp|
 |![image](https://user-images.githubusercontent.com/26142921/153897411-4686c14a-3b5e-421a-b7f8-142db0a6817c.png)|ꝙ|
