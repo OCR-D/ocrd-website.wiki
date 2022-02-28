@@ -12,7 +12,7 @@ so to inform your fellow OCR-D users.
 ## Official OCR-D links
 
 * [OCR-D Website](https://ocr-d.de)
-* [OCR-D Ground Truth Guidelines](https://ocr-d.de/gt)
+* [OCR-D Ground Truth Guidelines](https://ocr-d.de/en/gt-guidelines/trans)
 * [OCR-D gitter chat](https://gitter.im/OCR-D/Lobby)
 * [OCR-D GitHub organization](https://github.com/OCR-D)
 * [[OCR-D Support Call in preparation of phase 3 of OCR-D|OCR D Support Call]]
@@ -50,12 +50,13 @@ so to inform your fellow OCR-D users.
 * [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 * [[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
 
+
 ## Discussions
 
 * [[Open Tech Call - APIs - 2020-08-06|2020-08-06]]
 * [[Open Tech Call - API / Workflows - 2020-08-20|2020-08-20]]
 
-## Expert section on OCR-D-workflows
+## Section on OCR-D-workflows
 
 ### Particular workflow steps
 
@@ -91,3 +92,11 @@ so to inform your fellow OCR-D users.
 * [How to recognize text from images (Tesseract training with OCR-D)](https://www.youtube.com/watch?v=l-rCdHjCq1A)
 * [How to recognize text from images (Tesseract training with OCR-D) - Part 2](https://www.youtube.com/watch?v=RPflvqqhdXs)
 * [How to recognize text from images (Tesseract training with OCR-D) - Part 3](https://www.youtube.com/watch?v=l-rCdHjCq1A)
+
+## Section on Ground Truth
+
+### Questions and answers about special problems
+* [[How to write a question on Ground Truth (Guideline)|GT-Guide-1-Aid]]
+* [[GT Guide Currency symbol|GT Guide Währungssymbol]]
+* [[GT Guide Transcription of incunabula|GT Guide Transkriptionsprobleme bei Inkunabeln]]
+* [[GT Guide Transcription of incunabula some problemes with words|GT Guide Transcription of incunabula some problemes with words]]

@@ -79,11 +79,10 @@ done
 ```
 (You cannot match the non-existing image subdirectory as fileGrp in this convention directly, and breaking it up allows a basic form of string transformation.)
 
-## Adding data created by LAREX annotation
+## Adding flat directory hierarchies
 
-[LAREX](https://github.com/OCR4all/LAREX) to date only supports a flat directory structure (called "bookpath"), with image file along PAGE-XML file of the same basename.
+In the common case where images and annotations reside in per-document directories with image files along PAGE-XML files of the same basename (as in the old [LAREX](https://github.com/OCR4all/LAREX) bookpath convention, or in various GT collections), the following would import such books into (OCR-D conforming) METS, while **not** copying files into new (OCR-D conforming) paths:
 
-The following would import such books into (OCR-D conforming) METS while **not** copying files into new (OCR-D conforming) paths:
 ```sh
 # in the bookpath/library directory:
 for book in */; do
