@@ -100,3 +100,4 @@ so to inform your fellow OCR-D users.
 * [[GT Guide Currency symbol|GT Guide Währungssymbol]]
 * [[GT Guide Transcription of incunabula|GT Guide Transkriptionsprobleme bei Inkunabeln]]
 * [[GT Guide Transcription of incunabula some problemes with words|GT Guide Transcription of incunabula some problemes with words]]
+* [[GT Guide Use special fonts|GT-Guide-Use-special-fonts]]
