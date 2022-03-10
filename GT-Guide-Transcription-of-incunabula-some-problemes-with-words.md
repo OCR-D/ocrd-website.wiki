@@ -23,7 +23,7 @@
 |![image](https://user-images.githubusercontent.com/26142921/153897531-91c10821-1f0e-4dc4-af08-0168c9320d61.png)|q̃eſcit|
 |![image](https://user-images.githubusercontent.com/26142921/153897551-e1fffe8c-f04d-4bfe-a190-22e3e343d983.png)|q̊|
 |![image](https://user-images.githubusercontent.com/26142921/153897587-afdebcf2-6703-44db-8c82-d0c348b8f0f7.png)|quoꝛundã|
-|![image](https://user-images.githubusercontent.com/26142921/153897647-54a625db-12e7-45c0-8217-f45aac487843.png)|.4ꝛ. (*Hinweis:* Beim zweiten Zeichen kann es sich in im Text-Zusammenhang um die Ziffer Zwei handeln, die verwendete Type ist ein rundes R.) |
+|![image](https://user-images.githubusercontent.com/26142921/153897647-54a625db-12e7-45c0-8217-f45aac487843.png)|.4ꝛ. (*Hinweis:* Beim zweiten Zeichen kann es sich im Text-Zusammenhang um die Ziffer Zwei handeln, die verwendete Type ist ein rundes R.) |
 |![image](https://user-images.githubusercontent.com/26142921/153897726-e6f4c4d7-cdf2-464b-9adf-49f6d53769b3.png)|ßmōe|
 |![image](https://user-images.githubusercontent.com/26142921/153897759-f1b6c0a6-eb5f-44c3-b7cd-69ca2b6461a4.png)|ßm|
 |![image](https://user-images.githubusercontent.com/26142921/153897781-0c2e6ac8-077f-4b84-b530-90306cc8921f.png)|doct̕nalis|
