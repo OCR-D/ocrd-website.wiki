@@ -23,12 +23,12 @@
 |![image](https://user-images.githubusercontent.com/26142921/153897531-91c10821-1f0e-4dc4-af08-0168c9320d61.png)|q̃eſcit|
 |![image](https://user-images.githubusercontent.com/26142921/153897551-e1fffe8c-f04d-4bfe-a190-22e3e343d983.png)|q̊|
 |![image](https://user-images.githubusercontent.com/26142921/153897587-afdebcf2-6703-44db-8c82-d0c348b8f0f7.png)|quoꝛundã|
-|![image](https://user-images.githubusercontent.com/26142921/153897647-54a625db-12e7-45c0-8217-f45aac487843.png)|.42. (*Hinweis:* Beim zweiten Zeichen kann es sich in diesem Zusammenhang um die Ziffer Zwei handeln, die verwendete Type ist ein rundes R im Zusammenhang mit der Ziffer Vier kann es sich nun um die Zahl 42. Aus diesem Grund kann in der Transkription die Ziffer Zwei verwendet werden. Aber dieser Zusammenhang ist zu prüfen.) |
+|![image](https://user-images.githubusercontent.com/26142921/153897647-54a625db-12e7-45c0-8217-f45aac487843.png)|.4ꝛ. (*Hinweis:* Beim zweiten Zeichen kann es sich im Text-Zusammenhang um die Ziffer Zwei handeln, die verwendete Type ist ein rundes R.) |
 |![image](https://user-images.githubusercontent.com/26142921/153897726-e6f4c4d7-cdf2-464b-9adf-49f6d53769b3.png)|ßmōe|
 |![image](https://user-images.githubusercontent.com/26142921/153897759-f1b6c0a6-eb5f-44c3-b7cd-69ca2b6461a4.png)|ßm|
 |![image](https://user-images.githubusercontent.com/26142921/153897781-0c2e6ac8-077f-4b84-b530-90306cc8921f.png)|doct̕nalis|
-|![image](https://user-images.githubusercontent.com/26142921/153897801-862afad5-d541-4548-9a12-010d243a2147.png)|Lõminabat᷑|
-|![image](https://user-images.githubusercontent.com/26142921/153900227-85be8623-0f34-4d0f-8e35-a10930ec2d1a.png)|Knartū|
+|![image](https://user-images.githubusercontent.com/26142921/153897801-862afad5-d541-4548-9a12-010d243a2147.png)|Cõminabat᷑|
+|![image](https://user-images.githubusercontent.com/26142921/153900227-85be8623-0f34-4d0f-8e35-a10930ec2d1a.png)|Qnartū|
 |![image](https://user-images.githubusercontent.com/26142921/153900253-aba51e55-2b57-46da-8a34-e52bfbd77516.png)|v̉bi (v + U+0309)|
 |![image](https://user-images.githubusercontent.com/26142921/153900272-b5858a7f-53e7-4243-9ac0-514e089a7ac6.png)|wlgo|
 |![image](https://user-images.githubusercontent.com/26142921/153900338-d69d80d6-66ae-4005-b127-cf26e93ac404.png)|ſcz|
@@ -37,11 +37,11 @@
 ![image](https://user-images.githubusercontent.com/26142921/153900405-180964b8-ee4d-4942-acf3-f3fef482dcd8.png)|ſzm|
 ![image](https://user-images.githubusercontent.com/26142921/153900443-5ed4c7a3-bc70-4438-abe0-e4f309585256.png)|vnicuiq; (Hinweis im Level 3: vnicui|
 |![image](https://user-images.githubusercontent.com/26142921/153900475-d29a5dd2-b5b1-4899-95db-a168768441e2.png)|⁊|
-|![image](https://user-images.githubusercontent.com/26142921/153900495-0bf5e477-47c2-42bd-bbbf-ac75cd2d7c63.png)|cinita|
-|![image](https://user-images.githubusercontent.com/26142921/153900519-419bc5d2-5894-44eb-85b4-1e93a54dae85.png)|paſſıonũ dni ih̓u rp̃i nr̃i|
+|![image](https://user-images.githubusercontent.com/26142921/153900495-0bf5e477-47c2-42bd-bbbf-ac75cd2d7c63.png)|ciuitat|
+|![image](https://user-images.githubusercontent.com/26142921/153900519-419bc5d2-5894-44eb-85b4-1e93a54dae85.png)|paſſıonũ dni ih̓u xp̃i nr̃i|
 |![image](https://user-images.githubusercontent.com/26142921/153900555-6738ca99-7f54-4f30-9922-631f660e9127.png)|duaꝝ|
 |![image](https://user-images.githubusercontent.com/26142921/153900586-c6c8ab27-57d9-4308-b6af-79b084908f18.png)|dilıgentıꝰ|
-|![image](https://user-images.githubusercontent.com/26142921/153900604-4414eb49-ec46-439e-a1a6-f168cb3a7572.png)|tetua-|
+|![image](https://user-images.githubusercontent.com/26142921/153900604-4414eb49-ec46-439e-a1a6-f168cb3a7572.png)|textua-|
 |![image](https://user-images.githubusercontent.com/26142921/153900631-198d6841-5d95-424b-baaf-ba6099b1d80c.png)|iude- |
 
 ## Hinweise

@@ -20,7 +20,7 @@ Es empfiehlt sich, die Transkription im Level zwei zu erstellen. Aus diesem Grun
 Sollen handschriftliche Eintragungen/ neuzeitliche Seitenangaben mit aufgenommen werden?
 
 ### Lösung:
-Bei Druckwerken werden handschriftliche Anmerkungen als `GraphicRegion type="handwritten-annotation` gekennzeichnet.
+Bei Druckwerken werden handschriftliche Anmerkungen als `GraphicRegion type="handwritten-annotation"` gekennzeichnet.
 
 ### Guidelines: 
 * [allgemein Handschriftliche Anmerkungen](https://ocr-d.de/de/gt-guidelines/trans/trHandschrift.html)
@@ -64,15 +64,15 @@ Eine Initiale ist ein Anfangsbuchstabe, der am Beginn eines Kapitels oder Abschn
 Die Initiale sollte in der Regel immer Teil des ersten Wortes sein, (Anfangsbuchstabe). Die Transkription der Initiale ist ohne Spatium anzuschließen.
 
 Die Initiale ist mit einer spezifizierten TextRegion auszuzeichnen.<br/>
-`<TextRegion type="drop-capita>`
+`<TextRegion type="drop-capital">`
 
 Bei diesem Beispiel handelt es sich nicht um eine Initiale.
 
 ![image](https://user-images.githubusercontent.com/26142921/154097805-dfcead43-a1a3-44a0-a7be-6098e0a99da3.png)
 
 ### Guidelines:
-* [Initiale \(drop-capital\)](https://ocr-d.de/de/gt-guidelines/trans/lyInitiale.html)
-* [Initial \(drop-capital\)](https://ocr-d.de/en/gt-guidelines/trans/lyInitiale.html)
+* de [Initiale \(drop-capital\)](https://ocr-d.de/de/gt-guidelines/trans/lyInitiale.html)
+* en [Initials \(drop-capital\)](https://ocr-d.de/en/gt-guidelines/trans/lyInitiale.html)
 
 
 

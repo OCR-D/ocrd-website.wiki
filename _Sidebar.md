@@ -95,3 +95,13 @@ Particular workflow steps<br>
 </ul>
 </details>
 
+<details>
+<summary>Section on Ground Truth</summary>
+<br>
+<ul>
+<li>[[How to write a question on Ground Truth (Guideline)|GT-Guide-1-Aid]]</li>
+<li>[[GT Guide Currency symbol|GT-Guide-Währungssymbol]]</li>
+<li>[[GT Guide Transcription of incunabula|GT-Guide-Transkriptionsprobleme-bei-Inkunabeln]]</li>
+<li>[[GT Guide Transcription of incunabula some problemes with words|GT-Guide-Transcription-of-incunabula-some-problemes-with-words]]</li>
+</ul>
+</details>
