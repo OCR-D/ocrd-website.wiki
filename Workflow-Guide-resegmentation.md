@@ -32,7 +32,7 @@ step has already annotated derived images (`AlternativeImage` references) on the
     </tr>
 	<tr data-processor="ocrd-segment-project">
       <td>ocrd-segment-project</td>
-      <td>`<code>-P level-of-operation line</code></td>
+      <td><code>-P level-of-operation line</code></td>
       <td></td>
       <td><code>ocrd-segment-project -I OCR-D-SEG-LINE -O OCR-D-RESEG -P level-of-operation line</code></td>
     </tr>
