@@ -24,7 +24,7 @@ So to test _browse-ocrd_ on windows you can put the GTK application into a Docke
 FROM python:3.7
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libcairo2-dev libgtk-3-bin libgtk-3-dev libglib2.0-dev libgtksourceview-3.0-dev libgirepository1.0-dev pkg-config cmake \
+    && apt-get install -y --no-install-recommends libcairo2-dev libgtk-3-bin libgtk-3-dev libglib2.0-dev libgtksourceview-3.0-dev libgirepository1.0-dev gir1.2-webkit2-4.0 pkg-config cmake \
     && pip3 install -U setuptools --use-feature=2020-resolver \
     && pip3 install browse-ocrd --use-feature=2020-resolver
 
