@@ -8,6 +8,6 @@ Für die genannten Werkzeuge werden vorgefertigte Keyboard angeboten. Diese Keyb
 Voraussetzung für den vollen Funktionsumfang ist die Installation eines Fonts auf Ihrem Computer, der sowohl Unicode als auch die in der privatUseArea (PUA) definierten Codierungen der MUFI-Initiative unterstützt.
 Es empfiehlt sich, den Junicode oder Junicode 2 Font zu installieren.
 
-Beachten Sie zurzeit wird in Transkribus der Junicode oder Junicode 2 Font noch nicht unterstützt. Aus diesem Grund kann es vorkommen, dass die **PUA-Keyboard** in Transkribus nicht voll funktionsfähig sind.
+Beachten Sie zurzeit wird in Transkribus der Junicode oder Junicode 2 Font noch nicht unterstützt. Aus diesem Grund kann es vorkommen, dass die **PUA-Keyboards** in Transkribus nicht voll funktionsfähig sind.
 
 [Bereitstellung von Keyboards für Alethei oder Transkribus](https://tboenig.github.io/keyboardGT/overview.html) 
