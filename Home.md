@@ -60,6 +60,8 @@ so to inform your fellow OCR-D users.
 
 ### Particular workflow steps
 
+The following wiki pages are used to build the OCR-D website.
+
 * [[Workflow Guide: preprocessing|Workflow-Guide-preprocessing]]
 * [[Workflow Guide: binarization|Workflow-Guide-binarization]]
 * [[Workflow Guide: cropping|Workflow-Guide-cropping]]
