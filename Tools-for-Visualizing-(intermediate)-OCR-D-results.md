@@ -56,7 +56,7 @@ alias jpageviewer='java -jar ~/path/to/JPageViewer\ 1.4\ \(Linux\,\ 64\ bit\)/JP
 * Bugs related to zooming (which breaks tooltips)
 * Sometimes does not open the document if PAGE is not sufficient (although valid) – without error message indicating cause
 * Does not show AlternativeImage content
-* Does not rotate image according to annotated skew
+* Does not rotate image according to annotated skew in the Page-XML file
 * Fixed colour scheme
 * No METS or directory navigation (pages have to be opened individually)
 
@@ -90,10 +90,10 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 
 ### Drawbacks
 
-* Does not show AlternativeImage content
-* Does not rotate image according to annotated skew
+* ~~Does not show AlternativeImage content~~
+* ~~Does not rotate image according to annotated skew~~
 * Fixed colour scheme
-* No METS navigation
+* No OCR-D METS navigation, but Aletheia uses its own METS format
 
 ## [Transkribus](https://readcoop.eu/transkribus)
 
