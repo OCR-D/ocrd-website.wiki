@@ -108,14 +108,15 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 
 ### Advantages
 
-* Supports editing polygons
+* Supports editing polygons, Tables and structural Metadata-Annotations
 
 ### Drawbacks
 
 * Not Free Software, recognition backend and trained models are proprietary
 * [Commercial software](https://readcoop.eu/transkribus/credits/)
 * Does not support recent PAGE versions
-* Producees invalid PAGE-XML because of extensions in the same namespace
+* Produces invalid PAGE-XML because of extensions in the same namespace
+* Enhanced name matching for images and corresponding OCR-Files
 
 ## [Transkribus SWT-Client](<https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui>)
 
@@ -127,14 +128,17 @@ Requires local build. For detailed instructions, please see the [project's READM
 
 ### Advantages
 
-* Supports editing polygons
-* No Registration required
-* Imports recent ALTO 3.0+ with `ComponentBlock` elements
-* Imports recent PAGE 2019 with `pc:` namespace removed
+* Supports editing polygons, Tables and structural Metadata-Annotations
+* No Registration required, only local working mode
+* Platforms: Win, Linux, Mac with recent OpenJDK included (Win64)
+* Imports recent ALTO 3.0+ with `ComponentBlock` elements from Tesseract-OCR 4.x+
+* Imports recent PAGE 2019
+* Enhanced name matching for images and corresponding OCR-Files
 
 ### Drawbacks
 
 * Only supports export to the older PAGE-XML 2013 format
+* only region-line-word hierarchy, no glyphs or super regions possible
 
 ## [LAREX](https://github.com/OCR4all/LAREX)
 
