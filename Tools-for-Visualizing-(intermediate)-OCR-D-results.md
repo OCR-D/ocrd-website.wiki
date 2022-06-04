@@ -115,7 +115,8 @@ See also the [feature comparison](https://www.primaresearch.org/tools/Aletheia/E
 * Not Free Software, recognition backend and trained models are proprietary
 * [Commercial software](https://readcoop.eu/transkribus/credits/)
 * Does not support recent PAGE versions
-* Produces invalid PAGE-XML because of extensions in the same namespace
+* Produces invalid PAGE-XML because of extensions in the same namespace  
+  (which can be repaired via [transkribus-to-prima](https://github.com/kba/transkribus-to-prima), though)
 * Enhanced name matching for images and corresponding OCR-Files
 
 ## [Transkribus SWT-Client](<https://github.com/ulb-sachsen-anhalt/TranskribusSwtGui>)
@@ -137,7 +138,8 @@ Requires local build. For detailed instructions, please see the [project's READM
 
 ### Drawbacks
 
-* Only supports export to the older PAGE-XML 2013 format
+* Only supports export to the older PAGE-XML 2013 format with extensions in the same namespace  
+  (which can be repaired via [transkribus-to-prima](https://github.com/kba/transkribus-to-prima), though)
 * only region-line-word hierarchy, no glyphs or super regions possible
 
 ## [LAREX](https://github.com/OCR4all/LAREX)
