@@ -28,7 +28,10 @@ Debian 11 (Bullseye) and newer versions provide Python 3.8 which currently does 
 
 [Ubuntu 18.04 LTS (Bionic Beaver)](https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_18.04_LTS_(Bionic_Beaver)) is the officially supported Linux distribution for OCR-D. The installation therefore does not require any special preconditions.
 
-Ubuntu 20.04 LTS (Focal Fossa) and newer versions provide Python 3.8 which currently does not work with all parts of OCR-D. With an additional installation of Python 3.7, all parts of OCR-D work.
+[Ubuntu 20.04 LTS (Focal Fossa)](https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_20.04_LTS_(Focal_Fossa)) provides Python 3.8,
+[Ubuntu 22.04 (Jammy Jellyfish)](https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_22.04_LTS_(Jammy_Jellyfish)) comes with Python 3.10.
+Both Python versions currently do not work with all parts of OCR-D.
+With an additional installation of Python 3.7, all parts of OCR-D work.
 
 ## Running OCR-D tools on Debian or Ubuntu
 
