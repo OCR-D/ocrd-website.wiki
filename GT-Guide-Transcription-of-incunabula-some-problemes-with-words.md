@@ -35,7 +35,7 @@
 ![image](https://user-images.githubusercontent.com/26142921/153900357-4476f4fb-b106-4f42-b85d-c63f910c0e6e.png)|ſalomonez|
 ![image](https://user-images.githubusercontent.com/26142921/153900380-ba0d8903-b350-4280-8b9a-e6058a697a33.png)|ti.z.|
 ![image](https://user-images.githubusercontent.com/26142921/153900405-180964b8-ee4d-4942-acf3-f3fef482dcd8.png)|ſzm|
-![image](https://user-images.githubusercontent.com/26142921/153900443-5ed4c7a3-bc70-4438-abe0-e4f309585256.png)|vnicuiq; (Hinweis im Level 3: vnicui|
+![image](https://user-images.githubusercontent.com/26142921/153900443-5ed4c7a3-bc70-4438-abe0-e4f309585256.png)|vnicuiq; (Hinweis im Level 3: vnicui)|
 |![image](https://user-images.githubusercontent.com/26142921/153900475-d29a5dd2-b5b1-4899-95db-a168768441e2.png)|⁊|
 |![image](https://user-images.githubusercontent.com/26142921/153900495-0bf5e477-47c2-42bd-bbbf-ac75cd2d7c63.png)|ciuitat|
 |![image](https://user-images.githubusercontent.com/26142921/153900519-419bc5d2-5894-44eb-85b4-1e93a54dae85.png)|paſſıonũ dni ih̓u xp̃i nr̃i|
