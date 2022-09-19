@@ -1,4 +1,3 @@
-
 # Adding files to workspaces in bulk
 
 
@@ -30,6 +29,22 @@ In this case:
 `--mimetype`, if not provided, is mapped from the file extension.
 
 `--ignore` will disable the check for existing files with the same `@ID` and is a huge performance boost.
+
+## Reading from STDIN
+
+If the `FILE_GLOB` is a single dash `-`, the file path list is read from STDIN, so you can pass in data about the files to be added in a simple space-separated list of values:
+
+```sh
+{ echo PHYS_0001 BIN FILE_0001_BIN.IMG-wolf BIN/FILE_0001_BIN.IMG-wolf.png; \
+  echo PHYS_0001 BIN FILE_0001_BIN BIN/FILE_0001_BIN.xml; \
+  echo PHYS_0002 BIN FILE_0002_BIN.IMG-wolf BIN/FILE_0002_BIN.IMG-wolf.png; \
+  echo PHYS_0002 BIN FILE_0002_BIN BIN/FILE_0002_BIN.xml; \
+} | ocrd workspace bulk-add -r '(?P<pageid>.*) (?P<filegrp>.*) (?P<fileid>.*) (?P<url>.*)' \
+-G '{{ filegrp }}' -g '{{ pageid }}' -i '{{ fileid }}' -S '{{ url }}' -
+```
+
+This allows users to prepare the data to be added semi-manually as a CSV file, which works particularly well for cases where the naming convention of the files to be added is not consistent or informative enough for relying just on the filenames for pattern matching.
+
 
 ## Adding legacy OCR-D GT data in bulk
 
@@ -110,4 +125,3 @@ ocrd workspace bulk-add \
 popd
 done
 ```
-
