@@ -45,12 +45,6 @@ The input images have to be binarized for this module to work.
       <td>Fast, also performs a decent orientation correction</td>
       <td><code>ocrd-tesserocr-deskew -I OCR-D-DENOISE -O OCR-D-DESKEW-PAGE -P operation_level page</code></td>
     </tr>
-    <tr data-processor="ocrd-anybaseocr-deskew">
-      <td>ocrd-anybaseocr-deskew</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td><code>ocrd-anybaseocr-deskew -I OCR-D-DENOISE -O OCR-D-DESKEW-PAGE</code></td>
-    </tr>
   </tbody>
 </table>
 
