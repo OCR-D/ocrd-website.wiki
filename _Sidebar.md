@@ -27,6 +27,8 @@ Welcome to the OCR-D wiki, a companion to [the OCR-D website](https://ocr-d.de).
 <li>[[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]</li>
 <li>[[How to create searchable fulltext data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]</li>
 <li>[[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
+<li>[[OCR-D Code Review Guidelines|OCR-D-Code-Review-Guidelines]]
+<li>[[OCR-D Recommendations for Using CI in Your Repository|OCR-D-Recommendations-for-Using-CI-in-Your-Repository]]
 </ul>
 </details>
 
