@@ -50,6 +50,7 @@ so to inform your fellow OCR-D users.
 * [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 * [[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
 * [[OCR-D Code Review Guidelines|OCR-D-Code-Review-Guidelines]]
+* [[OCR-D Recommendations for Using CI in Your Repository|OCR-D-Recommendations-for-Using-CI-in-Your-Repository]]
 
 
 ## Discussions
