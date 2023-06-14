@@ -49,6 +49,7 @@ so to inform your fellow OCR-D users.
 * [[How to create searchable full-text data for DFG Viewer|How-to-create-searchable-Fulltext-Data-for-DFG-Viewer]]
 * [[How to create ALTO for DFG Viewer|How-to-create-ALTO-for-DFG-Viewer]]
 * [[Setup native CUDA Toolkit for Qurator tools on Ubuntu 18.04|Setup-native-CUDA-Toolkit-for-Qurator-tools-on-Ubuntu-18.04]]
+* [[OCR-D Code Review Guidelines|OCR-D-Code-Review-Guidelines]]
 
 
 ## Discussions
