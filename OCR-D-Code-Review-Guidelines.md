@@ -1,7 +1,7 @@
 # Code Review Guidelines in OCR-D
 
 The OCR-D coordination project (CP) is responsible for ensuring an optimal level of code quality during the third phase of the OCR-D project.
-To achieve this, the CP has created a development workflow in GitHub the implemenation projects (IP) should stick to.
+To achieve this, the CP has created a development workflow in GitHub the implementation projects (IP) should stick to.
 
 The main part of this development workflow are GitHub's pull requests (PR).
 IPs create pull requests and assign one or more of the CP's developers as reviewers.
