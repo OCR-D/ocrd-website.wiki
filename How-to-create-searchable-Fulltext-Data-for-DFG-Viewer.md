@@ -203,8 +203,8 @@ def clear_alto(file_path, n_file, new_height):
     # add element "Space"
     lines = xml_root.findall('.//alto:TextLine', XMLNS_POST)
     for line in lines:
-        indicies = len(line) - 2
-        i = indicies
+        indices = len(line) - 2
+        i = indices
         while i >= 0:
             line[i].addnext(ET.XML('<SP />'))
             i = i - 1
