@@ -103,5 +103,5 @@ The following wiki pages are used to build the OCR-D website.
 * [[How to write a question on Ground Truth (Guideline)|GT-Guide-1-Aid]]
 * [[GT Guide Currency symbol|GT Guide Währungssymbol]]
 * [[GT Guide Transcription of incunabula|GT Guide Transkriptionsprobleme bei Inkunabeln]]
-* [[GT Guide Transcription of incunabula some problems with words|GT Guide Transcription of incunabula some problemes with words]]
+* [[GT Guide Transcription of incunabula some problems with words|GT Guide Transcription of incunabula some problems with words]]
 * [[GT Guide Use special fonts|GT-Guide-Use-special-fonts]]
