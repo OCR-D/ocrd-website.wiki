@@ -18,11 +18,11 @@ A single command is needed:
 
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 
-Homebrew installs python3.8 or newer by default, but the different versions of Tensorflow which are used by the OCR-D processors are only available for python3.6 and python3.7. Therefore python3.7 must be installed explicitly:
+Homebrew installs python3.12 or newer by default, but the different versions of Tensorflow which are used by the OCR-D processors are only available for python3.8. Therefore python3.8 must be installed explicitly:
 
-    brew install "python@3.7"
+    brew install "python@3.8"
 
-If python3.8 was already installed before, a symbolic link `/usr/local/bin/python3.7` must be added manually after the installation of python3.7.
+If python3.12 was already installed before, a symbolic link `/usr/local/bin/python3.8` must be added manually after the installation of python3.8.
 
 In addition several other packages must be installed with Homebrew (tbd, list incomplete).
 
@@ -46,9 +46,9 @@ on a native Linux distribution. Start with these commands from the shell:
 
     cd $HOME/src/github/OCR-D/ocrd_all
 
-    # Use Python 3.7 to create a virtual environment.
+    # Use Python 3.8 to create a virtual environment.
     # Activate that environment before running make.
-    python3.7 -m venv $HOME/src/github/OCR-D/ocrd_all/venv
+    python3.8 -m venv $HOME/src/github/OCR-D/ocrd_all/venv
     source $HOME/src/github/OCR-D/ocrd_all/venv/bin/activate
 
     # Build the OCR-D tools. This takes some time.
