@@ -10,11 +10,12 @@
 	* [PRImA LayoutEval](#prima-layouteval)
 	* [Dinglehopper](#dinglehopper)
 	* [cor-asv-ann-evaluate](#cor-asv-ann-evaluate)
-     * [ocreval](#eddieantonio--ocreval)
+	* [ocreval](#eddieantonio--ocreval)
 	* [Leptonica / pyleptonica](#leptonica--pyleptonica)
 	* [impactcentre/ocrevalUAtion](#impactcentreocrevaluation)
 	* [qurator-spk/ocrd_repair_inconsistencies](#qurator-spkocrd_repair_inconsistencies)
 	* [language-tool](#language-tool)
+	* [digital-eval](#digital-eval)
 * [Data](#data)
 	* [structural GT (for preprocessing and segmentation)](#structural-gt-for-preprocessing-and-segmentation)
 	* [textual GT (for recognition)](#textual-gt-for-recognition)
@@ -115,6 +116,13 @@ https://github.com/qurator-spk/ocrd_repair_inconsistencies
 Service for Dictionary Look-ups, already 25 Languages integrated, access via WEB-API
 
 https://github.com/languagetool-org/languagetool
+
+### digital-eval
+
+Tool for OCR evaluation of large, structured data sets with +1.000 items.
+Includes string-based evaluations based on normalized edit distance, as well as IR-Metrics and connector for dictionary metric based on language-tool (if present in containerized mode).
+
+https://github.com/ulb-sachsen-anhalt/digital-eval
 
 ## Data
 
