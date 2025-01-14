@@ -34,7 +34,7 @@ results by configuring a more granular workflow like e.g. the
     <tr>
       <td>1</td>
       <td>ocrd-tesserocr-recognize</td>
-      <td>-P segmentation_level region -P textequiv_level word -P find_tables true -P model Fraktur_GT4HistOCR</td>
+      <td>-P segmentation_level region -P textequiv_level word -P find_tables true -P model frak2021</td>
     </tr>
   </tbody>
 </table>
@@ -43,7 +43,7 @@ results by configuring a more granular workflow like e.g. the
 ### Example with ocrd-process
 
 ```sh
-ocrd process "tesserocr-recognize -P segmentation_level region -P textequiv_level word -P find_tables true -P model GT4HistOCR_50000000.997_191951"
+ocrd process "tesserocr-recognize -P segmentation_level region -P textequiv_level word -P find_tables true -P model frak2021"
 ```
 
 <!--
@@ -175,7 +175,7 @@ If your computer is not that powerful you may try this workflow. It works fine f
     <tr>
       <td><a href="#step-14-text-recognition">14</a></td>
       <td>ocrd-tesserocr-recognize</td>
-      <td>-P textequiv_level glyph -P overwrite_segments true -P model GT4HistOCR_50000000.997_191951</td>
+      <td>-P textequiv_level glyph -P overwrite_segments true -P model frak2021</td>
     </tr>
   </tbody>
 </table>
@@ -190,7 +190,7 @@ ocrd process \
   "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
   "tesserocr-segment -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG -P shrink_polygons true" \
   "cis-ocropy-dewarp -I OCR-D-SEG -O OCR-D-SEG-DEWARP" \
-  "tesserocr-recognize -I OCR-D-SEG-DEWARP -O OCR-D-OCR -P textequiv_level glyph -P overwrite_segments true -P model GT4HistOCR_50000000.997_191951"
+  "tesserocr-recognize -I OCR-D-SEG-DEWARP -O OCR-D-OCR -P textequiv_level glyph -P overwrite_segments true -P model frak2021"
 ```
 
 **Note:**
