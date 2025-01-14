@@ -46,6 +46,7 @@ results by configuring a more granular workflow like e.g. the
 ocrd process "tesserocr-recognize -P segmentation_level region -P textequiv_level word -P find_tables true -P model GT4HistOCR_50000000.997_191951"
 ```
 
+<!--
 ## Best results for selected pages
 
 The following workflow has produced best results for 'simple' pages (e.g. [this
@@ -198,3 +199,5 @@ you need to adjust `-I OCR-D-IMG` in the second line of the call above with the 
 (2) For the last processor in this workflow, `ocrd-tesserocr-recognize`, the environment variable TESSDATA_PREFIX has to be
 set to point to the directory where the used models are stored if they are not in the default location. If you downloaded your models
 with the [OCR-D resource manager](https://ocr-d.de/en/models), this is already taken care of.
+
+-->
