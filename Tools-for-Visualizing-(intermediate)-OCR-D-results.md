@@ -8,6 +8,7 @@
   * [nw-page-editor](#nw-page-editor)
 * [METS Tools](#mets-tools)
   * [OCRD Browser](#ocrd-browser)
+  * [PAGE/METS Viewer](#page-mets-viewer)
 * [Image Viewer and Tools](#image-viewer-and-tools)
   * [<a href="https://feh.finalrewind.org/" rel="nofollow">Feh</a>](#feh)
   * [<a href="https://wiki.gnome.org/Apps/Evince" rel="nofollow">Evince</a>](#evince)
@@ -232,6 +233,14 @@ Requires local build. For detailed instructions, please see the [project's READM
 ### Drawbacks
 
 * No text search currently
+
+## [PAGE/METS Viewer](https://github.com/CrazyCrud/pagexml-mets-viewer)
+
+web-based
+
+textline editing
+
+...
 
 # Image Viewer and Tools
 
